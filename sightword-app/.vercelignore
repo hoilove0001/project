@@ -1,0 +1,7 @@
+# Vercel에 올리지 않는 것: 개발 문서·테스트·도구·로컬 실행 파일
+docs/
+tests/
+tools/
+*.md
+serve.js
+*.cmd

@@ -8,3 +8,5 @@ node_modules/
 Thumbs.db
 # 에이전트 도구 상태 파일
 .omc/
+# Vercel 로컬 연결 정보
+.vercel/
