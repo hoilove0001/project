@@ -1,0 +1,22 @@
+'use strict';
+const { chromium } = require('playwright-core');
+const { pathToFileURL } = require('url');
+(async () => {
+  const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+  const p = await b.newPage({ viewport: { width: 1366, height: 768 } });
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push('pageerror ' + e.message));
+  p.on('requestfailed', r => errs.push('reqfail ' + r.url()));
+  const url = pathToFileURL('C:/Users/User/Desktop/바이브코딩으로 만드는 나의 수업 웹앱/몽글 단어숲 열기.html').href;
+  await p.goto(url); await p.waitForLoadState('load');
+  const img = await p.$eval('img', i => i.naturalWidth);
+  await p.screenshot({ path: 'C:/Users/User/Desktop/바이브코딩으로 만드는 나의 수업 웹앱/_session2-qa/screenshots/launcher.png' });
+  await p.click('text=학생 화면 열기'); await p.waitForLoadState('load'); await p.waitForTimeout(800);
+  const app = { url: p.url().split('/').slice(-2).join('/'), title: await p.title(), hasStart: (await p.locator('body').innerText()).includes('소리 확인') };
+  await p.goBack(); await p.waitForLoadState('load');
+  await p.click('text=교사 점검 화면'); await p.waitForLoadState('load'); await p.waitForTimeout(800);
+  const check = { url: p.url().split('/').slice(-2).join('/'), hasReset: (await p.locator('body').innerText()).includes('기록 지우기') };
+  console.log(JSON.stringify({ img, app, check, errs }, null, 1));
+  await b.close();
+})().catch(e => { console.error('FAIL', e.message); process.exit(1); });

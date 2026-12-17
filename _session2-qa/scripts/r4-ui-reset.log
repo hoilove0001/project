@@ -1,0 +1,42 @@
+{
+ "seed": [
+  true,
+  true
+ ],
+ "beforeReset": {
+  "stars": 6,
+  "rounds": 2,
+  "unlocked": 2,
+  "sound": false
+ },
+ "ask1": "정말 지울까요? 모은 별 6개, 한 판 2번, 만난 친구 10",
+ "msg1": "기록을 지웠어요. 별 0개에서 다시 시작해요.",
+ "afterReset": {
+  "stars": 0,
+  "rounds": 0,
+  "unlocked": 0,
+  "sound": true
+ },
+ "afterStaleTabWrite": {
+  "stars": 0,
+  "rounds": 0,
+  "unlocked": 0,
+  "sound": false
+ },
+ "aDexCount": "친구 도감\n모은 별\n0\n개",
+ "ask2": "정말 지울까요? 모은 별 3개, 한 판 1번, 만난 친구 9명",
+ "ask2AfterOtherSave": "정말 지울까요? 모은 별 6개, 한 판 2번, 만난 친구 10",
+ "afterReset2": {
+  "stars": 0,
+  "rounds": 0,
+  "unlocked": 0,
+  "sound": true
+ },
+ "afterReload": {
+  "stars": 0,
+  "rounds": 0,
+  "unlocked": 0,
+  "sound": true
+ },
+ "errors": []
+}

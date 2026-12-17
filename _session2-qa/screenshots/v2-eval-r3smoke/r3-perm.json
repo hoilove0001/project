@@ -1,0 +1,29 @@
+{
+ "permission": {
+  "steps": [
+   {
+    "step": "check",
+    "notice": false
+   },
+   {
+    "step": "retry0",
+    "notice": false
+   },
+   {
+    "step": "retry1",
+    "notice": false
+   },
+   {
+    "step": "retry2",
+    "notice": false
+   },
+   {
+    "step": "retry3",
+    "notice": false
+   }
+  ],
+  "teacherNotice": false,
+  "recoveredYesEnabled": true,
+  "errors": []
+ }
+}

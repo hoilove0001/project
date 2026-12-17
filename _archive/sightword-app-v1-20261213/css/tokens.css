@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Meadow Picnic Design System — tokens.css  (v1.0 · 2026-12-11)
+   출처: Pinterest 레퍼런스(1200×2538 px) 픽셀 실측값 기반
+   표기: (ref) = 레퍼런스 실측값 그대로 / (aa) = 명도 대비 기준 충족을 위해 보정한 값
+   ※ 반응형 분기점은 CSS 변수로 쓸 수 없어 주석으로만 둔다: sm 480 · md 768 · lg 1024 · xl 1200
+   ========================================================================== */
+
+:root {
+  /* ── 1. Primitive palette ─────────────────────────────────────────────── */
+  /* Meadow · 초록 들판 */
+  --meadow-200: #B5DDBF;   /* 비활성 링·옅은 하이라이트 */
+  --meadow-300: #96D0A9;   /* 삼각 텍스처(밝은 쪽) (ref) */
+  --meadow-400: #89CAA2;   /* 들판 섹션 배경 (ref) */
+  --meadow-500: #7CBD96;   /* 삼각 텍스처(어두운 쪽) (ref) */
+  --meadow-600: #7CB592;   /* 카드 하드섀도 (ref) */
+  --meadow-700: #7CA888;   /* 소셜 필 입체 하단 (ref) */
+  --moss-900:   #2F3A2E;   /* 미디어 배지 짙은 면 (ref ≈) */
+  --meadow-800: #3B5C3E;   /* 들판 위 글자 (ref) */
+  --meadow-900: #284A2F;   /* 들판 위 글자 (aa) */
+
+  /* Sea · 바다 */
+  --sea-300: #9BD4E5;      /* 바다 섹션 배경 (ref) */
+  --sea-400: #92CCDE;      /* 물결 삼각 텍스처 (ref) */
+  --sea-500: #7DBADD;      /* 마을 실루엣 띠 (ref) */
+  --sea-900: #1F3A44;      /* 바다 위 글자 (aa) */
+  --sky-300: #77D0FD;      /* 히어로 하늘 (ref) */
+
+  /* Paper · 종이 */
+  --paper-0:   #FFFFFF;    /* 카드 면 (ref) */
+  --paper-50:  #F6F6EE;    /* 크림 패널·버튼 면 (ref) */
+  --paper-300: #D9C6B4;    /* 보조 버튼 테두리(탠) (ref) */
+
+  /* Sun · 노랑 */
+  --sun-400: #FED902;      /* 두꺼운 외곽선·불릿 (ref) */
+  --sun-500: #ECC632;      /* 푸시핀 (ref) */
+  --sun-600: #E4C102;      /* 노랑 외곽선의 입체 하단 (ref) */
+
+  /* Lagoon · 청록(주요 행동색) */
+  --lagoon-400: #19C8B9;   /* CTA 면·진행바 (ref) */
+  --lagoon-500: #22C1B0;   /* 강조 글자 (ref) */
+  --lagoon-600: #03AC9D;   /* CTA 입체 하단 (ref) */
+  --lagoon-700: #1C9E90;   /* 강조 글자 – 큰 글자 대비 (aa-large) */
+  --lagoon-800: #107E74;   /* 청록 본문 글자 (aa) */
+  --lagoon-950: #0E3B36;   /* 청록 면 위 글자 (aa) */
+  --mint-500:   #67B7A2;   /* 프로모 카드 입체 하단 (ref) */
+
+  /* Wood · 나무 간판 */
+  --wood-300: #EFC08D;     /* 밝은 결 (ref) */
+  --wood-400: #EDB675;     /* 간판 면 (ref) */
+  --wood-500: #D58B57;     /* 간판 두께(윗면 테) (ref) */
+  --wood-600: #C08B5B;     /* 새김 아이콘 (ref) */
+  --wood-900: #7B5329;     /* 새김 제목 – 큰 글자 전용 (ref) */
+
+  /* Sand · 모래(푸터) */
+  --sand-200: #F3DDA5;     /* 모래사장(일러스트·자리표시자) */
+  --sand-400: #EAA45F;     /* 푸터 바 (ref) */
+  --sand-900: #4A2E12;     /* 모래 위 글자 (aa) */
+
+  /* Accent · 다색 강조 */
+  --berry-400:   #E07476;  /* (ref) */
+  --berry-500:   #DE6A6C;  /* (aa-large) */
+  --apricot-400: #E99E65;  /* (ref) */
+  --apricot-600: #DB701F;  /* (aa-large) */
+  --skyblue-400: #4FB3E8;  /* 외곽선 버튼 테두리 (ref) */
+  --skyblue-500: #289FEC;  /* 외곽선 버튼 입체 하단 (ref) */
+  --skyblue-700: #1075B6;  /* 링크 글자 (aa) */
+
+  /* Ink · 글자 (순수 검정 금지, 따뜻한 갈색 계열) */
+  --ink-900: #4A4639;      /* 강한 제목 (ref) */
+  --ink-700: #6B6256;      /* 본문 (aa · ref #827C71) */
+  --ink-600: #7A6E5A;      /* 큰 제목 (ref) */
+  --ink-500: #7A766C;      /* 메타·날짜 (aa · ref #959289) */
+  --ink-gray: #6F6F6F;     /* 헤더 유틸 링크 (aa · ref #8B8B8B) */
+
+  /* ── 2. Semantic color (컴포넌트는 이 층만 참조) ───────────────────────── */
+  --color-bg-page:        var(--meadow-400);
+  --color-bg-meadow:      var(--meadow-400);
+  --color-bg-sea:         var(--sea-300);
+  --color-bg-sand:        var(--sand-400);
+  --color-surface-card:   var(--paper-0);
+  --color-surface-panel:  var(--paper-50);
+
+  --color-text-strong:    var(--ink-900);
+  --color-text:           var(--ink-700);
+  --color-text-heading:   var(--ink-600);
+  --color-text-muted:     var(--ink-500);
+  --color-text-utility:   var(--ink-gray);
+  --color-text-on-meadow: var(--meadow-900);
+  --color-label-on-meadow:var(--meadow-900);
+  --color-text-on-sea:    var(--sea-900);
+  --color-text-on-sand:   var(--sand-900);
+  --color-text-on-wood:   var(--wood-900);
+  --color-link:           var(--skyblue-700);
+
+  --color-accent-1: var(--berry-500);
+  --color-accent-2: var(--apricot-600);
+  --color-accent-3: var(--lagoon-700);
+  --color-accent-teal-text: var(--lagoon-800);
+
+  --btn-primary-face: var(--lagoon-400);
+  --btn-primary-edge: var(--lagoon-600);
+  --btn-primary-ink:  var(--lagoon-950);
+  --btn-secondary-face:   var(--paper-50);
+  --btn-secondary-border: var(--paper-300);
+  --btn-outline-border:   var(--skyblue-400);
+  --btn-outline-edge:     var(--skyblue-500);
+
+  --outline-banner: var(--sun-400);
+  --outline-banner-edge: var(--sun-600);
+  --shadow-color-card: var(--meadow-600);
+
+  /* ── 3. Typography ─────────────────────────────────────────────────── */
+  --font-display: "Cafe24 Ssurround", "NanumSquareRound", "M PLUS Rounded 1c", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-body:    "NanumSquareRound", "M PLUS Rounded 1c", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-num:     "Nunito", "NanumSquareRound", sans-serif;
+
+  --fs-caption:    12px;   /* 브레드크럼·저작권 */
+  --fs-label:      13px;   /* 필·배지·핸들 */
+  --fs-body-sm:    14px;   /* 소식 목록·정보 목록 (ref 14) */
+  --fs-body:       16px;   /* 카드 본문 (ref 16 / 행간 25) */
+  --fs-body-lg:    18px;   /* 버튼 라벨(대) */
+  --fs-title-sm:   22px;   /* 프로모 카드 제목 (ref 21–22) */
+  --fs-title:      28px;
+  --fs-headline:   36px;   /* 배너 제목 (ref 36) */
+  --fs-display-sm: 44px;   /* 나무 간판 제목 (ref 44) */
+  --fs-display:    48px;   /* 다색 강조어 (ref 48) */
+  --fs-hero-num:   96px;   /* 히어로 날짜 숫자 */
+
+  --lh-tight: 1.2;  --lh-snug: 1.4;  --lh-body: 1.6;  --lh-relaxed: 1.75;
+  --fw-regular: 400; --fw-bold: 700; --fw-heavy: 800;
+  --ls-display: 0.06em; --ls-body: 0.02em;
+
+  /* ── 4. Space · Layout ───────────────────────────────────────────── */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px; --space-5: 20px;
+  --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --space-16: 64px;
+  --space-20: 80px; --space-24: 96px; --space-30: 120px;
+
+  --page-max:    1200px;   /* 기준 캔버스 */
+  --col-main:     800px;   /* 본문 중앙 열 (ref 790–810) */
+  --col-wide:    1080px;   /* 카드 캐러셀 열 */
+  --gutter-deco:  200px;   /* 좌우 장식 소품 영역 */
+  --header-h:      48px;   /* (ref 45) */
+  --hero-h:       600px;   /* 1200 폭 기준 2 : 1 (ref 595) */
+  --section-gap:   64px;
+
+  /* ── 5. Shape · Stroke · Edge ────────────────────────────────────── */
+  --radius-card:  4px;     /* 팁 카드 (ref ≈2–4) */
+  --radius-media: 10px;    /* 카드 속 이미지 (ref ≈10) */
+  --radius-btn:   10px;    /* 사각 버튼 (ref ≈10) */
+  --radius-panel: 12px;    /* 프로모 카드 (ref ≈12) */
+  --radius-lg:    24px;
+  --radius-blob:  56px 44px 60px 48px / 48px 60px 44px 56px;  /* 유기적 패널 */
+  --radius-pill:  999px;
+
+  --stroke-ring:   3px;    /* 원형 버튼 링·진행바 (ref 3) */
+  --stroke-btn:    4px;    /* 사각 버튼 테두리 (ref 4–5) */
+  --stroke-sign:   8px;    /* 나무 간판·미디어 배지 흰/노랑 테 (ref 7–10) */
+  --stroke-banner: 10px;   /* 기능 배너 노랑 외곽선 (ref 10–12) */
+
+  /* 입체 하단(edge) = 블러 없는 아래쪽 단색 그림자 */
+  --edge-sm: 3px;          /* 소셜 필 (ref 3) */
+  --edge-md: 5px;          /* CTA·프로모 카드 (ref 4–6) */
+  --edge-lg: 7px;          /* 외곽선 버튼 (ref 7) */
+
+  --shadow-card:  10px 10px 0 var(--shadow-color-card);   /* 팁 카드 하드섀도 (ref 10px) */
+  --shadow-float: 4px 4px 0 rgb(40 74 47 / 0.18);          /* 원형 버튼·페이지탑 */
+  --shadow-photo: 3px 3px 0 rgb(74 70 57 / 0.18);          /* 콜라주 사진 */
+
+  /* ── 6. Texture · Divider (원본 SVG는 assets/ 폴더) ──────────────── */
+  --tex-meadow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpolygon points='52.1,20.3 55.0,26.3 48.4,25.9' fill='%237CBD96'/%3E%3Cpolygon points='100.0,13.1 104.9,7.2 107.6,14.4' fill='%237CBD96'/%3E%3Cpolygon points='81.8,58.4 87.8,55.2 87.6,62.0' fill='%2396D0A9'/%3E%3Cpolygon points='8.0,77.7 13.0,81.8 6.9,84.1' fill='%2396D0A9'/%3E%3Cpolygon points='7.6,13.8 13.6,11.8 12.3,18.0' fill='%237CBD96'/%3E%3Cpolygon points='71.4,131.0 67.3,136.0 65.0,130.0' fill='%2396D0A9'/%3E%3Cpolygon points='22.7,32.8 20.8,39.7 15.9,34.6' fill='%23C9DE8C'/%3E%3Cpolygon points='100.1,156.1 96.6,149.1 104.4,149.6' fill='%237CBD96'/%3E%3Cpolygon points='-0.2,6.1 -4.4,11.3 -6.8,5.0' fill='%237CBD96'/%3E%3Cpolygon points='-0.2,166.1 -4.4,171.3 -6.8,165.0' fill='%237CBD96'/%3E%3Cpolygon points='159.8,6.1 155.6,11.3 153.2,5.0' fill='%237CBD96'/%3E%3Cpolygon points='159.8,166.1 155.6,171.3 153.2,165.0' fill='%237CBD96'/%3E%3Cpolygon points='140.2,49.6 133.1,47.1 138.8,42.2' fill='%237CBD96'/%3E%3Cpolygon points='46.5,131.7 49.9,127.5 51.8,132.5' fill='%237CBD96'/%3E%3Cpolygon points='29.1,96.1 26.2,91.7 31.4,91.4' fill='%237CBD96'/%3E%3Cpolygon points='100.8,56.9 105.2,59.6 100.7,62.2' fill='%23C9DE8C'/%3E%3Cpolygon points='91.0,7.5 88.2,14.3 83.7,8.4' fill='%237CBD96'/%3E%3Cpolygon points='49.6,90.6 53.3,94.7 47.9,95.8' fill='%237CBD96'/%3E%3Cpolygon points='75.0,51.1 68.5,48.6 74.0,44.2' fill='%2396D0A9'/%3E%3Cpolygon points='131.4,110.9 125.7,116.0 124.2,108.5' fill='%237CBD96'/%3E%3Cpolygon points='87.2,139.1 83.3,143.2 81.6,137.8' fill='%2396D0A9'/%3E%3Cpolygon points='113.1,46.4 118.2,42.8 118.7,49.0' fill='%2396D0A9'/%3E%3Cpolygon points='26.6,74.2 26.6,82.2 19.7,78.3' fill='%237CBD96'/%3E%3Cpolygon points='3.4,108.2 6.6,103.8 8.9,108.7' fill='%237CBD96'/%3E%3Cpolygon points='163.4,108.2 166.6,103.8 168.9,108.7' fill='%237CBD96'/%3E%3Cpolygon points='120.3,94.9 120.6,88.3 126.1,91.8' fill='%237CBD96'/%3E%3Cpolygon points='91.4,75.9 90.9,70.4 96.0,72.7' fill='%237CBD96'/%3E%3Cpolygon points='138.5,151.7 131.9,154.5 132.8,147.3' fill='%237CBD96'/%3E%3Cpolygon points='72.3,107.7 76.4,102.5 78.9,108.7' fill='%237CBD96'/%3E%3Cpolygon points='60.3,109.5 60.2,104.5 64.6,107.0' fill='%237CBD96'/%3E%3Cpolygon points='22.9,18.4 29.1,15.5 28.6,22.3' fill='%237CBD96'/%3E%3Cpolygon points='12.4,122.6 8.2,125.6 7.7,120.5' fill='%2396D0A9'/%3E%3Cpolygon points='135.3,137.5 129.6,142.2 128.3,135.0' fill='%237CBD96'/%3E%3Cpolygon points='44.2,69.5 42.1,64.7 47.3,65.2' fill='%237CBD96'/%3E%3Cpolygon points='57.9,138.6 59.7,143.4 54.6,142.5' fill='%237CBD96'/%3E%3Cpolygon points='-4.5,26.6 -10.0,24.9 -5.8,20.9' fill='%2396D0A9'/%3E%3Cpolygon points='155.5,26.6 150.0,24.9 154.2,20.9' fill='%2396D0A9'/%3E%3Cpolygon points='40.4,75.7 37.5,81.2 34.1,75.9' fill='%237CBD96'/%3E%3Cpolygon points='94.0,46.3 90.7,39.7 98.1,40.1' fill='%2396D0A9'/%3E%3Cpolygon points='3.4,65.5 0.6,70.2 -2.0,65.4' fill='%237CBD96'/%3E%3Cpolygon points='163.4,65.5 160.6,70.2 158.0,65.4' fill='%237CBD96'/%3E%3Cpolygon points='-8.7,106.8 -3.7,111.3 -10.1,113.4' fill='%237CBD96'/%3E%3Cpolygon points='151.3,106.8 156.3,111.3 149.9,113.4' fill='%237CBD96'/%3E%3Cpolygon points='146.8,125.9 141.6,126.7 143.4,121.8' fill='%237CBD96'/%3E%3Cpolygon points='59.1,65.7 63.0,59.8 66.2,66.1' fill='%237CBD96'/%3E%3Cpolygon points='57.2,7.3 54.0,11.4 52.0,6.6' fill='%237CBD96'/%3E%3Cpolygon points='17.5,54.4 18.9,61.2 12.3,59.0' fill='%237CBD96'/%3E%3Cpolygon points='6.0,137.5 5.2,142.7 1.1,139.5' fill='%237CBD96'/%3E%3Cpolygon points='166.0,137.5 165.2,142.7 161.1,139.5' fill='%237CBD96'/%3E%3Cpolygon points='100.2,21.5 99.2,26.6 95.3,23.2' fill='%2396D0A9'/%3E%3Cpolygon points='72.6,80.5 72.8,74.2 78.2,77.5' fill='%237CBD96'/%3E%3Cpolygon points='58.3,40.7 54.6,46.2 51.6,40.2' fill='%237CBD96'/%3E%3Cpolygon points='134.9,28.3 129.4,26.6 133.6,22.6' fill='%2396D0A9'/%3E%3Cpolygon points='84.8,27.2 81.1,21.8 87.7,21.3' fill='%237CBD96'/%3E%3Cpolygon points='86.1,-0.8 81.4,-3.3 85.9,-6.2' fill='%237CBD96'/%3E%3Cpolygon points='86.1,159.2 81.4,156.7 85.9,153.8' fill='%237CBD96'/%3E%3Cpolygon points='27.6,126.3 23.8,122.9 28.7,121.3' fill='%237CBD96'/%3E%3Cpolygon points='84.1,127.9 83.0,122.0 88.6,124.0' fill='%237CBD96'/%3E%3Cpolygon points='3.4,48.8 1.5,41.8 8.5,43.6' fill='%2396D0A9'/%3E%3Cpolygon points='163.4,48.8 161.5,41.8 168.5,43.6' fill='%2396D0A9'/%3E%3Cpolygon points='43.1,114.2 37.7,110.5 43.6,107.7' fill='%237CBD96'/%3E%3Cpolygon points='38.7,36.7 33.2,39.1 33.9,33.1' fill='%237CBD96'/%3E%3Cpolygon points='137.8,77.0 132.5,79.4 133.1,73.7' fill='%237CBD96'/%3E%3Cpolygon points='100.5,126.6 107.6,125.2 105.3,132.0' fill='%237CBD96'/%3E%3Cpolygon points='116.8,77.0 121.2,73.5 122.0,79.0' fill='%2396D0A9'/%3E%3Cpolygon points='119.5,30.0 111.8,28.9 116.6,22.7' fill='%237CBD96'/%3E%3C/svg%3E");
+  --tex-sea:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpolygon points='1.4,16.3 7.9,8.3 14.4,16.3' fill='%2392CCDE'/%3E%3Cpolygon points='161.4,16.3 167.9,8.3 174.4,16.3' fill='%2392CCDE'/%3E%3Cpolygon points='42.5,16.6 49.0,8.6 55.5,16.6' fill='%2392CCDE'/%3E%3Cpolygon points='84.5,13.4 91.0,5.4 97.5,13.4' fill='%2392CCDE'/%3E%3Cpolygon points='84.5,173.4 91.0,165.4 97.5,173.4' fill='%2392CCDE'/%3E%3Cpolygon points='119.6,18.0 126.1,10.0 132.6,18.0' fill='%2392CCDE'/%3E%3Cpolygon points='21.6,46.4 28.1,38.4 34.6,46.4' fill='%2392CCDE'/%3E%3Cpolygon points='67.5,47.8 74.0,39.8 80.5,47.8' fill='%2392CCDE'/%3E%3Cpolygon points='106.2,47.9 112.7,39.9 119.2,47.9' fill='%2392CCDE'/%3E%3Cpolygon points='-15.4,45.9 -8.9,37.9 -2.4,45.9' fill='%2392CCDE'/%3E%3Cpolygon points='144.6,45.9 151.1,37.9 157.6,45.9' fill='%2392CCDE'/%3E%3Cpolygon points='4.6,82.2 11.1,74.2 17.6,82.2' fill='%2392CCDE'/%3E%3Cpolygon points='164.6,82.2 171.1,74.2 177.6,82.2' fill='%2392CCDE'/%3E%3Cpolygon points='43.7,81.4 50.2,73.4 56.7,81.4' fill='%2392CCDE'/%3E%3Cpolygon points='84.9,77.4 91.4,69.4 97.9,77.4' fill='%2392CCDE'/%3E%3Cpolygon points='125.6,80.5 132.1,72.5 138.6,80.5' fill='%2392CCDE'/%3E%3Cpolygon points='21.9,109.2 28.4,101.2 34.9,109.2' fill='%2392CCDE'/%3E%3Cpolygon points='66.4,111.8 72.9,103.8 79.4,111.8' fill='%2392CCDE'/%3E%3Cpolygon points='105.3,114.3 111.8,106.3 118.3,114.3' fill='%2392CCDE'/%3E%3Cpolygon points='-14.8,114.5 -8.3,106.5 -1.8,114.5' fill='%2392CCDE'/%3E%3Cpolygon points='145.2,114.5 151.7,106.5 158.2,114.5' fill='%2392CCDE'/%3E%3Cpolygon points='2.7,145.8 9.2,137.8 15.7,145.8' fill='%2392CCDE'/%3E%3Cpolygon points='162.7,145.8 169.2,137.8 175.7,145.8' fill='%2392CCDE'/%3E%3Cpolygon points='43.1,146.6 49.6,138.6 56.1,146.6' fill='%2392CCDE'/%3E%3Cpolygon points='86.5,141.6 93.0,133.6 99.5,141.6' fill='%2392CCDE'/%3E%3Cpolygon points='120.6,142.3 127.1,134.3 133.6,142.3' fill='%2392CCDE'/%3E%3C/svg%3E");
+  --divider-wave:  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='12' viewBox='0 0 50 12'%3E%3Cpath d='M0 6 Q12.5 0 25 6 T50 6 V12 H0Z' fill='%239BD4E5'/%3E%3C/svg%3E");
+  --divider-grass: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='20' viewBox='0 0 240 20'%3E%3Cpath d='M0 12 Q17.0 -6.4 34.0 12 Q51.0 -1.4 68.0 12 Q87.0 1.7 106.0 12 Q125.0 -1.7 144.0 12 Q163.0 -5.5 182.0 12 Q193.0 -1.4 204.0 12 Q217.0 2.9 230.0 12 Q235.0 -3.1 240.0 12 V20 H0Z' fill='%2389CAA2'/%3E%3C/svg%3E");
+  --divider-skyline: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='72' viewBox='0 0 480 72'%3E%3Crect x='10' y='42' width='44' height='30' fill='%237DBADD'/%3E%3Cpolygon points='5,42 32.0,24 59,42' fill='%237DBADD'/%3E%3Crect x='42' y='28' width='6' height='12' fill='%237DBADD'/%3E%3Ccircle cx='90' cy='50' r='13' fill='%237DBADD'/%3E%3Crect x='87' y='60' width='6' height='12' fill='%237DBADD'/%3E%3Cpolygon points='116,64 128,32 140,64' fill='%237DBADD'/%3E%3Cpolygon points='119,50 128,26 137,50' fill='%237DBADD'/%3E%3Crect x='125.5' y='64' width='5' height='8' fill='%237DBADD'/%3E%3Cpolygon points='160,72 183.0,42 206,72' fill='%237DBADD'/%3E%3Ccircle cx='225' cy='62' r='10' fill='%237DBADD'/%3E%3Ccircle cx='237' cy='64' r='8' fill='%237DBADD'/%3E%3Crect x='262' y='38' width='52' height='34' fill='%237DBADD'/%3E%3Cpolygon points='257,38 288.0,18 319,38' fill='%237DBADD'/%3E%3Crect x='302' y='22' width='6' height='12' fill='%237DBADD'/%3E%3Cpolygon points='343,72 346,24 358,24 361,72' fill='%237DBADD'/%3E%3Crect x='344' y='16' width='16' height='8' fill='%237DBADD'/%3E%3Cpolygon points='343,16 352,6 361,16' fill='%237DBADD'/%3E%3Ccircle cx='392' cy='54' r='11' fill='%237DBADD'/%3E%3Crect x='389' y='62' width='6' height='10' fill='%237DBADD'/%3E%3Cpolygon points='408,64 420,38 432,64' fill='%237DBADD'/%3E%3Cpolygon points='411,56 420,32 429,56' fill='%237DBADD'/%3E%3Crect x='417.5' y='64' width='5' height='8' fill='%237DBADD'/%3E%3Ccircle cx='446' cy='62' r='10' fill='%237DBADD'/%3E%3Ccircle cx='458' cy='64' r='8' fill='%237DBADD'/%3E%3C/svg%3E");
+  --icon-bullet: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='10' viewBox='0 0 8 10'%3E%3Cpath d='M0 0 L8 5 L0 10Z' fill='%23FED902'/%3E%3C/svg%3E");
+  --icon-pushpin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='26' viewBox='0 0 24 26'%3E%3Cellipse cx='13' cy='22.5' rx='7' ry='2.5' fill='%23000' opacity='.15'/%3E%3Ccircle cx='12' cy='11' r='9' fill='%23ECC632'/%3E%3Ccircle cx='12' cy='11' r='9' fill='none' stroke='%23D9AE12' stroke-width='1'/%3E%3Ccircle cx='9' cy='8' r='3' fill='%23FFF6C4'/%3E%3C/svg%3E");
+
+  /* ── 7. Motion ───────────────────────────────────────────────────── */
+  --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 120ms;  --dur: 240ms;  --dur-slow: 400ms;
+}
+
+/* 레퍼런스 충실 모드: <html data-fidelity="ref"> — 글자 대비보다 원본 인상을 우선할 때만 */
+[data-fidelity="ref"] {
+  --color-text:           #827C71;
+  --color-text-muted:     #959289;
+  --color-text-utility:   #8B8B8B;
+  --color-label-on-meadow:#FFFFFF;
+  --color-text-on-meadow: var(--meadow-800);
+  --color-text-on-sand:   #FFFFFF;
+  --color-accent-1: var(--berry-400);
+  --color-accent-2: var(--apricot-400);
+  --color-accent-3: var(--lagoon-500);
+  --btn-primary-ink: #FFFFFF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur: 0ms; --dur-slow: 0ms; }
+}

@@ -1,0 +1,37 @@
+{
+ "base": "http://127.0.0.1:8090/",
+ "flows": {},
+ "axe": [],
+ "small": {},
+ "overflow": {},
+ "console": [],
+ "pageErrors": [],
+ "external": [],
+ "keyboard": {
+  "steps": [
+   "/소리 확인/ after 1 tabs",
+   "/^네$/ after 3 tabs",
+   "/레벨 1/ after 1 tabs",
+   "/듣고 고르기/ after 2 tabs",
+   "/^\\s*so\\s*$/ after 2 tabs",
+   "/^\\s*up\\s*$/ after 2 tabs",
+   "/^\\s*in\\s*$/ after 3 tabs",
+   "/^\\s*we\\s*$/ after 3 tabs",
+   "/^\\s*of\\s*$/ after 3 tabs",
+   "/^\\s*by\\s*$/ after 4 tabs",
+   "/^\\s*us\\s*$/ after 4 tabs",
+   "/^\\s*or\\s*$/ after 3 tabs",
+   "/^\\s*go\\s*$/ after 2 tabs",
+   "/^\\s*me\\s*$/ after 4 tabs",
+   "/다른 활동/ after 2 tabs",
+   "/짝 맞추기/ after 3 tabs"
+  ],
+  "focusInvisible": [],
+  "ok": true,
+  "matchCardFlipByKeyboard": true
+ },
+ "reduced": {},
+ "silent": {},
+ "storage": {},
+ "firstLoad": {}
+}

@@ -1,0 +1,14 @@
+{
+  "session_id": "01a26e6b-51f1-7bf0-a096-54033180c25a",
+  "native_session_id": "01a26e6b-51f1-7bf0-a096-54033180c25a",
+  "started_at": "2026-12-13T08:01:08.855Z",
+  "cwd": "C:\\Users\\User\\Desktop\\바이브코딩으로 만드는 나의 수업 웹앱\\sightword-app",
+  "state_root": "C:\\Users\\User\\Desktop\\바이브코딩으로 만드는 나의 수업 웹앱\\sightword-app\\.omx\\state\\sessions\\01a26e6b-51f1-7bf0-a096-54033180c25a",
+  "pid": 30676,
+  "platform": "win32",
+  "identity_schema_version": 2,
+  "process_identity": {
+    "platform": "win32",
+    "birth": "134415368306665960"
+  }
+}

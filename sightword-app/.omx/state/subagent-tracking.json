@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "sessions": {
+    "01a26959-6ebc-7730-b271-7919086dbcff": {
+      "session_id": "01a26959-6ebc-7730-b271-7919086dbcff",
+      "leader_thread_id": "01a26959-c120-7913-9887-81ac20e91dca",
+      "updated_at": "2026-12-13T10:48:19.702Z",
+      "threads": {
+        "01a26959-c120-7913-9887-81ac20e91dca": {
+          "thread_id": "01a26959-c120-7913-9887-81ac20e91dca",
+          "kind": "leader",
+          "first_seen_at": "2026-12-12T08:23:44.879Z",
+          "last_seen_at": "2026-12-12T08:23:44.879Z",
+          "last_turn_id": "01a26959-c174-7c41-9dcd-9bab1aad4f4a",
+          "turn_count": 1
+        },
+        "01a2695a-6007-7020-85bd-2dcb82f265ab": {
+          "thread_id": "01a2695a-6007-7020-85bd-2dcb82f265ab",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:27:20.868Z",
+          "last_seen_at": "2026-12-12T08:27:24.044Z",
+          "last_turn_id": "01a2695a-6147-7913-9462-ed93d3b93e53",
+          "turn_count": 2,
+          "mode": "executor"
+        },
+        "01a26959-6ebc-7730-b271-7919086dbcff": {
+          "thread_id": "01a26959-6ebc-7730-b271-7919086dbcff",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:29:42.098Z",
+          "last_seen_at": "2026-12-13T02:47:07.447Z",
+          "last_turn_id": "01a26d4b-5e0a-7d03-a640-af66bd1fe794",
+          "turn_count": 3
+        },
+        "01a26961-b3a3-7f92-a8be-afbe102910bd": {
+          "thread_id": "01a26961-b3a3-7f92-a8be-afbe102910bd",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:36:26.506Z",
+          "last_seen_at": "2026-12-12T08:36:28.654Z",
+          "last_turn_id": "01a26961-b43e-7182-8aad-6302929edf48",
+          "turn_count": 2,
+          "mode": "architect"
+        },
+        "01a26961-6e8f-7113-89de-08fb62538bf7": {
+          "thread_id": "01a26961-6e8f-7113-89de-08fb62538bf7",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:37:01.037Z",
+          "last_seen_at": "2026-12-12T08:37:02.235Z",
+          "last_turn_id": "01a26961-6ec5-7093-93f6-c54ca60c4706",
+          "turn_count": 2,
+          "mode": "code-reviewer"
+        },
+        "01a26963-8e33-7512-b25b-0bc75355151e": {
+          "thread_id": "01a26963-8e33-7512-b25b-0bc75355151e",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:38:18.032Z",
+          "last_seen_at": "2026-12-12T08:38:20.209Z",
+          "last_turn_id": "01a26963-920e-76f3-9302-764c9738c0fe",
+          "turn_count": 2,
+          "mode": "researcher"
+        },
+        "01a26966-abf9-7280-b484-fd791d925863": {
+          "thread_id": "01a26966-abf9-7280-b484-fd791d925863",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:44:46.078Z",
+          "last_seen_at": "2026-12-12T08:44:48.508Z",
+          "last_turn_id": "01a26966-aef7-7fa1-ad90-558452d2131f",
+          "turn_count": 2,
+          "mode": "architect"
+        },
+        "01a26966-591f-72f0-bbac-272b495d2efc": {
+          "thread_id": "01a26966-591f-72f0-bbac-272b495d2efc",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:46:43.061Z",
+          "last_seen_at": "2026-12-12T08:46:45.615Z",
+          "last_turn_id": "01a26966-598a-7871-95e0-8aacf6bad9e2",
+          "turn_count": 2,
+          "mode": "code-reviewer"
+        },
+        "01a26971-49f0-77c1-8b42-ec86d117bbe6": {
+          "thread_id": "01a26971-49f0-77c1-8b42-ec86d117bbe6",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-12T08:51:00.679Z",
+          "last_seen_at": "2026-12-12T08:51:01.411Z",
+          "last_turn_id": "01a26971-4bb8-7801-85e9-16f34f54bd9d",
+          "turn_count": 2,
+          "mode": "executor"
+        },
+        "01a26978-a53f-7271-b080-1bb9de2a94c7": {
+          "thread_id": "01a26978-a53f-7271-b080-1bb9de2a94c7",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T02:44:02.752Z",
+          "last_seen_at": "2026-12-13T02:44:04.636Z",
+          "last_turn_id": "01a26978-a6fc-7621-9461-7e4554b7f885",
+          "turn_count": 2,
+          "mode": "verifier"
+        },
+        "01a26d67-7589-7853-91e7-1cccc1b936a2": {
+          "thread_id": "01a26d67-7589-7853-91e7-1cccc1b936a2",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T03:17:23.520Z",
+          "last_seen_at": "2026-12-13T03:17:23.520Z",
+          "last_turn_id": "01a26d67-764e-7dc2-8d70-500f6adece1c",
+          "turn_count": 1
+        },
+        "01a26dda-e11f-7162-b4b0-085444141e04": {
+          "thread_id": "01a26dda-e11f-7162-b4b0-085444141e04",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:23:15.977Z",
+          "last_seen_at": "2026-12-13T05:23:15.977Z",
+          "last_turn_id": "01a26dda-e223-7ba3-a902-04c6a3e6c681",
+          "turn_count": 1
+        },
+        "01a26ddb-6271-7c40-8f7f-e94708b5cc75": {
+          "thread_id": "01a26ddb-6271-7c40-8f7f-e94708b5cc75",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:26:36.661Z",
+          "last_seen_at": "2026-12-13T05:26:36.661Z",
+          "last_turn_id": "01a26ddb-633b-7682-8ff9-6c85cc378f93",
+          "turn_count": 1
+        },
+        "01a26ddb-9562-7f30-a7c4-7c627b378620": {
+          "thread_id": "01a26ddb-9562-7f30-a7c4-7c627b378620",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:29:09.048Z",
+          "last_seen_at": "2026-12-13T05:29:09.048Z",
+          "last_turn_id": "01a26ddb-964c-75e0-b9e1-e0353093f239",
+          "turn_count": 1
+        },
+        "01a26dde-829d-7f91-ade7-8cb924d5bc6f": {
+          "thread_id": "01a26dde-829d-7f91-ade7-8cb924d5bc6f",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:30:44.644Z",
+          "last_seen_at": "2026-12-13T05:30:44.644Z",
+          "last_turn_id": "01a26dde-8361-79e0-8de5-f19780459953",
+          "turn_count": 1
+        },
+        "01a26de2-3987-7ee1-bcc3-d8343e1f5239": {
+          "thread_id": "01a26de2-3987-7ee1-bcc3-d8343e1f5239",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:33:11.551Z",
+          "last_seen_at": "2026-12-13T05:33:11.551Z",
+          "last_turn_id": "01a26de2-3a35-7df0-a4fc-cfb3472342f8",
+          "turn_count": 1
+        },
+        "01a26dd7-1b43-7da2-92db-435f3b483f26": {
+          "thread_id": "01a26dd7-1b43-7da2-92db-435f3b483f26",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:39:53.983Z",
+          "last_seen_at": "2026-12-13T06:00:04.085Z",
+          "last_turn_id": "01a26df2-3c2b-75e3-8fcb-6d37a3518afe",
+          "turn_count": 2
+        },
+        "01a26df2-eead-7273-bcd4-be560335487a": {
+          "thread_id": "01a26df2-eead-7273-bcd4-be560335487a",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:52:47.828Z",
+          "last_seen_at": "2026-12-13T05:52:49.303Z",
+          "last_turn_id": "01a26df2-f05d-7722-bd4f-e5cb1e503c79",
+          "turn_count": 2,
+          "mode": "executor"
+        },
+        "01a26df2-c493-76e3-b3fe-3c65e2e94cd5": {
+          "thread_id": "01a26df2-c493-76e3-b3fe-3c65e2e94cd5",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:54:28.213Z",
+          "last_seen_at": "2026-12-13T05:54:28.963Z",
+          "last_turn_id": "01a26df2-c5b0-7c80-9df6-dce6476876cb",
+          "turn_count": 2,
+          "mode": "executor"
+        },
+        "01a26df6-ceaf-7e10-866d-71ccc7e8cc00": {
+          "thread_id": "01a26df6-ceaf-7e10-866d-71ccc7e8cc00",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T05:55:55.568Z",
+          "last_seen_at": "2026-12-13T05:55:56.298Z",
+          "last_turn_id": "01a26df6-d032-7333-9535-59b8132f58cc",
+          "turn_count": 2,
+          "mode": "verifier"
+        },
+        "01a26e01-095b-76b0-a623-a97ec6fd82da": {
+          "thread_id": "01a26e01-095b-76b0-a623-a97ec6fd82da",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:04:56.452Z",
+          "last_seen_at": "2026-12-13T06:04:56.452Z",
+          "last_turn_id": "01a26e01-09e8-7041-b4de-0c58402220b1",
+          "turn_count": 1
+        },
+        "01a26e03-91bc-7203-9346-61d7aa079472": {
+          "thread_id": "01a26e03-91bc-7203-9346-61d7aa079472",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:11:53.734Z",
+          "last_seen_at": "2026-12-13T06:11:53.734Z",
+          "last_turn_id": "01a26e03-933c-7b40-86a3-bcec60978286",
+          "turn_count": 1
+        },
+        "01a26e01-ade5-7220-9317-679bff938907": {
+          "thread_id": "01a26e01-ade5-7220-9317-679bff938907",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:14:16.498Z",
+          "last_seen_at": "2026-12-13T06:14:16.498Z",
+          "last_turn_id": "01a26e01-ae86-7400-ad0a-97f2da7d14ee",
+          "turn_count": 1
+        },
+        "01a26e00-d5ca-7450-98d9-0b5960f5481c": {
+          "thread_id": "01a26e00-d5ca-7450-98d9-0b5960f5481c",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:23:07.016Z",
+          "last_seen_at": "2026-12-13T07:24:35.121Z",
+          "last_turn_id": "01a26e13-2d78-7873-aa70-f436d090a354",
+          "turn_count": 2
+        },
+        "01a26e14-0b58-79a2-985c-8dbe857c7485": {
+          "thread_id": "01a26e14-0b58-79a2-985c-8dbe857c7485",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:26:32.748Z",
+          "last_seen_at": "2026-12-13T06:26:33.389Z",
+          "last_turn_id": "01a26e14-0c01-7be2-aced-6d1e60a3aee8",
+          "turn_count": 2,
+          "mode": "researcher"
+        },
+        "01a26e13-ed3a-7ba0-ad59-ea801d795436": {
+          "thread_id": "01a26e13-ed3a-7ba0-ad59-ea801d795436",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T06:27:29.448Z",
+          "last_seen_at": "2026-12-13T06:44:34.868Z",
+          "last_turn_id": "01a26e24-12a0-7993-be45-5cc4cf1b8862",
+          "turn_count": 4,
+          "mode": "architect"
+        },
+        "01a26e36-9750-7973-b2a0-6e715c61ef01": {
+          "thread_id": "01a26e36-9750-7973-b2a0-6e715c61ef01",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T07:10:53.027Z",
+          "last_seen_at": "2026-12-13T07:10:53.865Z",
+          "last_turn_id": "01a26e36-97a8-7103-8a59-76553aa9cb4d",
+          "turn_count": 2,
+          "mode": "code-reviewer"
+        },
+        "01a26e36-c2ce-79e1-8596-9fb6254504d1": {
+          "thread_id": "01a26e36-c2ce-79e1-8596-9fb6254504d1",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T07:17:29.388Z",
+          "last_seen_at": "2026-12-13T07:17:30.090Z",
+          "last_turn_id": "01a26e36-c34f-7660-9fec-1ead9e0b2379",
+          "turn_count": 2,
+          "mode": "architect"
+        },
+        "01a26e6b-8804-78d0-bad4-f36fd242f039": {
+          "thread_id": "01a26e6b-8804-78d0-bad4-f36fd242f039",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:01:16.041Z",
+          "last_seen_at": "2026-12-13T08:01:16.041Z",
+          "last_turn_id": "01a26e6b-8866-76d1-be94-f0873fb28302",
+          "turn_count": 1
+        },
+        "01a26e6b-dc6d-7d51-a321-a10b8110d990": {
+          "thread_id": "01a26e6b-dc6d-7d51-a321-a10b8110d990",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:02:52.449Z",
+          "last_seen_at": "2026-12-13T08:02:52.449Z",
+          "last_turn_id": "01a26e6b-dd05-76b3-8d1e-8fa57282f666",
+          "turn_count": 1
+        },
+        "01a26e6d-235c-77a2-afe7-a652d02a81bd": {
+          "thread_id": "01a26e6d-235c-77a2-afe7-a652d02a81bd",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:04:31.132Z",
+          "last_seen_at": "2026-12-13T08:04:31.132Z",
+          "last_turn_id": "01a26e6d-23f0-7ae0-a9c7-0af907a76330",
+          "turn_count": 1
+        },
+        "01a26e75-acbb-7750-87fa-16057248edee": {
+          "thread_id": "01a26e75-acbb-7750-87fa-16057248edee",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:15:38.240Z",
+          "last_seen_at": "2026-12-13T08:29:49.693Z",
+          "last_turn_id": "01a26e83-61c4-79b3-9fd3-fe328b4e66d6",
+          "turn_count": 2
+        },
+        "01a26e6b-51f1-7bf0-a096-54033180c25a": {
+          "thread_id": "01a26e6b-51f1-7bf0-a096-54033180c25a",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:48:59.521Z",
+          "last_seen_at": "2026-12-13T08:48:59.521Z",
+          "last_turn_id": "01a26e96-bad7-72e3-8112-5b77a58e13e5",
+          "turn_count": 1
+        },
+        "01a26e98-0f0a-7923-b530-65bc1282c4f3": {
+          "thread_id": "01a26e98-0f0a-7923-b530-65bc1282c4f3",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:49:52.516Z",
+          "last_seen_at": "2026-12-13T08:49:52.516Z",
+          "last_turn_id": "01a26e98-0f5d-7dc2-867e-dda2a6b14b31",
+          "turn_count": 1
+        },
+        "01a26e98-7f15-7330-877b-5b53a768d523": {
+          "thread_id": "01a26e98-7f15-7330-877b-5b53a768d523",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:56:33.000Z",
+          "last_seen_at": "2026-12-13T08:56:33.000Z",
+          "last_turn_id": "01a26e98-7f97-70d0-9b06-082a904e060a",
+          "turn_count": 1
+        },
+        "01a26e98-bb59-7af1-a07a-108640124ec3": {
+          "thread_id": "01a26e98-bb59-7af1-a07a-108640124ec3",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T08:58:06.181Z",
+          "last_seen_at": "2026-12-13T08:58:06.181Z",
+          "last_turn_id": "01a26e98-bb8e-7de3-bcbd-6b18dee6aff8",
+          "turn_count": 1
+        },
+        "01a26e97-b78d-7530-99b1-76cea18727ed": {
+          "thread_id": "01a26e97-b78d-7530-99b1-76cea18727ed",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T09:30:57.474Z",
+          "last_seen_at": "2026-12-13T09:30:57.474Z",
+          "last_turn_id": "01a26e97-fd30-70e1-95c1-6a5a4e591882",
+          "turn_count": 1
+        },
+        "01a26ecc-d198-7f02-94d0-35d737179e33": {
+          "thread_id": "01a26ecc-d198-7f02-94d0-35d737179e33",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T09:47:31.494Z",
+          "last_seen_at": "2026-12-13T09:47:31.494Z",
+          "last_turn_id": "01a26ecc-d204-7d80-ad2d-9ca83ef2dc6e",
+          "turn_count": 1
+        },
+        "01a26ecd-7ed9-7bb3-861f-1bbeed1e122b": {
+          "thread_id": "01a26ecd-7ed9-7bb3-861f-1bbeed1e122b",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T09:49:44.450Z",
+          "last_seen_at": "2026-12-13T09:49:44.450Z",
+          "last_turn_id": "01a26ecd-7f84-7260-8d17-bb64ce9afa25",
+          "turn_count": 1
+        },
+        "01a26ecd-9b58-75c1-b46b-f436c732c6cb": {
+          "thread_id": "01a26ecd-9b58-75c1-b46b-f436c732c6cb",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T09:52:14.671Z",
+          "last_seen_at": "2026-12-13T09:52:14.671Z",
+          "last_turn_id": "01a26ecd-9be3-7101-bd9d-62a5417bdf0b",
+          "turn_count": 1
+        },
+        "01a26ee0-5753-7da0-91dc-2b02b4252e4d": {
+          "thread_id": "01a26ee0-5753-7da0-91dc-2b02b4252e4d",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T10:12:26.136Z",
+          "last_seen_at": "2026-12-13T10:39:42.931Z",
+          "last_turn_id": "01a26efb-4d15-7730-bdad-1cc62fd4bf7a",
+          "turn_count": 2
+        },
+        "01a26ecc-ab2e-7312-a5bc-a353768b7e40": {
+          "thread_id": "01a26ecc-ab2e-7312-a5bc-a353768b7e40",
+          "kind": "subagent",
+          "first_seen_at": "2026-12-13T10:48:19.702Z",
+          "last_seen_at": "2026-12-13T10:48:19.702Z",
+          "last_turn_id": "01a26ecc-becb-7531-84aa-39062004b747",
+          "turn_count": 1
+        }
+      }
+    }
+  }
+}

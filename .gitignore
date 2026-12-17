@@ -1,0 +1,8 @@
+# GitHub 100MB 제한을 넘는 수업 영상 (각 약 5GB)
+*.mp4
+# 다른 회사 저작물 키트: 앱 규칙상 쓰지 않고, 재배포하지 않는다
+island-post-web-kit-v2.zip
+# 개발 중 생기는 것
+node_modules/
+.DS_Store
+Thumbs.db

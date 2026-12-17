@@ -1,0 +1,124 @@
+{
+ "overflow": {},
+ "axe": {},
+ "small": {},
+ "check": {
+  "M4": {
+   "afterTest": {
+    "msg": "영어 음성(Fake US · en-US)으로 끝까지 읽었어요.",
+    "cls": "ok"
+   },
+   "afterRefresh": {
+    "msg": "",
+    "cls": "muted",
+    "focus": "test",
+    "rows": 0
+   },
+   "afterFail": {
+    "msg": "브라우저가 소리 재생을 막았어요. 주소창의 사이트 설정에서 소리를 허용한 뒤 다시 시험해 주세요.",
+    "cls": "bad",
+    "retry": true,
+    "sel": "선택된 음성: Fake US · en-US (브라우저가 소리 재생을 막음)"
+   },
+   "afterRetry": {
+    "msg": "실패 기록을 지웠어요. [테스트 재생]으로 다시 확인해 주세요.",
+    "cls": "muted",
+    "focus": "test"
+   }
+  },
+  "L3": [
+   "가능 (25/10)원본 25개",
+   "가능 (25/10)원본 25개",
+   "가능 (25/4)원본 25개",
+   "가능 (25/10)원본 25개"
+  ],
+  "M1": {
+   "warn1": "정말 지울까요? 모은 별 7개, 한 판 1번, 만난 친구 8명, 최고 기록, 설정이 처음 상태로 돌아가요. 되돌릴 수 없어요.",
+   "afterConflict": {
+    "text": "다른 창에서 기록이 바뀌었어요. 아래 최신 기록으로 다시 확인해 주세요.정말 지울까요? 모은 별 9개, 한 판 2번, 만난 친구 10명, 최고 기록, 설정이 처음 상태로 돌아가요. 되돌릴 수 없어요.네, 기록을 지울게요취소",
+    "stored": 9
+   },
+   "warn2": "정말 지울까요? 모은 별 9개, 한 판 2번, 만난 친구 10명, 최고 기록, 설정이 처음 상태로 돌아가요. 되돌릴 수 없어요.",
+   "afterRaceConflict": {
+    "res": {
+     "saved": false,
+     "conflict": true
+    },
+    "warn": "정말 지울까요? 모은 별 14개, 한 판 4번, 만난 친구 11명, 최고 기록, 설정이 처음 상태로 돌아가요. 되돌릴 수 없어요.",
+    "status": "다른 창에서 기록이 바뀌었어요. 아래 최신 기록으로 다시 확인해 주세요.",
+    "stored": 14,
+    "focus": "취소"
+   },
+   "afterConfirm": {
+    "text": "기록을 지웠어요. 별 0개에서 다시 시작해요.이 기기에 저장된 기록: 모은 별 0개, 한 판 0번, 만난 친구 8명기록 지우기",
+    "stored": "{\"version\":1,\"stars\":0,\"rounds\":0,\"best\":{},\"met\":[\"solbami\",\"dalpong\",\"borong\",\"mulbit\",\"noari\",\"jeomsol\",\"songul\",\"sonamu\"],\"unlocked\":[],\"fresh\":[],\"settings\":{\"sound\":true,\"reduceMotion\":false},\"sync\":{\"generation\":1,\"counts\":\"\",\"changes\":{\"sound\":0,\"reduceMotion\":0},\"reset\":true}}"
+   }
+  },
+  "errors": []
+ },
+ "errors": {},
+ "M6": {
+  "before": {
+   "title": "도감 별 +1 (카드 완료) · 모은 별 1개",
+   "text": "별 2개 더 모으면 숨은 친구를 만나요.",
+   "bar": "33%",
+   "stored": 1
+  },
+  "after": {
+   "title": "도감 별 +1 (카드 완료) · 모은 별 3개",
+   "text": "별 3개 더 모으면 숨은 친구를 만나요.",
+   "bar": "0%",
+   "stored": 3
+  }
+ },
+ "L1": {
+  "n0": "(none)",
+  "n1": "no switch in collection",
+  "n2": null
+ },
+ "errorsM6": [],
+ "L4": {
+  "start": [
+   {
+    "cls": "img-fallback buddy__img",
+    "text": "솔밤이기본",
+    "w": 84,
+    "h": 84,
+    "clipped": false
+   }
+  ],
+  "brokenVisible": [
+   1
+  ],
+  "dex": [
+   {
+    "text": "솔밤이기본",
+    "w": 0,
+    "h": 0,
+    "clipped": false
+   },
+   {
+    "text": "솔밤이기본",
+    "w": 114,
+    "h": 114,
+    "clipped": false
+   },
+   {
+    "text": "달퐁기본",
+    "w": 114,
+    "h": 114,
+    "clipped": false
+   }
+  ],
+  "axe": [
+   "label-content-name-mismatch:1 button[aria-label=\"소나무에게 말 걸기\"]"
+  ],
+  "errs": []
+ },
+ "reduced": {
+  "start": 0,
+  "result": 0,
+  "errors": []
+ },
+ "crash": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.stop__card--level').first() to be visible\u001b[22m\n"
+}

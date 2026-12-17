@@ -1,0 +1,2902 @@
+{
+ "base": "http://127.0.0.1:8095/",
+ "flows": {
+  "390": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\non\nso\ndo\nat\nup\nI\nwe\nme\nif\nus\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nme\nat\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 3개\n\n최고예요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 3번\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nhe\nat\ndo\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +3 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감에서 만나 봐요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 2개를 맞혔어요.\n\n처음에 맞힌 문제 2 / 10\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nso\nof\na\nno\nit\ndo\nup\nus\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +1 · 모은 별 7개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요."
+  },
+  "768": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nme\nwe\nto\nI\nis\nin\nas\nus\non\nmy\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nup\nus\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 새벽에게 인사해요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nat\nup\nso\nas\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n끝까지 해냈어요! 배운 단어를 친구에게 말해요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 2개를 맞혔어요.\n\n처음에 맞힌 문제 2 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nup\nin\nit\nbe\nwe\nI\nmy\nan\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요"
+  },
+  "820": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nhe\nme\nin\ndo\nso\nwe\nif\nas\non\nno\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 ",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\ndo\nI\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 새벽에게 인사해요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nin\nis\nus\nbe\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n끝까지 해냈어요! 배운 단어를 친구에게 말해요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 4개를 맞혔어요.\n\n처음에 맞힌 문제 4 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nof\nI\nmy\nup\nto\nin\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감에서 "
+  },
+  "1024": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nby\nas\nmy\nup\nus\nI\nto\nit\nif\nis\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nus\nby\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 새벽에게 인사해요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 3개\n\n최고예요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 3번\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nno\nbe\ndo\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +3 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감에서 만나 봐요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 4개를 맞혔어요.\n\n처음에 맞힌 문제 4 / 10\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\non\nas\nto\nus\nwe\nme\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +1 · 모은 별 7개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n끝까지 해냈어요! 배운 단어를 친구에게 말해요."
+  },
+  "1180": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nso\nus\nto\nan\nit\nno\nmy\nin\na\nI\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모으",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nI\nat\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 새벽에게 인사해요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nit\na\nup\nis\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n끝까지 해냈어요! 배운 단어를 친구에게 말해요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 1개를 맞혔어요.\n\n처음에 맞힌 문제 1 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nof\na\nhe\nis\nbe\nus\nif\nup\nso\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, "
+  },
+  "1280": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nto\nmy\nan\nbe\nor\ndo\nme\nat\nby\nI\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nof\nmy\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 3개\n\n최고예요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 3번\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nmy\na\nas\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +3 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감에서 만나 봐요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 0개를 맞혔어요.\n\n처음에 맞힌 문제 0 / 10\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nit\ngo\nwe\nbe\nas\nan\nup\na\nno\nif\n\n가장 마음에 드는 단어를 선생님께 들려 드려요.\n\n도감 별 +1 · 모은 별 7개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요."
+  },
+  "1366": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nby\nno\nis\nI\nit\ndo\nus\nso\nbe\nhe\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nis\nso\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nup\ndo\nbe\nus\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 2개를 맞혔어요.\n\n처음에 맞힌 문제 2 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nby\nI\non\nif\nno\nis\nit\nwe\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요"
+  },
+  "1707": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nit\nif\nno\nso\nof\nup\nby\nor\nmy\nis\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 ",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nup\nso\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nby\nbe\nso\nan\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 4개를 맞혔어요.\n\n처음에 맞힌 문제 4 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nis\nif\nme\nus\ngo\nin\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감에서"
+  },
+  "1920": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nas\nby\nno\nus\nme\nor\nhe\nwe\nbe\nif\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 ",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nwe\nan\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nmy\nor\nin\ngo\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 3개를 맞혔어요.\n\n처음에 맞힌 문제 3 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\ndo\nas\nit\nI\nhe\nme\nat\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n반가워요, 도람! 도감"
+  }
+ },
+ "axe": [
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "06-result-flash@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "11-result-match@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "06-result-flash@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "14-result-context@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1707"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "06-result-flash@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "10-match@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1920"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "10-match@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "10-match@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "11-result-match@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1280"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 2
+    }
+   ],
+   "label": "06-result-flash@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "09-result-listen@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "11-result-match@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1180"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "11-result-match@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "14-result-context@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1024"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "06-result-flash@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "09-result-listen@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "10-match@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@820"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@768"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "01-start@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "02-soundcheck@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 2
+    }
+   ],
+   "label": "03-levels@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 2
+    }
+   ],
+   "label": "04-activities@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "05-flash@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "07-listen@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "08-listen-wrong@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "09-result-listen@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 2
+    }
+   ],
+   "label": "10-match@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "11-result-match@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "12-context@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "13-context-solved@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "15-collection@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@390"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 19
+    }
+   ],
+   "label": "17-check@390"
+  }
+ ],
+ "small": {},
+ "overflow": {
+  "01-start@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "02-soundcheck@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "03-levels@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "04-activities@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "05-flash@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "06-result-flash@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "07-listen@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "08-listen-wrong@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "09-result-listen@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "10-match@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "11-result-match@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "12-context@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "13-context-solved@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "14-result-context@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "15-collection@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "16-friend@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "17-check@1707": {
+   "scrollWidth": 1707,
+   "innerWidth": 1707,
+   "horizontal": false
+  },
+  "01-start@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "02-soundcheck@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "03-levels@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "04-activities@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "05-flash@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "06-result-flash@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "07-listen@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "08-listen-wrong@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "09-result-listen@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "10-match@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "11-result-match@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "12-context@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "13-context-solved@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "14-result-context@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "15-collection@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "16-friend@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "17-check@1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "horizontal": false
+  },
+  "01-start@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "02-soundcheck@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "03-levels@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "04-activities@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "05-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "06-result-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "07-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "08-listen-wrong@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "09-result-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "10-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "11-result-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "12-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "13-context-solved@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "14-result-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "15-collection@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "16-friend@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "17-check@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "01-start@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "02-soundcheck@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "03-levels@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "04-activities@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "05-flash@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "06-result-flash@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "07-listen@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "08-listen-wrong@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "09-result-listen@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "10-match@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "11-result-match@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "12-context@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "13-context-solved@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "14-result-context@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "15-collection@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "16-friend@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "17-check@1280": {
+   "scrollWidth": 1280,
+   "innerWidth": 1280,
+   "horizontal": false
+  },
+  "01-start@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "02-soundcheck@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "03-levels@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "04-activities@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "05-flash@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "06-result-flash@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "07-listen@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "08-listen-wrong@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "09-result-listen@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "10-match@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "11-result-match@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "12-context@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "13-context-solved@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "14-result-context@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "15-collection@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "16-friend@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "17-check@1180": {
+   "scrollWidth": 1180,
+   "innerWidth": 1180,
+   "horizontal": false
+  },
+  "01-start@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "02-soundcheck@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "03-levels@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "04-activities@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "05-flash@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "06-result-flash@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "07-listen@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "08-listen-wrong@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "09-result-listen@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "10-match@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "11-result-match@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "12-context@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "13-context-solved@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "14-result-context@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "15-collection@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "16-friend@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "17-check@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "01-start@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "02-soundcheck@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "03-levels@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "04-activities@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "05-flash@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "06-result-flash@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "07-listen@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "08-listen-wrong@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "09-result-listen@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "10-match@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "11-result-match@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "12-context@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "13-context-solved@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "14-result-context@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "15-collection@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "16-friend@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "17-check@820": {
+   "scrollWidth": 820,
+   "innerWidth": 820,
+   "horizontal": false
+  },
+  "01-start@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "02-soundcheck@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "03-levels@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "04-activities@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "05-flash@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "06-result-flash@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "07-listen@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "08-listen-wrong@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "09-result-listen@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "10-match@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "11-result-match@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "12-context@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "13-context-solved@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "14-result-context@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "15-collection@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "16-friend@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "17-check@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "01-start@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "02-soundcheck@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "03-levels@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "04-activities@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "05-flash@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "06-result-flash@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "07-listen@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "08-listen-wrong@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "09-result-listen@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "10-match@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "11-result-match@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "12-context@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "13-context-solved@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "14-result-context@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "15-collection@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "16-friend@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "17-check@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  }
+ },
+ "console": [],
+ "pageErrors": [],
+ "external": [],
+ "keyboard": {
+  "steps": [
+   "/소리 확인/ after 2 tabs",
+   "/^네$/ after 8 tabs",
+   "/레벨 1/ after 1 tabs",
+   "/듣고 고르기/ after 2 tabs",
+   "/^\\s*an\\s*$/ after 3 tabs",
+   "/^\\s*so\\s*$/ after 2 tabs",
+   "/^\\s*us\\s*$/ after 3 tabs",
+   "/^\\s*or\\s*$/ after 3 tabs",
+   "/^\\s*by\\s*$/ after 2 tabs",
+   "/^\\s*up\\s*$/ after 3 tabs",
+   "/^\\s*me\\s*$/ after 2 tabs",
+   "/^\\s*he\\s*$/ after 2 tabs",
+   "/^\\s*a\\s*$/ after 2 tabs",
+   "/^\\s*we\\s*$/ after 3 tabs",
+   "/다른 활동/ after 3 tabs",
+   "/짝 맞추기/ after 3 tabs"
+  ],
+  "focusInvisible": [],
+  "ok": true,
+  "matchCardFlipByKeyboard": true
+ },
+ "reduced": {
+  "htmlClass": "is-reduced",
+  "animsAfterCorrect": [],
+  "particles": 0,
+  "normalAnimsAfterCorrect": [
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "transform",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "Animation",
+    "duration": 180,
+    "iterations": 1,
+    "target": "bubble mg-borong"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 260,
+    "iterations": 1,
+    "target": "trail__step is-done"
+   },
+   {
+    "name": "Animation",
+    "duration": 320,
+    "iterations": 1,
+    "target": "buddy__img"
+   },
+   {
+    "name": "Animation",
+    "duration": 180,
+    "iterations": 1,
+    "target": "bubble mg-borong"
+   }
+  ]
+ },
+ "silent": {
+  "after4500": "Sight Words\n\n몽글 단어숲\n\n숲 친구들과 영어 단어를 듣고, 고르고, 짝 지어 봐요.\n\n솔밤이\n숲에 가기 전에 ‘소리 확인’을 눌러요.\n\n소리 확인\n\n이어폰을 끼고 버튼을 눌러 보세요.\n\n소리 확인\n\n음성: Microsoft Mark - English (United States) · en-US",
+  "afterClick20s": "Sight Words\n\n몽글 단어숲\n\n숲 친구들과 영어 단어를 듣고, 고르고, 짝 지어 봐요.\n\n솔밤이\n인사가 들렸으면 ‘네’를 눌러요.\n\n소리 확인\n\n소리가 잘 들리나요?\n\n네\n다시 듣기\n\n음성: Microsoft Mark - English (United States) · en-US",
+  "voices": 4,
+  "console": [],
+  "pageErrors": []
+ },
+ "storage": {
+  "reachedResult": true,
+  "text": "듣고 고르기 결과\n레벨 1\n\n별 3개\n\n최고예요!\n\n처음 듣고 10문제를 바로 골랐어요.\n\n처음에 맞힌 문제 10 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n모두 첫 번에 맞혔어요! 헷갈",
+  "pageErrors": [],
+  "console": []
+ },
+ "firstLoad": {
+  "imageBytes": 58892,
+  "totalBytes": 370770,
+  "images": [
+   "assets/characters/solbami-thinking-256.webp 12350",
+   "assets/characters/solbami-256.webp 11754",
+   "assets/characters/solbami-happy-256.webp 11166",
+   "assets/characters/solbami-thinking-256.webp 12350",
+   "assets/characters/solbami-surprised-256.webp 11272"
+  ]
+ }
+}

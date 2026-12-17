@@ -1,0 +1,3 @@
+{"event":"prompt_session_provenance_rejected","reason":"foreign_child","producer":"native","selected_root_status":"usable","relation":"explicit-independent","timestamp":"2026-12-13T05:48:43.378Z","_ts":"2026-12-13T05:48:43.385Z"}
+{"event":"prompt_session_provenance_rejected","reason":"foreign_child","producer":"native","selected_root_status":"usable","relation":"explicit-independent","timestamp":"2026-12-13T06:24:41.833Z","_ts":"2026-12-13T06:24:41.836Z"}
+{"event":"prompt_session_provenance_rejected","reason":"foreign_child","producer":"native","selected_root_status":"usable","relation":"explicit-independent","timestamp":"2026-12-13T07:02:12.000Z","_ts":"2026-12-13T07:02:12.007Z"}

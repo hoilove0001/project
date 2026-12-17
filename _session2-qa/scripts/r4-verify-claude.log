@@ -1,0 +1,49 @@
+=== r4-lost-after-reset
+results: { reset: true, r2: true, rB: true, rT: true } events per tab: [ 3, 3, 2 ]
+72 delivery orders tried. Expected: rounds=3 stars=6 best={"L1:listen":1,"L2:match":2,"L1:context":3}
+  72 orders -> rounds=3 stars=6 best={"L1:listen":1,"L1:context":3,"L2:match":2}
+=== r4-reset-semantics
+(1) round saved between reset()'s final re-read and its write
+  call results: {"studentRound":true,"asked":"3 stars","reset":{"saved":true,"conflict":false}}
+  1/1 delivery orders -> rounds=1 stars=2 best={"L2:match":2}
+  M1 expectation: the L2:match round was not in `asked`, so it must survive (or reset must report conflict).
+
+(2a) overwritten (not yet restored) round, then confirmed reset
+  call results: {"ghost":true,"teacherRound":true,"asked":"4/2","reset":true}
+  2/2 delivery orders -> rounds=1 stars=2 best={"L2:match":2}
+(2b) same as (2a) + A saves one more round that lands right after the reset write
+  call results: {"ghost":true,"teacherRound":true,"asked":"4/2","reset":true,"afterReset":true}
+  4/4 delivery orders -> rounds=2 stars=3 best={"L1:flash":1,"L2:match":2}
+  (2a) deletes the overwritten L2:match round; (2b) keeps it. Only difference: an unrelated later save by A.
+=== r4-resurrect
+writes/flags: { reset1: true, r2: true, r3: true, asked: '2/1', reset2: true } events for A: 3 events for T: 1
+A order 012 / T order 0: ok (empty after reset #2)
+A order 021 / T order 0: ok (empty after reset #2)
+A order 102 / T order 0: ok (empty after reset #2)
+A order 120 / T order 0: ok (empty after reset #2)
+A order 201 / T order 0: ok (empty after reset #2)
+A order 210 / T order 0: ok (empty after reset #2)
+0/6 delivery orders end with data the teacher deleted in reset #2
+=== r4-empty-key-reset
+reset={"saved":true} round.saved=true deliver A first -> rounds=1 stars=3 sound=false
+reset={"saved":true} round.saved=true deliver T first -> rounds=1 stars=3 sound=false
+expected in both orders: rounds=1 stars=3 sound=false
+=== r4-size
+1 round per page load      : {"firstUtf8":0,"firstUtf16":0,"marks":{"100":{"utf8":1754,"utf16":2388},"365":{"utf8":2012,"utf16":2632},"1095":{"utf8":1806,"utf16":2444},"1460":{"utf8":1701,"utf16":2346},"1825":{"utf8":2061,"utf16":2682},"2190":{"utf8":1956,"utf16":2584}}}
+dex only (markSeen/setting): {"firstUtf8":0,"firstUtf16":0,"marks":{"100":{"utf8":1532,"utf16":1944},"365":{"utf8":1791,"utf16":2190},"1095":{"utf8":1583,"utf16":1998},"1460":{"utf8":1476,"utf16":1896},"1825":{"utf8":1838,"utf16":2236},"2190":{"utf8":1731,"utf16":2134}}}
+12 rounds x3 stars per load: {"firstUtf8":0,"firstUtf16":0,"marks":{"100":{"utf8":2049,"utf16":2978},"365":{"utf8":2428,"utf16":3464},"1095":{"utf8":2122,"utf16":3076}}}
+=== r4-noop-warning
+A.fresh before = [ 'saebyeok' ]  markSeen results = [{"saved":true,"unchanged":true}]
+A sees sound = true  setSetting(sound, false ) -> {"saved":true,"unchanged":true}
+storage writes never failed; noteSave() would still set S.saveFailed = true
+=== r4-fuzz 2000 1 3
+opts={"tabs":3,"steps":12,"p":0.25,"maxDepth":3,"resetWeight":1,"flush":"random"} seeds=2000
+M1_TOCTOU: 523 seeds (first seed 1: M1_TOCTOU asked.stars=3 overwritten.stars=3)
+EXTRA_ROUNDS: 268 seeds (first seed 8: EXTRA_ROUNDS final=16 expected<=15 | EXTRA_STARS final=30 expected<=27 | M1_TOCTOU asked.stars=1 overwritten.stars=4)
+EXTRA_STARS: 277 seeds (first seed 8: EXTRA_ROUNDS final=16 expected<=15 | EXTRA_STARS final=30 expected<=27 | M1_TOCTOU asked.stars=1 overwritten.stars=4)
+STALE_BEST: 167 seeds (first seed 30: EXTRA_ROUNDS final=9 expected<=8 | EXTRA_STARS final=14 expected<=13 | STALE_BEST L2:context=1 expected 0 | M1_TOCTOU asked.stars=0 overwritten.stars=1 | M1_TOCTOU asked.stars=3 overwritten.stars=7 | M1_TOCTOU asked.stars=10 overwritten.stars=11)
+SEEN_RESURRECTED: 13 seeds (first seed 207: SEEN_RESURRECTED doram)
+LOST_ROUNDS: 2 seeds (first seed 991: LOST_ROUNDS final=2 expected>=3 | LOST_STARS final=2 expected>=6 | LOST_BEST L1:context | LOST_BEST L2:context | M1_TOCTOU asked.stars=7 overwritten.stars=2)
+LOST_STARS: 2 seeds (first seed 991: LOST_ROUNDS final=2 expected>=3 | LOST_STARS final=2 expected>=6 | LOST_BEST L1:context | LOST_BEST L2:context | M1_TOCTOU asked.stars=7 overwritten.stars=2)
+LOST_BEST: 2 seeds (first seed 991: LOST_ROUNDS final=2 expected>=3 | LOST_STARS final=2 expected>=6 | LOST_BEST L1:context | LOST_BEST L2:context | M1_TOCTOU asked.stars=7 overwritten.stars=2)
+ALLDONE

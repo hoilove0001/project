@@ -1,0 +1,11 @@
+✔ PRD 6.5 기준 B는 0~3회 3별, 4~6회 2별, 7회 이상 1별 (0.3185ms)
+ℹ tests 158
+ℹ suites 0
+ℹ pass 158
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6855.0778
+에셋 검사 통과 | 파일 128개, 참조 128개(생성 경로 128개 포함), 합계 3252714 B
+syntax-done

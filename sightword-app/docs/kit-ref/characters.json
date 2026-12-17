@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "solbami",
+    "name": "솔밤이",
+    "english": "Solbami",
+    "species": "레서판다",
+    "role": "숲길 안내원",
+    "description": "갈림길마다 꼬리의 줄무늬를 하나씩 세며 길을 외워요. 청록색 가방에는 가장 조용한 산책길을 그린 지도가 들어 있어요.",
+    "greeting": "어디까지 걸어 볼까요? 목적지를 골라 주세요.",
+    "alt": "레서판다 솔밤이의 기본 표정. 청록 가방을 메고 앞발을 들어 인사해요.",
+    "assets": {
+      "png": "assets/characters/solbami.png",
+      "webp": "assets/characters/solbami.webp",
+      "small": "assets/characters/solbami-256.webp"
+    },
+    "palette": {
+      "field": "#ffaf7d",
+      "ink": "#662f20",
+      "tint": "#ffe5cc"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "청록 가방을 메고 앞발을 들어 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "레서판다 솔밤이의 기본 표정. 청록 가방을 메고 앞발을 들어 인사해요.",
+        "message": "어디까지 걸어 볼까요? 목적지를 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/solbami.png",
+          "webp": "assets/characters/solbami.webp",
+          "small": "assets/characters/solbami-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "꼬리를 옆으로 말고 두 앞발을 활짝 펴 달려요.",
+        "useCase": "완료·축하",
+        "alt": "레서판다 솔밤이의 기쁨 표정. 꼬리를 옆으로 말고 두 앞발을 활짝 펴 달려요.",
+        "message": "도착했어요! 오늘은 여기까지 걸었네요.",
+        "assets": {
+          "png": "assets/characters/solbami-happy.png",
+          "webp": "assets/characters/solbami-happy.webp",
+          "small": "assets/characters/solbami-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "접이식 지도를 펴서 갈림길을 살펴봐요.",
+        "useCase": "검토·탐색",
+        "alt": "레서판다 솔밤이의 생각 표정. 접이식 지도를 펴서 갈림길을 살펴봐요.",
+        "message": "숲길 지도를 펴서 가는 길을 확인할게요.",
+        "assets": {
+          "png": "assets/characters/solbami-thinking.png",
+          "webp": "assets/characters/solbami-thinking.webp",
+          "small": "assets/characters/solbami-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "두 앞발을 볼에 대고 한 발을 번쩍 들어요.",
+        "useCase": "입력 재확인",
+        "alt": "레서판다 솔밤이의 놀람 표정. 두 앞발을 볼에 대고 한 발을 번쩍 들어요.",
+        "message": "출발지가 비었어요. 어디서 떠날까요?",
+        "assets": {
+          "png": "assets/characters/solbami-surprised.png",
+          "webp": "assets/characters/solbami-surprised.webp",
+          "small": "assets/characters/solbami-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "dalpong",
+    "name": "달퐁",
+    "english": "Dalpong",
+    "species": "롭이어 토끼",
+    "role": "하루 기록가",
+    "description": "긴 귀 한쪽을 수첩에 끼워 어제 쓴 쪽을 표시해 둬요. 새 장을 펼치기 전에 자두색 리본을 매만지는 버릇이 있어요.",
+    "greeting": "수첩에 한 장을 남겨 뒀어요. 오늘은 무슨 일이 있었나요?",
+    "alt": "롭이어 토끼 달퐁의 기본 표정. 늘어진 귀 옆으로 분홍 발바닥을 보여 줘요.",
+    "assets": {
+      "png": "assets/characters/dalpong.png",
+      "webp": "assets/characters/dalpong.webp",
+      "small": "assets/characters/dalpong-256.webp"
+    },
+    "palette": {
+      "field": "#d7afe1",
+      "ink": "#58265b",
+      "tint": "#f5e8f7"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "늘어진 귀 옆으로 분홍 발바닥을 보여 줘요.",
+        "useCase": "시작·환영",
+        "alt": "롭이어 토끼 달퐁의 기본 표정. 늘어진 귀 옆으로 분홍 발바닥을 보여 줘요.",
+        "message": "수첩에 한 장을 남겨 뒀어요. 오늘은 무슨 일이 있었나요?",
+        "assets": {
+          "png": "assets/characters/dalpong.png",
+          "webp": "assets/characters/dalpong.webp",
+          "small": "assets/characters/dalpong-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "긴 귀를 펼치며 두 앞발을 들어 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "롭이어 토끼 달퐁의 기쁨 표정. 긴 귀를 펼치며 두 앞발을 들어 웃어요.",
+        "message": "오늘의 기록이 한 장 늘었어요!",
+        "assets": {
+          "png": "assets/characters/dalpong-happy.png",
+          "webp": "assets/characters/dalpong-happy.webp",
+          "small": "assets/characters/dalpong-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "초록 수첩을 펼치고 기록을 읽어요.",
+        "useCase": "검토·탐색",
+        "alt": "롭이어 토끼 달퐁의 생각 표정. 초록 수첩을 펼치고 기록을 읽어요.",
+        "message": "방금 적은 문장을 천천히 읽어 볼까요?",
+        "assets": {
+          "png": "assets/characters/dalpong-thinking.png",
+          "webp": "assets/characters/dalpong-thinking.webp",
+          "small": "assets/characters/dalpong-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "눈이 동그래져 두 앞발을 리본 옆까지 올려요.",
+        "useCase": "입력 재확인",
+        "alt": "롭이어 토끼 달퐁의 놀람 표정. 눈이 동그래져 두 앞발을 리본 옆까지 올려요.",
+        "message": "아직 빈 페이지예요. 한 줄만 적어도 좋아요.",
+        "assets": {
+          "png": "assets/characters/dalpong-surprised.png",
+          "webp": "assets/characters/dalpong-surprised.webp",
+          "small": "assets/characters/dalpong-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "mulbit",
+    "name": "물빛",
+    "english": "Mulbit",
+    "species": "수달",
+    "role": "보물 보관인",
+    "description": "조개껍데기 안쪽에 햇빛을 비춰 색을 구별해요. 노란 목수건에는 가장 아끼는 조개를 한 개만 싸 둬요.",
+    "greeting": "마음에 드는 걸 발견하면 여기 모아 두세요.",
+    "alt": "수달 물빛의 기본 표정. 노란 목수건을 두르고 고개를 기울여 인사해요.",
+    "assets": {
+      "png": "assets/characters/mulbit.png",
+      "webp": "assets/characters/mulbit.webp",
+      "small": "assets/characters/mulbit-256.webp"
+    },
+    "palette": {
+      "field": "#84d4cf",
+      "ink": "#174746",
+      "tint": "#d8f5f2"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "노란 목수건을 두르고 고개를 기울여 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "수달 물빛의 기본 표정. 노란 목수건을 두르고 고개를 기울여 인사해요.",
+        "message": "마음에 드는 걸 발견하면 여기 모아 두세요.",
+        "assets": {
+          "png": "assets/characters/mulbit.png",
+          "webp": "assets/characters/mulbit.webp",
+          "small": "assets/characters/mulbit-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "한쪽 뒷발을 뻗으며 앞발을 맞대며 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "수달 물빛의 기쁨 표정. 한쪽 뒷발을 뻗으며 앞발을 맞대며 웃어요.",
+        "message": "보관함에 쏙! 다음에도 여기서 만나요.",
+        "assets": {
+          "png": "assets/characters/mulbit-happy.png",
+          "webp": "assets/characters/mulbit-happy.webp",
+          "small": "assets/characters/mulbit-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "분홍 조개껍데기를 두 앞발에 올려 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "수달 물빛의 생각 표정. 분홍 조개껍데기를 두 앞발에 올려 살펴요.",
+        "message": "이미 모아 둔 것과 같은지 살펴볼게요.",
+        "assets": {
+          "png": "assets/characters/mulbit-thinking.png",
+          "webp": "assets/characters/mulbit-thinking.webp",
+          "small": "assets/characters/mulbit-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "꼬리를 짚고 주저앉아 네 발을 번쩍 들어요.",
+        "useCase": "입력 재확인",
+        "alt": "수달 물빛의 놀람 표정. 꼬리를 짚고 주저앉아 네 발을 번쩍 들어요.",
+        "message": "어느 보관함에 넣을지 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/mulbit-surprised.png",
+          "webp": "assets/characters/mulbit-surprised.webp",
+          "small": "assets/characters/mulbit-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "saebyeok",
+    "name": "새벽",
+    "english": "Saebyeok",
+    "species": "물총새",
+    "role": "강변 관찰자",
+    "description": "물이 잔잔해지는 새벽마다 쌍안경으로 물결을 훑어요. 주황빛 배가 수면에 비치면 아침 관찰을 마칠 시간이에요.",
+    "greeting": "강 너머까지 살펴볼게요. 무엇을 찾고 있나요?",
+    "alt": "물총새 새벽의 기본 표정. 파란 날개 하나를 들어 인사해요.",
+    "assets": {
+      "png": "assets/characters/saebyeok.png",
+      "webp": "assets/characters/saebyeok.webp",
+      "small": "assets/characters/saebyeok-256.webp"
+    },
+    "palette": {
+      "field": "#8bbedf",
+      "ink": "#173d63",
+      "tint": "#e0effc"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "파란 날개 하나를 들어 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "물총새 새벽의 기본 표정. 파란 날개 하나를 들어 인사해요.",
+        "message": "강 너머까지 살펴볼게요. 무엇을 찾고 있나요?",
+        "assets": {
+          "png": "assets/characters/saebyeok.png",
+          "webp": "assets/characters/saebyeok.webp",
+          "small": "assets/characters/saebyeok-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "부리를 활짝 벌리고 두 날개를 높이 펴요.",
+        "useCase": "완료·축하",
+        "alt": "물총새 새벽의 기쁨 표정. 부리를 활짝 벌리고 두 날개를 높이 펴요.",
+        "message": "찾았어요! 원하는 결과가 맞는지 살펴보세요.",
+        "assets": {
+          "png": "assets/characters/saebyeok-happy.png",
+          "webp": "assets/characters/saebyeok-happy.webp",
+          "small": "assets/characters/saebyeok-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "날개로 감싼 쌍안경을 내려다봐요.",
+        "useCase": "검토·탐색",
+        "alt": "물총새 새벽의 생각 표정. 날개로 감싼 쌍안경을 내려다봐요.",
+        "message": "조건에 맞는 항목을 하나씩 찾고 있어요.",
+        "assets": {
+          "png": "assets/characters/saebyeok-thinking.png",
+          "webp": "assets/characters/saebyeok-thinking.webp",
+          "small": "assets/characters/saebyeok-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "두 발을 앞으로 내밀고 부리를 크게 벌려요.",
+        "useCase": "입력 재확인",
+        "alt": "물총새 새벽의 놀람 표정. 두 발을 앞으로 내밀고 부리를 크게 벌려요.",
+        "message": "찾는 결과가 없어요. 조건을 하나 줄여 볼까요?",
+        "assets": {
+          "png": "assets/characters/saebyeok-surprised.png",
+          "webp": "assets/characters/saebyeok-surprised.webp",
+          "small": "assets/characters/saebyeok-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "doram",
+    "name": "도람",
+    "english": "Doram",
+    "species": "아기 사슴",
+    "role": "계절 달력지기",
+    "description": "나뭇잎이 처음 물든 날을 해마다 달력에 적어요. 산호색 리본과 꼭 같은 빛깔의 잎을 찾으면 단풍 소식을 전해요.",
+    "greeting": "기다리는 날이 있나요? 달력에 표시해 둘게요.",
+    "alt": "아기 사슴 도람의 기본 표정. 붉은 리본 옆으로 한쪽 발굽을 들어요.",
+    "assets": {
+      "png": "assets/characters/doram.png",
+      "webp": "assets/characters/doram.webp",
+      "small": "assets/characters/doram-256.webp"
+    },
+    "palette": {
+      "field": "#edb193",
+      "ink": "#6b3b2f",
+      "tint": "#ffebd9"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "붉은 리본 옆으로 한쪽 발굽을 들어요.",
+        "useCase": "시작·환영",
+        "alt": "아기 사슴 도람의 기본 표정. 붉은 리본 옆으로 한쪽 발굽을 들어요.",
+        "message": "기다리는 날이 있나요? 달력에 표시해 둘게요.",
+        "assets": {
+          "png": "assets/characters/doram.png",
+          "webp": "assets/characters/doram.webp",
+          "small": "assets/characters/doram-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "눈을 감고 네 발을 띄워 힘차게 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "아기 사슴 도람의 기쁨 표정. 눈을 감고 네 발을 띄워 힘차게 뛰어요.",
+        "message": "약속한 날에 표시를 남겼어요!",
+        "assets": {
+          "png": "assets/characters/doram-happy.png",
+          "webp": "assets/characters/doram-happy.webp",
+          "small": "assets/characters/doram-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "초록 잎을 두 발굽으로 잡고 잎맥을 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "아기 사슴 도람의 생각 표정. 초록 잎을 두 발굽으로 잡고 잎맥을 살펴요.",
+        "message": "같은 시간에 다른 일정이 있는지 볼게요.",
+        "assets": {
+          "png": "assets/characters/doram-thinking.png",
+          "webp": "assets/characters/doram-thinking.webp",
+          "small": "assets/characters/doram-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "몸을 뒤로 젖히며 두 앞발을 들어요.",
+        "useCase": "입력 재확인",
+        "alt": "아기 사슴 도람의 놀람 표정. 몸을 뒤로 젖히며 두 앞발을 들어요.",
+        "message": "끝나는 날이 더 빨라요. 두 날짜를 다시 봐 주세요.",
+        "assets": {
+          "png": "assets/characters/doram-surprised.png",
+          "webp": "assets/characters/doram-surprised.webp",
+          "small": "assets/characters/doram-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "jeomsol",
+    "name": "점솔",
+    "english": "Jeomsol",
+    "species": "고슴도치",
+    "role": "수량 점검원",
+    "description": "사과를 셀 때마다 민트색 허리 가방에 씨앗 한 알을 넣어요. 가장 작은 사과도 빼놓지 않는 꼼꼼한 친구예요.",
+    "greeting": "바구니에 몇 개를 담아 볼까요?",
+    "alt": "고슴도치 점솔의 기본 표정. 민트색 가방을 차고 앞발로 인사해요.",
+    "assets": {
+      "png": "assets/characters/jeomsol.png",
+      "webp": "assets/characters/jeomsol.webp",
+      "small": "assets/characters/jeomsol-256.webp"
+    },
+    "palette": {
+      "field": "#a9ddbb",
+      "ink": "#234b3a",
+      "tint": "#e3f6e9"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "민트색 가방을 차고 앞발로 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "고슴도치 점솔의 기본 표정. 민트색 가방을 차고 앞발로 인사해요.",
+        "message": "바구니에 몇 개를 담아 볼까요?",
+        "assets": {
+          "png": "assets/characters/jeomsol.png",
+          "webp": "assets/characters/jeomsol.webp",
+          "small": "assets/characters/jeomsol-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "한 발을 들고 두 앞발을 활짝 펼쳐 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "고슴도치 점솔의 기쁨 표정. 한 발을 들고 두 앞발을 활짝 펼쳐 웃어요.",
+        "message": "세어 보니 수량이 딱 맞아요!",
+        "assets": {
+          "png": "assets/characters/jeomsol-happy.png",
+          "webp": "assets/characters/jeomsol-happy.webp",
+          "small": "assets/characters/jeomsol-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "빨간 사과를 두 앞발로 꼭 쥐고 살펴봐요.",
+        "useCase": "검토·탐색",
+        "alt": "고슴도치 점솔의 생각 표정. 빨간 사과를 두 앞발로 꼭 쥐고 살펴봐요.",
+        "message": "담은 개수와 남은 개수를 맞춰 보고 있어요.",
+        "assets": {
+          "png": "assets/characters/jeomsol-thinking.png",
+          "webp": "assets/characters/jeomsol-thinking.webp",
+          "small": "assets/characters/jeomsol-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "양쪽 볼에 앞발을 대고 다리를 앞으로 뻗어요.",
+        "useCase": "입력 재확인",
+        "alt": "고슴도치 점솔의 놀람 표정. 양쪽 볼에 앞발을 대고 다리를 앞으로 뻗어요.",
+        "message": "수량은 한 개부터예요. 숫자를 다시 적어 주세요.",
+        "assets": {
+          "png": "assets/characters/jeomsol-surprised.png",
+          "webp": "assets/characters/jeomsol-surprised.webp",
+          "small": "assets/characters/jeomsol-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "podong",
+    "name": "포동",
+    "english": "Podong",
+    "species": "삼색고양이",
+    "role": "숲길 제빵사",
+    "description": "빵이 익어 가는 냄새를 맡으면 수염 끝이 먼저 움직여요. 초록 앞치마 주머니에는 단골들의 취향을 적은 쪽지가 가득해요.",
+    "greeting": "오늘은 어떤 빵을 골라 드릴까요?",
+    "alt": "삼색고양이 포동의 기본 표정. 초록 앞치마를 두르고 한쪽 앞발을 들어요.",
+    "assets": {
+      "png": "assets/characters/podong.png",
+      "webp": "assets/characters/podong.webp",
+      "small": "assets/characters/podong-256.webp"
+    },
+    "palette": {
+      "field": "#f6bc78",
+      "ink": "#613e19",
+      "tint": "#fff0d3"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "초록 앞치마를 두르고 한쪽 앞발을 들어요.",
+        "useCase": "시작·환영",
+        "alt": "삼색고양이 포동의 기본 표정. 초록 앞치마를 두르고 한쪽 앞발을 들어요.",
+        "message": "오늘은 어떤 빵을 골라 드릴까요?",
+        "assets": {
+          "png": "assets/characters/podong.png",
+          "webp": "assets/characters/podong.webp",
+          "small": "assets/characters/podong-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "눈을 감고 분홍 발바닥을 드러내며 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "삼색고양이 포동의 기쁨 표정. 눈을 감고 분홍 발바닥을 드러내며 뛰어요.",
+        "message": "고르신 빵을 한 봉지에 담았어요!",
+        "assets": {
+          "png": "assets/characters/podong-happy.png",
+          "webp": "assets/characters/podong-happy.webp",
+          "small": "assets/characters/podong-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "노릇하게 구운 빵을 코앞에 들고 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "삼색고양이 포동의 생각 표정. 노릇하게 구운 빵을 코앞에 들고 살펴요.",
+        "message": "주문하신 빵과 수량을 같이 볼까요?",
+        "assets": {
+          "png": "assets/characters/podong-thinking.png",
+          "webp": "assets/characters/podong-thinking.webp",
+          "small": "assets/characters/podong-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "꼬리를 치켜들고 두 앞발을 활짝 벌려요.",
+        "useCase": "입력 재확인",
+        "alt": "삼색고양이 포동의 놀람 표정. 꼬리를 치켜들고 두 앞발을 활짝 벌려요.",
+        "message": "한 가지가 빠졌어요. 받을 시간을 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/podong-surprised.png",
+          "webp": "assets/characters/podong-surprised.webp",
+          "small": "assets/characters/podong-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "huchu",
+    "name": "후추",
+    "english": "Huchu",
+    "species": "웰시코기",
+    "role": "운동 짝꿍",
+    "description": "공이 한 번 튀는 동안 짧은 다리로 세 걸음이나 달려요. 파란 반다나를 두르면 누구보다 먼저 운동장에 나와 있어요.",
+    "greeting": "준비됐나요? 오늘의 운동을 골라 봐요.",
+    "alt": "웰시코기 후추의 기본 표정. 파란 목수건을 두르고 앞발을 흔들어요.",
+    "assets": {
+      "png": "assets/characters/huchu.png",
+      "webp": "assets/characters/huchu.webp",
+      "small": "assets/characters/huchu-256.webp"
+    },
+    "palette": {
+      "field": "#8bb3ef",
+      "ink": "#263e75",
+      "tint": "#e0ecff"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "파란 목수건을 두르고 앞발을 흔들어요.",
+        "useCase": "시작·환영",
+        "alt": "웰시코기 후추의 기본 표정. 파란 목수건을 두르고 앞발을 흔들어요.",
+        "message": "준비됐나요? 오늘의 운동을 골라 봐요.",
+        "assets": {
+          "png": "assets/characters/huchu.png",
+          "webp": "assets/characters/huchu.webp",
+          "small": "assets/characters/huchu-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "두 눈을 감고 한 발로 힘차게 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "웰시코기 후추의 기쁨 표정. 두 눈을 감고 한 발로 힘차게 뛰어요.",
+        "message": "끝까지 해냈어요! 물 한 모금 마셔요.",
+        "assets": {
+          "png": "assets/characters/huchu-happy.png",
+          "webp": "assets/characters/huchu-happy.webp",
+          "small": "assets/characters/huchu-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "빨간 공의 바느질 선을 내려다봐요.",
+        "useCase": "검토·탐색",
+        "alt": "웰시코기 후추의 생각 표정. 빨간 공의 바느질 선을 내려다봐요.",
+        "message": "남은 횟수를 같이 세어 볼게요.",
+        "assets": {
+          "png": "assets/characters/huchu-thinking.png",
+          "webp": "assets/characters/huchu-thinking.webp",
+          "small": "assets/characters/huchu-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "두 귀를 쫑긋 세우고 다리를 앞으로 차올려요.",
+        "useCase": "입력 재확인",
+        "alt": "웰시코기 후추의 놀람 표정. 두 귀를 쫑긋 세우고 다리를 앞으로 차올려요.",
+        "message": "잠깐, 몇 번 할지 먼저 정해 주세요.",
+        "assets": {
+          "png": "assets/characters/huchu-surprised.png",
+          "webp": "assets/characters/huchu-surprised.webp",
+          "small": "assets/characters/huchu-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "sonamu",
+    "name": "소나무",
+    "english": "Sonamu",
+    "species": "하늘다람쥐",
+    "role": "목표 수집가",
+    "description": "도토리를 하나 모을 때마다 이웃 나무로 한 번씩 날아가요. 자주색 목도리가 펄럭이는 곳이 오늘의 도착점이에요.",
+    "greeting": "오늘의 작은 목표를 하나 골라 볼까요?",
+    "alt": "하늘다람쥐 소나무의 기본 표정. 한쪽 앞발을 들어 날개막을 보여 줘요.",
+    "assets": {
+      "png": "assets/characters/sonamu.png",
+      "webp": "assets/characters/sonamu.webp",
+      "small": "assets/characters/sonamu-256.webp"
+    },
+    "palette": {
+      "field": "#c19eab",
+      "ink": "#542439",
+      "tint": "#f5e1e8"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "한쪽 앞발을 들어 날개막을 보여 줘요.",
+        "useCase": "시작·환영",
+        "alt": "하늘다람쥐 소나무의 기본 표정. 한쪽 앞발을 들어 날개막을 보여 줘요.",
+        "message": "오늘의 작은 목표를 하나 골라 볼까요?",
+        "assets": {
+          "png": "assets/characters/sonamu.png",
+          "webp": "assets/characters/sonamu.webp",
+          "small": "assets/characters/sonamu-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "두 팔과 다리를 활짝 펴고 날아올라요.",
+        "useCase": "완료·축하",
+        "alt": "하늘다람쥐 소나무의 기쁨 표정. 두 팔과 다리를 활짝 펴고 날아올라요.",
+        "message": "목표에 닿았어요! 도토리가 한 알 늘었네요.",
+        "assets": {
+          "png": "assets/characters/sonamu-happy.png",
+          "webp": "assets/characters/sonamu-happy.webp",
+          "small": "assets/characters/sonamu-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "커다란 도토리를 쥐고 무늬를 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "하늘다람쥐 소나무의 생각 표정. 커다란 도토리를 쥐고 무늬를 살펴요.",
+        "message": "목표까지 얼마나 남았는지 세고 있어요.",
+        "assets": {
+          "png": "assets/characters/sonamu-thinking.png",
+          "webp": "assets/characters/sonamu-thinking.webp",
+          "small": "assets/characters/sonamu-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "눈을 동그랗게 뜨고 날개막을 펼쳐요.",
+        "useCase": "입력 재확인",
+        "alt": "하늘다람쥐 소나무의 놀람 표정. 눈을 동그랗게 뜨고 날개막을 펼쳐요.",
+        "message": "목표가 비어 있어요. 먼저 할 일을 적어 주세요.",
+        "assets": {
+          "png": "assets/characters/sonamu-surprised.png",
+          "webp": "assets/characters/sonamu-surprised.webp",
+          "small": "assets/characters/sonamu-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "noari",
+    "name": "노아리",
+    "english": "Noari",
+    "species": "흰머리오목눈이",
+    "role": "숲속 우편배달부",
+    "description": "긴 꼬리로 균형을 잡고 가느다란 가지 끝까지 편지를 날라요. 겨자색 목도리가 보이면 숲속 친구들이 창문을 열어요.",
+    "greeting": "누구에게 마음을 전할까요?",
+    "alt": "흰머리오목눈이 노아리의 기본 표정. 긴 꼬리를 옆으로 내리고 날개로 인사해요.",
+    "assets": {
+      "png": "assets/characters/noari.png",
+      "webp": "assets/characters/noari.webp",
+      "small": "assets/characters/noari-256.webp"
+    },
+    "palette": {
+      "field": "#f4cc6c",
+      "ink": "#584218",
+      "tint": "#fff4cd"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "긴 꼬리를 옆으로 내리고 날개로 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "흰머리오목눈이 노아리의 기본 표정. 긴 꼬리를 옆으로 내리고 날개로 인사해요.",
+        "message": "누구에게 마음을 전할까요?",
+        "assets": {
+          "png": "assets/characters/noari.png",
+          "webp": "assets/characters/noari.webp",
+          "small": "assets/characters/noari-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "두 날개를 들어 올리고 한쪽 발을 뻗어요.",
+        "useCase": "완료·축하",
+        "alt": "흰머리오목눈이 노아리의 기쁨 표정. 두 날개를 들어 올리고 한쪽 발을 뻗어요.",
+        "message": "편지가 잘 도착했어요!",
+        "assets": {
+          "png": "assets/characters/noari-happy.png",
+          "webp": "assets/characters/noari-happy.webp",
+          "small": "assets/characters/noari-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "하트가 붙은 봉투를 양 날개로 감싸 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "흰머리오목눈이 노아리의 생각 표정. 하트가 붙은 봉투를 양 날개로 감싸 살펴요.",
+        "message": "보내기 전에 주소와 내용을 읽어 봐요.",
+        "assets": {
+          "png": "assets/characters/noari-thinking.png",
+          "webp": "assets/characters/noari-thinking.webp",
+          "small": "assets/characters/noari-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "날개를 펴고 부리를 동그랗게 벌려요.",
+        "useCase": "입력 재확인",
+        "alt": "흰머리오목눈이 노아리의 놀람 표정. 날개를 펴고 부리를 동그랗게 벌려요.",
+        "message": "받는 주소가 비어 있어요. 주소를 적어 주세요.",
+        "assets": {
+          "png": "assets/characters/noari-surprised.png",
+          "webp": "assets/characters/noari-surprised.webp",
+          "small": "assets/characters/noari-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "dusil",
+    "name": "두실",
+    "english": "Dusil",
+    "species": "알파카",
+    "role": "색실 배합가",
+    "description": "한 올은 햇볕에서, 한 올은 그늘에서 골라 실을 꼬아요. 가장 좋아하는 두 색은 장밋빛 숄에 나란히 들어 있어요.",
+    "greeting": "어떤 색부터 골라 볼까요?",
+    "alt": "알파카 두실의 기본 표정. 분홍 숄을 두르고 발굽 하나를 들어요.",
+    "assets": {
+      "png": "assets/characters/dusil.png",
+      "webp": "assets/characters/dusil.webp",
+      "small": "assets/characters/dusil-256.webp"
+    },
+    "palette": {
+      "field": "#ecabba",
+      "ink": "#6a2f4c",
+      "tint": "#ffe6ed"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "분홍 숄을 두르고 발굽 하나를 들어요.",
+        "useCase": "시작·환영",
+        "alt": "알파카 두실의 기본 표정. 분홍 숄을 두르고 발굽 하나를 들어요.",
+        "message": "어떤 색부터 골라 볼까요?",
+        "assets": {
+          "png": "assets/characters/dusil.png",
+          "webp": "assets/characters/dusil.webp",
+          "small": "assets/characters/dusil-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "눈을 감고 두 앞발을 펼치며 한 발로 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "알파카 두실의 기쁨 표정. 눈을 감고 두 앞발을 펼치며 한 발로 뛰어요.",
+        "message": "두 색이 잘 어울려요. 조합을 저장했어요!",
+        "assets": {
+          "png": "assets/characters/dusil-happy.png",
+          "webp": "assets/characters/dusil-happy.webp",
+          "small": "assets/characters/dusil-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "파란 실뭉치를 발굽 사이에 올려 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "알파카 두실의 생각 표정. 파란 실뭉치를 발굽 사이에 올려 살펴요.",
+        "message": "두 색을 나란히 놓고 비교해 볼게요.",
+        "assets": {
+          "png": "assets/characters/dusil-thinking.png",
+          "webp": "assets/characters/dusil-thinking.webp",
+          "small": "assets/characters/dusil-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "두 발굽을 가슴까지 올리고 뒷다리를 뻗어요.",
+        "useCase": "입력 재확인",
+        "alt": "알파카 두실의 놀람 표정. 두 발굽을 가슴까지 올리고 뒷다리를 뻗어요.",
+        "message": "같은 색을 두 번 골랐어요. 한쪽을 바꿔 볼까요?",
+        "assets": {
+          "png": "assets/characters/dusil-surprised.png",
+          "webp": "assets/characters/dusil-surprised.webp",
+          "small": "assets/characters/dusil-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "dubak",
+    "name": "두박",
+    "english": "Dubak",
+    "species": "카피바라",
+    "role": "산책 사진가",
+    "description": "파란 배낭에 카메라를 넣고 매일 같은 연못으로 가요. 셔터를 누르기 전에 두 박자 기다리면 꼭 재미있는 일이 생긴대요.",
+    "greeting": "산책 사진을 한 장 골라 주세요.",
+    "alt": "카피바라 두박의 기본 표정. 파란 배낭을 메고 앞발을 들어 인사해요.",
+    "assets": {
+      "png": "assets/characters/dubak.png",
+      "webp": "assets/characters/dubak.webp",
+      "small": "assets/characters/dubak-256.webp"
+    },
+    "palette": {
+      "field": "#b5b7ea",
+      "ink": "#373566",
+      "tint": "#e9ebfd"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "파란 배낭을 메고 앞발을 들어 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "카피바라 두박의 기본 표정. 파란 배낭을 메고 앞발을 들어 인사해요.",
+        "message": "산책 사진을 한 장 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/dubak.png",
+          "webp": "assets/characters/dubak.webp",
+          "small": "assets/characters/dubak-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "배낭을 멘 채 발을 들어 뛰며 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "카피바라 두박의 기쁨 표정. 배낭을 멘 채 발을 들어 뛰며 웃어요.",
+        "message": "사진첩에 새 풍경이 생겼어요!",
+        "assets": {
+          "png": "assets/characters/dubak-happy.png",
+          "webp": "assets/characters/dubak-happy.webp",
+          "small": "assets/characters/dubak-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "두 앞발로 카메라를 잡고 설정을 확인해요.",
+        "useCase": "검토·탐색",
+        "alt": "카피바라 두박의 생각 표정. 두 앞발로 카메라를 잡고 설정을 확인해요.",
+        "message": "올리기 전에 사진이 잘 보이는지 확인해요.",
+        "assets": {
+          "png": "assets/characters/dubak-thinking.png",
+          "webp": "assets/characters/dubak-thinking.webp",
+          "small": "assets/characters/dubak-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "입을 동그랗게 벌리고 발을 들어 올려요.",
+        "useCase": "입력 재확인",
+        "alt": "카피바라 두박의 놀람 표정. 입을 동그랗게 벌리고 발을 들어 올려요.",
+        "message": "사진을 열 수 없어요. 다른 파일을 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/dubak-surprised.png",
+          "webp": "assets/characters/dubak-surprised.webp",
+          "small": "assets/characters/dubak-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "padorong",
+    "name": "파도롱",
+    "english": "Padorong",
+    "species": "아기 점박이물범",
+    "role": "해안 길잡이",
+    "description": "주황색 목도리를 두르고 작은 가방에 나침반을 넣어 다녀요. 해무가 짙은 날에도 파도 소리로 어느 쪽이 해변인지 알아채요.",
+    "greeting": "지금 계신 곳에서 가까운 길을 찾아볼까요?",
+    "alt": "아기 점박이물범 파도롱의 기본 표정. 줄무늬 목도리를 두르고 한쪽 지느러미로 인사해요.",
+    "assets": {
+      "png": "assets/characters/padorong.png",
+      "webp": "assets/characters/padorong.webp",
+      "small": "assets/characters/padorong-256.webp"
+    },
+    "palette": {
+      "field": "#84c8dc",
+      "ink": "#214557",
+      "tint": "#def3f8"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "줄무늬 목도리를 두르고 한쪽 지느러미로 인사해요.",
+        "useCase": "시작·환영",
+        "alt": "아기 점박이물범 파도롱의 기본 표정. 줄무늬 목도리를 두르고 한쪽 지느러미로 인사해요.",
+        "message": "지금 계신 곳에서 가까운 길을 찾아볼까요?",
+        "assets": {
+          "png": "assets/characters/padorong.png",
+          "webp": "assets/characters/padorong.webp",
+          "small": "assets/characters/padorong-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "양 지느러미를 펼치고 꼬리를 들어 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "아기 점박이물범 파도롱의 기쁨 표정. 양 지느러미를 펼치고 꼬리를 들어 웃어요.",
+        "message": "위치를 찾았어요. 지도에 표시해 뒀어요!",
+        "assets": {
+          "png": "assets/characters/padorong-happy.png",
+          "webp": "assets/characters/padorong-happy.webp",
+          "small": "assets/characters/padorong-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "금빛 나침반 뚜껑을 열고 바늘을 살펴요.",
+        "useCase": "검토·탐색",
+        "alt": "아기 점박이물범 파도롱의 생각 표정. 금빛 나침반 뚜껑을 열고 바늘을 살펴요.",
+        "message": "현재 위치에서 어느 쪽이 가까운지 볼게요.",
+        "assets": {
+          "png": "assets/characters/padorong-thinking.png",
+          "webp": "assets/characters/padorong-thinking.webp",
+          "small": "assets/characters/padorong-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "두 지느러미를 볼에 대고 고개를 들어요.",
+        "useCase": "입력 재확인",
+        "alt": "아기 점박이물범 파도롱의 놀람 표정. 두 지느러미를 볼에 대고 고개를 들어요.",
+        "message": "위치가 보이지 않아요. 지명으로 찾아볼까요?",
+        "assets": {
+          "png": "assets/characters/padorong-surprised.png",
+          "webp": "assets/characters/padorong-surprised.webp",
+          "small": "assets/characters/padorong-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "badami",
+    "name": "바다미",
+    "english": "Badami",
+    "species": "고래상어",
+    "role": "바닷길 설계자",
+    "description": "등에 난 흰 점을 별자리처럼 이어 바닷길을 그려요. 돌아올 때는 다른 산호초를 지나도록 해도에 길을 두 개씩 표시해요.",
+    "greeting": "바다 건너 어디까지 가 보고 싶나요?",
+    "alt": "고래상어 바다미의 기본 표정. 작은 가방을 메고 한쪽 지느러미를 들어요.",
+    "assets": {
+      "png": "assets/characters/badami.png",
+      "webp": "assets/characters/badami.webp",
+      "small": "assets/characters/badami-256.webp"
+    },
+    "palette": {
+      "field": "#8fbfdd",
+      "ink": "#183f62",
+      "tint": "#e0f0fa"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "작은 가방을 메고 한쪽 지느러미를 들어요.",
+        "useCase": "시작·환영",
+        "alt": "고래상어 바다미의 기본 표정. 작은 가방을 메고 한쪽 지느러미를 들어요.",
+        "message": "바다 건너 어디까지 가 보고 싶나요?",
+        "assets": {
+          "png": "assets/characters/badami.png",
+          "webp": "assets/characters/badami.webp",
+          "small": "assets/characters/badami-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "배를 위로 젖히며 활짝 웃어요.",
+        "useCase": "완료·축하",
+        "alt": "고래상어 바다미의 기쁨 표정. 배를 위로 젖히며 활짝 웃어요.",
+        "message": "들를 곳을 모두 이었어요. 항로가 완성됐어요!",
+        "assets": {
+          "png": "assets/characters/badami-happy.png",
+          "webp": "assets/characters/badami-happy.webp",
+          "small": "assets/characters/badami-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "섬과 파도가 그려진 해도를 펼쳐 봐요.",
+        "useCase": "검토·탐색",
+        "alt": "고래상어 바다미의 생각 표정. 섬과 파도가 그려진 해도를 펼쳐 봐요.",
+        "message": "들르는 순서에 따라 거리를 비교하고 있어요.",
+        "assets": {
+          "png": "assets/characters/badami-thinking.png",
+          "webp": "assets/characters/badami-thinking.webp",
+          "small": "assets/characters/badami-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "지느러미를 펼치고 입을 동그랗게 벌려요.",
+        "useCase": "입력 재확인",
+        "alt": "고래상어 바다미의 놀람 표정. 지느러미를 펼치고 입을 동그랗게 벌려요.",
+        "message": "같은 곳을 두 번 골랐어요. 경유지를 확인해 주세요.",
+        "assets": {
+          "png": "assets/characters/badami-surprised.png",
+          "webp": "assets/characters/badami-surprised.webp",
+          "small": "assets/characters/badami-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "songul",
+    "name": "송울",
+    "english": "Songul",
+    "species": "천산갑",
+    "role": "흔적 감정가",
+    "description": "모래에 남은 발자국을 돋보기로 들여다보는 걸 좋아해요. 복숭앗빛 비늘 사이에 작은 모래알이 끼어도 관찰을 멈추지 않아요.",
+    "greeting": "함께 비교할 두 항목을 골라 주세요.",
+    "alt": "천산갑 송울의 기본 표정. 비늘 꼬리를 바닥에 대고 한쪽 앞발을 들어요.",
+    "assets": {
+      "png": "assets/characters/songul.png",
+      "webp": "assets/characters/songul.webp",
+      "small": "assets/characters/songul-256.webp"
+    },
+    "palette": {
+      "field": "#f5b69c",
+      "ink": "#643432",
+      "tint": "#ffe9df"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "비늘 꼬리를 바닥에 대고 한쪽 앞발을 들어요.",
+        "useCase": "시작·환영",
+        "alt": "천산갑 송울의 기본 표정. 비늘 꼬리를 바닥에 대고 한쪽 앞발을 들어요.",
+        "message": "함께 비교할 두 항목을 골라 주세요.",
+        "assets": {
+          "png": "assets/characters/songul.png",
+          "webp": "assets/characters/songul.webp",
+          "small": "assets/characters/songul-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "파란 목도리를 휘날리며 한 발로 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "천산갑 송울의 기쁨 표정. 파란 목도리를 휘날리며 한 발로 뛰어요.",
+        "message": "비교를 마쳤어요. 다른 곳에 표시를 남겼어요!",
+        "assets": {
+          "png": "assets/characters/songul-happy.png",
+          "webp": "assets/characters/songul-happy.webp",
+          "small": "assets/characters/songul-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "돋보기를 코앞에 들고 렌즈를 들여다봐요.",
+        "useCase": "검토·탐색",
+        "alt": "천산갑 송울의 생각 표정. 돋보기를 코앞에 들고 렌즈를 들여다봐요.",
+        "message": "작은 차이까지 꼼꼼히 살펴보는 중이에요.",
+        "assets": {
+          "png": "assets/characters/songul-thinking.png",
+          "webp": "assets/characters/songul-thinking.webp",
+          "small": "assets/characters/songul-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "발톱이 보이도록 앞발을 올리고 뒤로 물러나요.",
+        "useCase": "입력 재확인",
+        "alt": "천산갑 송울의 놀람 표정. 발톱이 보이도록 앞발을 올리고 뒤로 물러나요.",
+        "message": "비교하려면 항목을 하나 더 골라야 해요.",
+        "assets": {
+          "png": "assets/characters/songul-surprised.png",
+          "webp": "assets/characters/songul-surprised.webp",
+          "small": "assets/characters/songul-surprised-256.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "borong",
+    "name": "보롱",
+    "english": "Borong",
+    "species": "사막여우",
+    "role": "별빛 소원지기",
+    "description": "큰 귀로 모래 언덕 너머의 작은 소원까지 들어요. 연보라 목도리에 별빛을 담아 밤길을 걷는 친구에게 나눠 줘요.",
+    "greeting": "오늘 밤 기억하고 싶은 소원이 있나요?",
+    "alt": "사막여우 보롱의 기본 표정. 큼직한 귀를 세우고 분홍 발바닥을 보여 줘요.",
+    "assets": {
+      "png": "assets/characters/borong.png",
+      "webp": "assets/characters/borong.webp",
+      "small": "assets/characters/borong-256.webp"
+    },
+    "palette": {
+      "field": "#c6afe8",
+      "ink": "#493363",
+      "tint": "#f1e6ff"
+    },
+    "states": {
+      "default": {
+        "key": "default",
+        "label": "기본",
+        "emotion": "반가움",
+        "action": "큼직한 귀를 세우고 분홍 발바닥을 보여 줘요.",
+        "useCase": "시작·환영",
+        "alt": "사막여우 보롱의 기본 표정. 큼직한 귀를 세우고 분홍 발바닥을 보여 줘요.",
+        "message": "오늘 밤 기억하고 싶은 소원이 있나요?",
+        "assets": {
+          "png": "assets/characters/borong.png",
+          "webp": "assets/characters/borong.webp",
+          "small": "assets/characters/borong-256.webp"
+        }
+      },
+      "happy": {
+        "key": "happy",
+        "label": "기쁨",
+        "emotion": "성취감",
+        "action": "두 앞발을 활짝 펴고 꼬리를 들어 뛰어요.",
+        "useCase": "완료·축하",
+        "alt": "사막여우 보롱의 기쁨 표정. 두 앞발을 활짝 펴고 꼬리를 들어 뛰어요.",
+        "message": "소원 하나를 별빛 아래 간직했어요!",
+        "assets": {
+          "png": "assets/characters/borong-happy.png",
+          "webp": "assets/characters/borong-happy.webp",
+          "small": "assets/characters/borong-happy-256.webp"
+        }
+      },
+      "thinking": {
+        "key": "thinking",
+        "label": "생각",
+        "emotion": "집중",
+        "action": "노란 별을 두 앞발로 받쳐 들여다봐요.",
+        "useCase": "검토·탐색",
+        "alt": "사막여우 보롱의 생각 표정. 노란 별을 두 앞발로 받쳐 들여다봐요.",
+        "message": "이대로 간직할지 한 번 읽어 봐요.",
+        "assets": {
+          "png": "assets/characters/borong-thinking.png",
+          "webp": "assets/characters/borong-thinking.webp",
+          "small": "assets/characters/borong-thinking-256.webp"
+        }
+      },
+      "surprised": {
+        "key": "surprised",
+        "label": "놀람",
+        "emotion": "놀라움",
+        "action": "앞발을 들고 한쪽 뒷발을 앞으로 쭉 뻗어요.",
+        "useCase": "입력 재확인",
+        "alt": "사막여우 보롱의 놀람 표정. 앞발을 들고 한쪽 뒷발을 앞으로 쭉 뻗어요.",
+        "message": "소원을 적어 주세요. 짧은 한마디면 돼요.",
+        "assets": {
+          "png": "assets/characters/borong-surprised.png",
+          "webp": "assets/characters/borong-surprised.webp",
+          "small": "assets/characters/borong-surprised-256.webp"
+        }
+      }
+    }
+  }
+]

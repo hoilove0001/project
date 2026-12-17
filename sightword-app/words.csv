@@ -1,0 +1,201 @@
+﻿word,sentence,sentence_ko,distractor1,distractor2,fry_rank,active,note
+the,The dog is big.,그 개는 커요.,did,set,1,Y,
+of,I see a cup of milk.,나는 우유 한 컵을 봐요.,if,up,2,Y,
+and,I like Mom and Dad.,나는 엄마와 아빠를 좋아해요.,day,oil,3,Y,혼동 쌍(end) - 같은 문제·판에 내지 않음
+a,I have a cat.,나는 고양이가 한 마리 있어요.,we,up,4,Y,
+to,We go to school.,우리는 학교에 가요.,he,is,5,Y,
+in,The cat is in the box.,고양이가 상자 안에 있어요.,us,go,6,Y,
+is,My dog is big.,내 개는 커요.,on,at,7,Y,
+you,I like you.,나는 너를 좋아해요.,and,off,8,Y,
+that,,,,,9,N,레벨 3(4글자 이상) - 이후 버전용
+it,I can see it.,나는 그것을 볼 수 있어요.,or,as,10,Y,
+he,He has a ball.,그는 공을 가지고 있어요.,do,as,11,Y,
+was,It was a big day.,특별한 날이었어요.,all,her,12,Y,
+for,This is for you.,이것은 너를 위한 거예요.,see,out,13,Y,
+on,The cat is on the bed.,고양이가 침대 위에 있어요.,we,no,14,Y,
+are,You are my friend.,너는 내 친구예요.,she,who,15,Y,혼동 쌍(our) - 같은 문제·판에 내지 않음
+as,Use it as a hat.,그것을 모자로 써요.,be,an,16,Y,as의 뜻(~로서)이 초3에게 어려울 수 있음
+with,,,,,17,N,레벨 3(4글자 이상) - 이후 버전용
+his,This is his cat.,이것은 그의 고양이예요.,men,how,18,Y,
+they,,,,,19,N,레벨 3(4글자 이상) - 이후 버전용
+I,I like my dog.,나는 내 개를 좋아해요.,an,a,20,Y,
+at,Look at the dog.,개를 봐요.,I,he,21,Y,
+be,I will be good.,나는 착하게 지낼게요.,is,no,22,Y,
+this,,,,,23,N,레벨 3(4글자 이상) - 이후 버전용
+have,,,,,24,N,레벨 3(4글자 이상) - 이후 버전용
+from,,,,,25,N,레벨 3(4글자 이상) - 이후 버전용
+or,A cat or a dog?,"고양이요, 아니면 개요?",my,it,26,Y,
+one,I have one dog.,나는 개가 한 마리 있어요.,use,can,27,Y,
+had,She had a cat.,그녀에게는 고양이가 있었어요.,you,him,28,Y,
+by,The cat is by the bed.,고양이가 침대 옆에 있어요.,be,my,29,Y,
+words,,,,,30,N,레벨 3(4글자 이상) - 이후 버전용
+but,I like cats but not dogs.,나는 고양이는 좋아하지만 개는 좋아하지 않아요.,big,man,31,Y,
+not,It is not a cat.,그것은 고양이가 아니에요.,you,day,32,Y,
+what,,,,,33,N,레벨 3(4글자 이상) - 이후 버전용
+all,We all like the dog.,우리는 모두 그 개를 좋아해요.,one,man,34,Y,
+were,,,,,35,N,레벨 3(4글자 이상) - 이후 버전용
+we,We like to play.,우리는 노는 것을 좋아해요.,by,in,36,Y,
+when,,,,,37,N,레벨 3(4글자 이상) - 이후 버전용
+your,,,,,38,N,레벨 3(4글자 이상) - 이후 버전용
+can,I can play.,나는 놀 수 있어요.,its,how,39,Y,
+said,,,,,40,N,레벨 3(4글자 이상) - 이후 버전용
+there,,,,,41,N,레벨 3(4글자 이상) - 이후 버전용
+use,Use the big cup.,큰 컵을 써요.,she,old,42,Y,
+an,I have an egg.,나는 달걀이 한 개 있어요.,me,do,43,Y,
+each,,,,,44,N,레벨 3(4글자 이상) - 이후 버전용
+which,,,,,45,N,레벨 3(4글자 이상) - 이후 버전용
+she,She is my mom.,그녀는 우리 엄마예요.,are,off,46,Y,
+do,I do my work.,나는 내 할 일을 해요.,so,it,47,Y,
+how,How are you?,어떻게 지내요?,way,one,48,Y,
+their,,,,,49,N,레벨 3(4글자 이상) - 이후 버전용
+if,Come if you can.,올 수 있으면 와요.,I,of,50,Y,if 조건 문장이 초3에게 어려울 수 있음
+will,,,,,51,N,레벨 3(4글자 이상) - 이후 버전용
+up,Look up at the sky.,하늘을 올려다봐요.,us,go,52,Y,
+other,,,,,53,N,레벨 3(4글자 이상) - 이후 버전용
+about,,,,,54,N,레벨 3(4글자 이상) - 이후 버전용
+out,Get out of the box.,상자에서 나와요.,had,big,55,Y,
+many,,,,,56,N,레벨 3(4글자 이상) - 이후 버전용
+then,,,,,57,N,레벨 3(4글자 이상) - 이후 버전용
+them,,,,,58,N,레벨 3(4글자 이상) - 이후 버전용
+these,,,,,59,N,레벨 3(4글자 이상) - 이후 버전용
+so,It is so big.,그것은 정말 커요.,me,of,60,Y,
+some,,,,,61,N,레벨 3(4글자 이상) - 이후 버전용
+her,I like her hat.,나는 그녀의 모자가 좋아요.,too,men,62,Y,
+would,,,,,63,N,레벨 3(4글자 이상) - 이후 버전용
+make,,,,,64,N,레벨 3(4글자 이상) - 이후 버전용
+like,,,,,65,N,레벨 3(4글자 이상) - 이후 버전용
+him,I can see him.,나는 그를 볼 수 있어요.,had,get,66,Y,
+into,,,,,67,N,레벨 3(4글자 이상) - 이후 버전용
+time,,,,,68,N,레벨 3(4글자 이상) - 이후 버전용
+has,He has a dog.,그에게는 개가 있어요.,his,boy,69,Y,
+look,,,,,70,N,레벨 3(4글자 이상) - 이후 버전용
+two,I have two cats.,나는 고양이가 두 마리 있어요.,may,did,71,Y,혼동 쌍(too) - 같은 문제·판에 내지 않음
+more,,,,,72,N,레벨 3(4글자 이상) - 이후 버전용
+write,,,,,73,N,레벨 3(4글자 이상) - 이후 버전용
+go,We go home.,우리는 집에 가요.,a,on,74,Y,
+see,I see a big dog.,나는 큰 개를 봐요.,new,him,75,Y,
+number,,,,,76,N,레벨 3(4글자 이상) - 이후 버전용
+no,I have no cat.,나는 고양이가 없어요.,so,in,77,Y,
+way,This is the way home.,이쪽이 집에 가는 길이에요.,his,try,78,Y,
+could,,,,,79,N,레벨 3(4글자 이상) - 이후 버전용
+people,,,,,80,N,레벨 3(4글자 이상) - 이후 버전용
+my,This is my dog.,이것은 내 개예요.,at,to,81,Y,
+than,,,,,82,N,레벨 3(4글자 이상) - 이후 버전용
+first,,,,,83,N,레벨 3(4글자 이상) - 이후 버전용
+water,,,,,84,N,레벨 3(4글자 이상) - 이후 버전용
+been,,,,,85,N,레벨 3(4글자 이상) - 이후 버전용
+called,,,,,86,N,레벨 3(4글자 이상) - 이후 버전용
+who,Who is she?,그녀는 누구예요?,for,air,87,Y,
+oil,Put oil in the pan.,프라이팬에 기름을 넣어요.,why,and,88,Y,oil이 초3에게 생소할 수 있음
+its,The dog likes its ball.,그 개는 자기 공을 좋아해요.,can,was,89,Y,it's와 혼동 주의
+now,Come here now.,지금 이리 와요.,its,use,90,Y,
+find,,,,,91,N,레벨 3(4글자 이상) - 이후 버전용
+long,,,,,92,N,레벨 3(4글자 이상) - 이후 버전용
+down,,,,,93,N,레벨 3(4글자 이상) - 이후 버전용
+day,It is a good day.,좋은 날이에요.,the,all,94,Y,
+did,Did you see it?,그것을 봤어요?,oil,get,95,Y,
+get,Get the ball.,공을 가져와요.,old,two,96,Y,
+come,,,,,97,N,레벨 3(4글자 이상) - 이후 버전용
+made,,,,,98,N,레벨 3(4글자 이상) - 이후 버전용
+may,May I play?,놀아도 돼요?,new,our,99,Y,
+part,,,,,100,N,레벨 3(4글자 이상) - 이후 버전용
+over,,,,,101,N,레벨 3(4글자 이상) - 이후 버전용
+new,I have a new hat.,나는 새 모자가 있어요.,see,now,102,Y,
+sound,,,,,103,N,레벨 3(4글자 이상) - 이후 버전용
+take,,,,,104,N,레벨 3(4글자 이상) - 이후 버전용
+only,,,,,105,N,레벨 3(4글자 이상) - 이후 버전용
+little,,,,,106,N,레벨 3(4글자 이상) - 이후 버전용
+work,,,,,107,N,레벨 3(4글자 이상) - 이후 버전용
+know,,,,,108,N,레벨 3(4글자 이상) - 이후 버전용
+place,,,,,109,N,레벨 3(4글자 이상) - 이후 버전용
+years,,,,,110,N,레벨 3(4글자 이상) - 이후 버전용
+live,,,,,111,N,레벨 3(4글자 이상) - 이후 버전용
+me,"Help me, Mom.","엄마, 저 좀 도와주세요.",or,by,112,Y,
+back,,,,,113,N,레벨 3(4글자 이상) - 이후 버전용
+give,,,,,114,N,레벨 3(4글자 이상) - 이후 버전용
+most,,,,,115,N,레벨 3(4글자 이상) - 이후 버전용
+very,,,,,116,N,레벨 3(4글자 이상) - 이후 버전용
+after,,,,,117,N,레벨 3(4글자 이상) - 이후 버전용
+things,,,,,118,N,레벨 3(4글자 이상) - 이후 버전용
+our,This is our house.,여기는 우리 집이에요.,may,why,119,Y,혼동 쌍(are) - 같은 문제·판에 내지 않음
+just,,,,,120,N,레벨 3(4글자 이상) - 이후 버전용
+name,,,,,121,N,레벨 3(4글자 이상) - 이후 버전용
+good,,,,,122,N,레벨 3(4글자 이상) - 이후 버전용
+sentence,,,,,123,N,레벨 3(4글자 이상) - 이후 버전용
+man,The man is big.,그 남자는 덩치가 커요.,say,not,124,Y,혼동 쌍(men) - 같은 문제·판에 내지 않음
+think,,,,,125,N,레벨 3(4글자 이상) - 이후 버전용
+say,Say hello to Mom.,엄마에게 인사해요.,was,are,126,Y,
+great,,,,,127,N,레벨 3(4글자 이상) - 이후 버전용
+where,,,,,128,N,레벨 3(4글자 이상) - 이후 버전용
+help,,,,,129,N,레벨 3(4글자 이상) - 이후 버전용
+through,,,,,130,N,레벨 3(4글자 이상) - 이후 버전용
+much,,,,,131,N,레벨 3(4글자 이상) - 이후 버전용
+before,,,,,132,N,레벨 3(4글자 이상) - 이후 버전용
+line,,,,,133,N,레벨 3(4글자 이상) - 이후 버전용
+right,,,,,134,N,레벨 3(4글자 이상) - 이후 버전용
+too,I want one too.,나도 하나 갖고 싶어요.,her,not,135,Y,혼동 쌍(two) - 같은 문제·판에 내지 않음
+means,,,,,136,N,레벨 3(4글자 이상) - 이후 버전용
+old,My dog is old.,내 개는 나이가 많아요.,try,but,137,Y,
+any,Do you have any cats?,혹시 고양이가 있어요?,who,end,138,Y,
+same,,,,,139,N,레벨 3(4글자 이상) - 이후 버전용
+tell,,,,,140,N,레벨 3(4글자 이상) - 이후 버전용
+boy,The boy has a dog.,그 남자아이에게는 개가 있어요.,any,now,141,Y,
+follow,,,,,142,N,레벨 3(4글자 이상) - 이후 버전용
+came,,,,,143,N,레벨 3(4글자 이상) - 이후 버전용
+want,,,,,144,N,레벨 3(4글자 이상) - 이후 버전용
+show,,,,,145,N,레벨 3(4글자 이상) - 이후 버전용
+also,,,,,146,N,레벨 3(4글자 이상) - 이후 버전용
+around,,,,,147,N,레벨 3(4글자 이상) - 이후 버전용
+form,,,,,148,N,레벨 3(4글자 이상) - 이후 버전용
+three,,,,,149,N,레벨 3(4글자 이상) - 이후 버전용
+small,,,,,150,N,레벨 3(4글자 이상) - 이후 버전용
+set,Set the cup down.,컵을 내려놓아요.,way,end,151,Y,
+put,Put it in the box.,그것을 상자 안에 넣어요.,our,two,152,Y,
+end,This is the end.,이게 끝이에요.,put,too,153,Y,혼동 쌍(and) - 같은 문제·판에 내지 않음
+does,,,,,154,N,레벨 3(4글자 이상) - 이후 버전용
+another,,,,,155,N,레벨 3(4글자 이상) - 이후 버전용
+well,,,,,156,N,레벨 3(4글자 이상) - 이후 버전용
+large,,,,,157,N,레벨 3(4글자 이상) - 이후 버전용
+must,,,,,158,N,레벨 3(4글자 이상) - 이후 버전용
+big,It is a big box.,그것은 큰 상자예요.,any,out,159,Y,
+even,,,,,160,N,레벨 3(4글자 이상) - 이후 버전용
+such,,,,,161,N,레벨 3(4글자 이상) - 이후 버전용
+because,,,,,162,N,레벨 3(4글자 이상) - 이후 버전용
+turn,,,,,163,N,레벨 3(4글자 이상) - 이후 버전용
+here,,,,,164,N,레벨 3(4글자 이상) - 이후 버전용
+why,Why is it here?,그게 왜 여기 있어요?,has,set,165,Y,
+asked,,,,,166,N,레벨 3(4글자 이상) - 이후 버전용
+went,,,,,167,N,레벨 3(4글자 이상) - 이후 버전용
+men,The men are here.,그 남자들이 여기 있어요.,say,has,168,Y,혼동 쌍(man) - 같은 문제·판에 내지 않음
+read,,,,,169,N,레벨 3(4글자 이상) - 이후 버전용
+need,,,,,170,N,레벨 3(4글자 이상) - 이후 버전용
+land,,,,,171,N,레벨 3(4글자 이상) - 이후 버전용
+different,,,,,172,N,레벨 3(4글자 이상) - 이후 버전용
+home,,,,,173,N,레벨 3(4글자 이상) - 이후 버전용
+us,Come with us.,우리와 같이 가요.,if,to,174,Y,
+move,,,,,175,N,레벨 3(4글자 이상) - 이후 버전용
+try,I will try it.,나는 한번 해 볼게요.,the,boy,176,Y,
+kind,,,,,177,N,레벨 3(4글자 이상) - 이후 버전용
+hand,,,,,178,N,레벨 3(4글자 이상) - 이후 버전용
+picture,,,,,179,N,레벨 3(4글자 이상) - 이후 버전용
+again,,,,,180,N,레벨 3(4글자 이상) - 이후 버전용
+change,,,,,181,N,레벨 3(4글자 이상) - 이후 버전용
+off,Turn it off.,그것을 꺼요.,put,air,182,Y,
+play,,,,,183,N,레벨 3(4글자 이상) - 이후 버전용
+spell,,,,,184,N,레벨 3(4글자 이상) - 이후 버전용
+air,A bird is in the air.,새가 공중에 있어요.,but,for,185,Y,
+away,,,,,186,N,레벨 3(4글자 이상) - 이후 버전용
+animal,,,,,187,N,레벨 3(4글자 이상) - 이후 버전용
+house,,,,,188,N,레벨 3(4글자 이상) - 이후 버전용
+point,,,,,189,N,레벨 3(4글자 이상) - 이후 버전용
+page,,,,,190,N,레벨 3(4글자 이상) - 이후 버전용
+letter,,,,,191,N,레벨 3(4글자 이상) - 이후 버전용
+mother,,,,,192,N,레벨 3(4글자 이상) - 이후 버전용
+answer,,,,,193,N,레벨 3(4글자 이상) - 이후 버전용
+found,,,,,194,N,레벨 3(4글자 이상) - 이후 버전용
+study,,,,,195,N,레벨 3(4글자 이상) - 이후 버전용
+still,,,,,196,N,레벨 3(4글자 이상) - 이후 버전용
+learn,,,,,197,N,레벨 3(4글자 이상) - 이후 버전용
+should,,,,,198,N,레벨 3(4글자 이상) - 이후 버전용
+America,,,,,199,N,레벨 3(4글자 이상) - 이후 버전용
+world,,,,,200,N,레벨 3(4글자 이상) - 이후 버전용

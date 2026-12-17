@@ -1,0 +1,661 @@
+{
+ "base": "file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/%EB%AA%BD%EA%B8%80%20%EB%8B%A8%EC%96%B4%EC%88%B2%20%EC%97%B4%EA%B8%B0.html",
+ "flows": {
+  "1366": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n다시 하기\n다른 활동\n처음으로\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nit\nhe\na\nup\ngo\non\nwe\nan\nif\nis\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\ngo\nit\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 새벽에게 인사해요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nof\ngo\non\nwe\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 3개를 맞혔어요.\n\n처음에 맞힌 문제 3 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nwe\na\nno\nif\nas\nan\nso\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n점솔\n별을 잘 모았어요! 도"
+  }
+ },
+ "axe": [
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "06-result-flash@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "nodes": 1
+    }
+   ],
+   "label": "14-result-context@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend@1366"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check@1366"
+  }
+ ],
+ "small": {},
+ "overflow": {
+  "01-start@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "02-soundcheck@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "03-levels@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "04-activities@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "05-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "06-result-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "07-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "08-listen-wrong@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "09-result-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "10-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "11-result-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "12-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "13-context-solved@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "14-result-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "15-collection@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "16-friend@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "17-check@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  }
+ },
+ "console": [
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/app.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [warning] Couldn't load preload assets:  ProgressEvent",
+  "1366: [error] Failed to load resource: net::ERR_FAILED",
+  "1366: [error] Access to XMLHttpRequest at 'file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/css/mongle.css' from origin 'null' has been blocked by CORS policy: Cross origin requests are only supported for protocol schemes: chrome, chrome-experimental-site-token-provider, chrome-extension, chrome-untrusted, data, http, https, isolated-app.",
+  "1366: [error] Failed to load resource: net::ERR_FAILED"
+ ],
+ "pageErrors": [],
+ "external": [],
+ "keyboard": {
+  "steps": [
+   "/소리 확인/ after 2 tabs",
+   "/^네$/ after 8 tabs",
+   "/레벨 1/ after 1 tabs",
+   "/듣고 고르기/ after 2 tabs",
+   "/^\\s*of\\s*$/ after 1 tabs",
+   "/^\\s*is\\s*$/ after 1 tabs",
+   "/^\\s*in\\s*$/ after 3 tabs",
+   "/^\\s*no\\s*$/ after 1 tabs",
+   "/^\\s*so\\s*$/ after 2 tabs",
+   "/^\\s*I\\s*$/ after 3 tabs",
+   "/^\\s*if\\s*$/ after 1 tabs",
+   "/^\\s*be\\s*$/ after 1 tabs",
+   "/^\\s*us\\s*$/ after 3 tabs",
+   "/^\\s*up\\s*$/ after 2 tabs",
+   "/다른 활동/ after 3 tabs",
+   "/짝 맞추기/ after 3 tabs"
+  ],
+  "focusInvisible": [],
+  "ok": true,
+  "matchCardFlipByKeyboard": true
+ },
+ "reduced": {
+  "htmlClass": "is-reduced",
+  "animsAfterCorrect": [],
+  "particles": 0,
+  "normalAnimsAfterCorrect": [
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option"
+   },
+   {
+    "name": "opacity",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-bottom-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-left-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-right-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "border-top-color",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "background-color",
+    "duration": 200,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "box-shadow",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "transform",
+    "duration": 150,
+    "iterations": 1,
+    "target": "option is-correct"
+   },
+   {
+    "name": "Animation",
+    "duration": 180,
+    "iterations": 1,
+    "target": "bubble mg-borong"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--star"
+   },
+   {
+    "name": "Animation",
+    "duration": 560,
+    "iterations": 1,
+    "target": "spark spark--leaf"
+   },
+   {
+    "name": "Animation",
+    "duration": 260,
+    "iterations": 1,
+    "target": "trail__step is-done"
+   },
+   {
+    "name": "Animation",
+    "duration": 320,
+    "iterations": 1,
+    "target": "buddy__img"
+   },
+   {
+    "name": "Animation",
+    "duration": 180,
+    "iterations": 1,
+    "target": "bubble mg-borong"
+   }
+  ]
+ },
+ "silent": {
+  "after4500": "Sight Words\n\n몽글 단어숲\n\n숲 친구들과 영어 단어를 듣고, 고르고, 짝 지어 봐요.\n\n솔밤이\n안녕! ‘소리 확인’을 눌러 볼까요?\n\n소리 확인\n\n이어폰을 끼고 버튼을 눌러 보세요.\n\n소리 확인\n\n음성: Microsoft Mark - English (United States) · en-US",
+  "afterClick20s": "Sight Words\n\n몽글 단어숲\n\n숲 친구들과 영어 단어를 듣고, 고르고, 짝 지어 봐요.\n\n솔밤이\n한 번 더 듣고 싶으면 ‘다시 듣기’를 눌러요.\n\n소리 확인\n\n소리가 잘 들리나요?\n\n네\n다시 듣기\n\n음성: Microsoft Mark - English (United States) · en-US",
+  "voices": 4,
+  "console": [],
+  "pageErrors": []
+ },
+ "storage": {
+  "reachedResult": true,
+  "text": "듣고 고르기 결과\n레벨 1\n\n별 3개\n\n최고예요!\n\n처음 듣고 10문제를 바로 골랐어요.\n\n처음에 맞힌 문제 10 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 하기\n다른 활동\n처음으로\n다시 들어 볼 단어\n\n모두 첫 번에 맞혔어요! 헷갈",
+  "pageErrors": [],
+  "console": []
+ },
+ "firstLoad": {
+  "imageBytes": 46542,
+  "totalBytes": 373626,
+  "images": [
+   "file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/assets/characters/solbami-thinking-256.webp 12350",
+   "file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/assets/characters/solbami-256.webp 11754",
+   "file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/assets/characters/solbami-happy-256.webp 11166",
+   "file:///C:/Users/User/Desktop/%EB%B0%94%EC%9D%B4%EB%B8%8C%EC%BD%94%EB%94%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EB%82%98%EC%9D%98%20%EC%88%98%EC%97%85%20%EC%9B%B9%EC%95%B1/sightword-app/assets/characters/solbami-surprised-256.webp 11272"
+  ]
+ }
+}

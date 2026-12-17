@@ -1,0 +1,14 @@
+{
+  "sessions": {
+    "01a26959-6ebc-7730-b271-7919086dbcff": {
+      "ordinary_no_progress_guard": {
+        "fingerprint": "ordinary|완료: 지적 1~15번 전체, data.js 보완 및 테스트 추가 미완료: 기존 지적 번호 중 없음 추가 발견한 hello 재생 중 음성 변경 문제: 파일에 미반영 status-ok",
+        "first_seen_at": "2026-12-13T02:47:05.591Z",
+        "last_seen_at": "2026-12-13T02:47:05.591Z",
+        "repeat_count": 1,
+        "last_turn_id": "01a26d4b-5e0a-7d03-a640-af66bd1fe794",
+        "last_thread_id": null
+      }
+    }
+  }
+}

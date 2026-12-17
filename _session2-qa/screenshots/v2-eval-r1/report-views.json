@@ -1,0 +1,279 @@
+{
+ "base": "http://127.0.0.1:8095/",
+ "flows": {
+  "1366": {
+   "flash": "플래시카드 결과\n레벨 1\n완료\n\n카드 10장을 다 봤어요!\n\n단어를 보고, 문장 속에서 다시 찾아 들었어요.\n\n오늘 본 단어\n\n단어를 누르면 다시 들려줘요.\n\nof\non\nbe\nin\nme\nso\ngo\nno\ndo\nmy\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +1 (카드 완료) · 모은 별 1개\n\n별 2개 더 모으면 숨은 친구를 만나요.\n\n",
+   "listen": "듣고 고르기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n처음 듣고 8문제를 바로 골랐어요.\n\n처음에 맞힌 문제 8 / 10\n\n새 친구를 만났어요!\n\n새벽\n\n물총새 · 강변 관찰자\n\n누굴까요?\n도감에서 보기\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nto\nan\n\n오늘 만난 단어 하나를 옆 친구에게 읽어 주세요.\n\n도감 별 +2 · 모은 별 3개\n\n별 3개 더 모으면 숨은 친구를 만나요.\n\n다시 하기\n다른 활동\n처음으로\n\n점솔\n반가워요, 새벽! 도감에서 만나 봐요.",
+   "match": "짝 맞추기 결과\n레벨 1\n\n별 2개\n\n잘했어요!\n\n짝 4쌍을 모두 찾았어요. 카드 자리를 잘 기억했어요.\n\n실수 4번\n\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\nmy\nas\nis\nbe\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +2 · 모은 별 5개\n\n별 1개 더 모으면 숨은 친구를 만나요.\n\n다시 하기\n다른 활동\n처음으로\n\n점솔\n멋져요! 선생님께 오늘 배운 단어를 들려드려요.",
+   "context": "문맥 학습 결과\n레벨 1\n\n별 1개\n\n끝까지 해냈어요!\n\n편지 10통의 빈칸을 모두 채웠어요. 처음에 4개를 맞혔어요.\n\n처음에 맞힌 문제 4 / 10\n\n새 친구를 만났어요!\n\n도람\n\n아기 사슴 · 계절 달력지기\n\n누굴까요?\n도감에서 보기\n다시 들어 볼 단어\n\n처음에 헷갈렸던 단어예요. 눌러서 다시 들어 봐요.\n\non\nby\nno\nhe\nme\nup\n\n다시 들어 볼 단어를 친구와 번갈아 읽어 봐요.\n\n도감 별 +1 · 모은 별 6개\n\n별 4개 더 모으면 숨은 친구를 만나요.\n\n다시 하기\n다른 활동\n처음으로\n\n점솔\n반가워요, 도람! 도감에"
+  }
+ },
+ "axe": [
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "01-start"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "02-soundcheck"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "03-levels"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "04-activities"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "05-flash"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "06-result-flash"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "07-listen"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "08-listen-wrong"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "09-result-listen"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "10-match"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "11-result-match"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "12-context"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 7
+    }
+   ],
+   "label": "13-context-solved"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 6
+    }
+   ],
+   "label": "14-result-context"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 5
+    }
+   ],
+   "label": "15-collection"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 10
+    }
+   ],
+   "label": "16-friend"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 3
+    }
+   ],
+   "label": "17-check"
+  }
+ ],
+ "small": {},
+ "overflow": {
+  "01-start@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "02-soundcheck@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "03-levels@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "04-activities@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "05-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "06-result-flash@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "07-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "08-listen-wrong@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "09-result-listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "10-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "11-result-match@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "12-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "13-context-solved@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "14-result-context@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "15-collection@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "16-friend@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "17-check@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  }
+ },
+ "console": [],
+ "pageErrors": [],
+ "external": [],
+ "keyboard": {},
+ "reduced": {},
+ "silent": {},
+ "storage": {},
+ "firstLoad": {}
+}

@@ -1,0 +1,23 @@
+### A nested(3) random-order
+conserve opts={"tabs":3,"steps":12,"p":0.25,"maxDepth":3,"resetWeight":1,"flush":"random","inOrder":false} seeds=2000 confirmedResets=5315 seedsWithTOCTOUwindow=523
+C_LOST_ROUNDS: 188 seeds (first seed 1: C_LOST_ROUNDS final=5 lo=7 | C_LOST_STARS final=8 lo=13)
+C_LOST_STARS: 203 seeds (first seed 1: C_LOST_ROUNDS final=5 lo=7 | C_LOST_STARS final=8 lo=13)
+C_EXTRA_ROUNDS: 166 seeds (first seed 12: C_EXTRA_ROUNDS final=4 hi=0 | C_EXTRA_STARS final=10 hi=4)
+C_EXTRA_STARS: 168 seeds (first seed 12: C_EXTRA_ROUNDS final=4 hi=0 | C_EXTRA_STARS final=10 hi=4)
+ORIG_SEEN_RESURRECTED: 13 seeds (first seed 207: ORIG_SEEN_RESURRECTED doram)
+### B no-nesting random-order
+conserve opts={"tabs":3,"steps":12,"p":0.25,"maxDepth":0,"resetWeight":1,"flush":"random","inOrder":false} seeds=2000 confirmedResets=2133 seedsWithTOCTOUwindow=0
+no problems
+### C no-nesting in-order
+conserve opts={"tabs":3,"steps":12,"p":0.25,"maxDepth":0,"resetWeight":1,"flush":"fifo","inOrder":true} seeds=2000 confirmedResets=2168 seedsWithTOCTOUwindow=0
+no problems
+### D nested in-order
+conserve opts={"tabs":3,"steps":12,"p":0.25,"maxDepth":3,"resetWeight":1,"flush":"fifo","inOrder":true} seeds=2000 confirmedResets=5314 seedsWithTOCTOUwindow=529
+C_EXTRA_ROUNDS: 191 seeds (first seed 9: C_EXTRA_ROUNDS final=1 hi=0 | C_EXTRA_STARS final=1 hi=0)
+C_EXTRA_STARS: 194 seeds (first seed 9: C_EXTRA_ROUNDS final=1 hi=0 | C_EXTRA_STARS final=1 hi=0)
+C_LOST_ROUNDS: 205 seeds (first seed 12: C_LOST_ROUNDS final=2 lo=3 | C_LOST_STARS final=3 lo=4)
+C_LOST_STARS: 211 seeds (first seed 12: C_LOST_ROUNDS final=2 lo=3 | C_LOST_STARS final=3 lo=4)
+ORIG_SEEN_RESURRECTED: 9 seeds (first seed 281: ORIG_SEEN_RESURRECTED doram)
+### E no-nesting in-order 2 tabs, rare reset
+conserve opts={"tabs":2,"steps":20,"p":0.25,"maxDepth":0,"resetWeight":0.3,"flush":"fifo","inOrder":true} seeds=2000 confirmedResets=1196 seedsWithTOCTOUwindow=0
+no problems

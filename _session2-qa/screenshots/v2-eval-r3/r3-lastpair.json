@@ -1,0 +1,16 @@
+{
+ "lastPair": {
+  "armed": true,
+  "replayButton": {
+   "disabled": false,
+   "aria": null
+  },
+  "resultOpenedAfterSec": 0.5,
+  "lastTts": [
+   "no",
+   "us",
+   "FAIL:us"
+  ],
+  "errors": []
+ }
+}

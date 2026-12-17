@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b95d1"/><stop offset="1" stop-color="#3a5d8c"/></linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#f6b51f"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <path d="M6 10Q32 0 58 10" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="5" stroke-linecap="round"/>
+  <!-- 펼친 책 -->
+  <path d="M32 40C26 35.5 17 35 10 37v14c7-2 16-1.5 22 3z" fill="#ffffff"/>
+  <path d="M32 40c6-4.5 15-5 22-3v14c-7-2-16-1.5-22 3z" fill="#eaf1fb"/>
+  <path d="M32 40v14" stroke="#3a5d8c" stroke-width="2" stroke-linecap="round"/>
+  <!-- 별 -->
+  <path d="M32 7l5.3 10.8 11.9 1.7-8.6 8.4 2 11.8L32 34.1 21.4 39.7l2-11.8-8.6-8.4 11.9-1.7z" fill="url(#st)" stroke="#c98612" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="28.5" cy="19" r="2.2" fill="#fff" opacity=".85"/>
+</svg>

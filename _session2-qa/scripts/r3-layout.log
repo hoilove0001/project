@@ -1,0 +1,283 @@
+{
+ "start": {
+  "1707x930": {
+   "spanPx": 1536,
+   "ratio": 0.9
+  },
+  "1707x1067": {
+   "spanPx": 1536,
+   "ratio": 0.9
+  },
+  "1920x1080": {
+   "spanPx": 1728,
+   "ratio": 0.9
+  },
+  "1280x800": {
+   "spanPx": 1152,
+   "ratio": 0.9
+  },
+  "1180x820": {
+   "spanPx": 1120,
+   "ratio": 0.949
+  },
+  "820x1180": {
+   "spanPx": 788,
+   "ratio": 0.961
+  }
+ },
+ "result": {
+  "1707x930 flash(10 review)": {
+   "vh": 930,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 284
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 284
+    },
+    {
+     "t": "처음으로",
+     "bottom": 284
+    }
+   ],
+   "maxBottom": 284
+  },
+  "1707x930 match(new friend)": {
+   "vh": 930,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 837
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 284
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 284
+    },
+    {
+     "t": "처음으로",
+     "bottom": 284
+    }
+   ],
+   "maxBottom": 837
+  },
+  "1707x1067 flash(10 review)": {
+   "vh": 1067,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 296
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 296
+    },
+    {
+     "t": "처음으로",
+     "bottom": 380
+    }
+   ],
+   "maxBottom": 380
+  },
+  "1707x1067 match(new friend)": {
+   "vh": 1067,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 925
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 311
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 311
+    },
+    {
+     "t": "처음으로",
+     "bottom": 396
+    }
+   ],
+   "maxBottom": 925
+  },
+  "1920x1080 flash(10 review)": {
+   "vh": 1080,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 329
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 329
+    },
+    {
+     "t": "처음으로",
+     "bottom": 424
+    }
+   ],
+   "maxBottom": 424
+  },
+  "1920x1080 match(new friend)": {
+   "vh": 1080,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 1013
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 329
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 329
+    },
+    {
+     "t": "처음으로",
+     "bottom": 424
+    }
+   ],
+   "maxBottom": 1013
+  },
+  "1280x800 flash(10 review)": {
+   "vh": 800,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 237
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 237
+    },
+    {
+     "t": "처음으로",
+     "bottom": 305
+    }
+   ],
+   "maxBottom": 305
+  },
+  "1280x800 match(new friend)": {
+   "vh": 800,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 729
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 237
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 237
+    },
+    {
+     "t": "처음으로",
+     "bottom": 305
+    }
+   ],
+   "maxBottom": 729
+  },
+  "1180x820 flash(10 review)": {
+   "vh": 820,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 237
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 237
+    },
+    {
+     "t": "처음으로",
+     "bottom": 305
+    }
+   ],
+   "maxBottom": 305
+  },
+  "1180x820 match(new friend)": {
+   "vh": 820,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 729
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 237
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 237
+    },
+    {
+     "t": "처음으로",
+     "bottom": 305
+    }
+   ],
+   "maxBottom": 729
+  },
+  "820x1180 flash(10 review)": {
+   "vh": 1180,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "다시 하기",
+     "bottom": 507
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 507
+    },
+    {
+     "t": "처음으로",
+     "bottom": 507
+    }
+   ],
+   "maxBottom": 507
+  },
+  "820x1180 match(new friend)": {
+   "vh": 1180,
+   "scrollY": 0,
+   "items": [
+    {
+     "t": "도감에서 보기",
+     "bottom": 668
+    },
+    {
+     "t": "다시 하기",
+     "bottom": 742
+    },
+    {
+     "t": "다른 활동",
+     "bottom": 742
+    },
+    {
+     "t": "처음으로",
+     "bottom": 742
+    }
+   ],
+   "maxBottom": 742
+  }
+ },
+ "images": []
+}

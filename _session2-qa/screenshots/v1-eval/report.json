@@ -1,0 +1,226 @@
+{
+ "base": "http://127.0.0.1:8090/",
+ "screens": [],
+ "axe": [
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 2
+    }
+   ],
+   "label": "start"
+  },
+  {
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "tags": "wcag2aa,wcag143",
+     "nodes": 2,
+     "sample": [
+      ".choice--l1 > .choice__meta :: Fix any of the following: Element has insufficient color contrast of 4.17 (foreground color: #7a766c, background color: #f6f6ee, font size: 13.5pt (18px), font ",
+      ".choice--l2 > .choice__meta :: Fix any of the following: Element has insufficient color contrast of 4.17 (foreground color: #7a766c, background color: #f6f6ee, font size: 13.5pt (18px), font "
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 2
+    }
+   ],
+   "label": "levels"
+  },
+  {
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "tags": "wcag2aa,wcag143",
+     "nodes": 4,
+     "sample": [
+      ".choice:nth-child(1) > .choice__meta :: Fix any of the following: Element has insufficient color contrast of 4.17 (foreground color: #7a766c, background color: #f6f6ee, font size: 13.5pt (18px), font ",
+      ".choice:nth-child(2) > .choice__meta :: Fix any of the following: Element has insufficient color contrast of 4.17 (foreground color: #7a766c, background color: #f6f6ee, font size: 13.5pt (18px), font ",
+      ".choice:nth-child(3) > .choice__meta :: Fix any of the following: Element has insufficient color contrast of 4.17 (foreground color: #7a766c, background color: #f6f6ee, font size: 13.5pt (18px), font "
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "nodes": 4
+    }
+   ],
+   "label": "activities"
+  },
+  {
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "aria-prohibited-attr",
+     "nodes": 1
+    }
+   ],
+   "label": "listen"
+  },
+  {
+   "violations": [],
+   "incomplete": [],
+   "label": "result"
+  },
+  {
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "tags": "wcag2aa,wcag143",
+     "nodes": 4,
+     "sample": [
+      ".bad:nth-child(3) :: Fix any of the following: Element has insufficient color contrast of 3.28 (foreground color: #de6a6c, background color: #ffffff, font size: 11.3pt (15px), font ",
+      ".bad:nth-child(4) :: Fix any of the following: Element has insufficient color contrast of 3.28 (foreground color: #de6a6c, background color: #ffffff, font size: 11.3pt (15px), font ",
+      ".bad:nth-child(5) :: Fix any of the following: Element has insufficient color contrast of 3.28 (foreground color: #de6a6c, background color: #ffffff, font size: 11.3pt (15px), font "
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "tags": "best-practice",
+     "nodes": 1,
+     "sample": [
+      "html :: Fix all of the following: Page must have a level-one heading"
+     ]
+    }
+   ],
+   "incomplete": [],
+   "label": "check"
+  }
+ ],
+ "small": {},
+ "overflow": {
+  "start@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "levels@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "activities@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "listen@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "result@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "check@1366": {
+   "scrollWidth": 1366,
+   "innerWidth": 1366,
+   "horizontal": false
+  },
+  "start@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "levels@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "activities@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "listen@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "result@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "check@1024": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "horizontal": false
+  },
+  "start@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "levels@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "activities@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "listen@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "result@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "check@768": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "horizontal": false
+  },
+  "start@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "levels@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "activities@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "listen@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "result@390": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "horizontal": false
+  },
+  "check@390": {
+   "scrollWidth": 428,
+   "innerWidth": 390,
+   "horizontal": true
+  }
+ },
+ "console": [],
+ "pageErrors": [],
+ "external": []
+}
