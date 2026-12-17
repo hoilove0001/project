@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <meta name="description" content="몽글 숲 친구들과 영어 sight word를 듣고, 고르고, 짝 지어 보는 초등 3학년 단어 연습">
-  <meta name="theme-color" content="#faf7f0">
+  <meta name="theme-color" content="#6fbbe8">
   <title>몽글 단어숲 · Sight Words</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/brand/favicon-32.png" type="image/png" sizes="32x32">
@@ -67,11 +67,16 @@
     </noscript>
   </main>
 
-  <!-- 숲 배경: 장식. 마우스로 움직이면 층마다 조금씩 따라 움직인다(I10). -->
+  <!-- 숲 배경: 장식. 홈(home.html) 두 번째 장과 같은 햇살 비치는 숲(하늘 → 햇살 → 산 → 침엽수 → 풀숲).
+       마우스로 움직이면 층마다 조금씩 따라 움직인다(I10, data-depth). -->
   <div class="forest" aria-hidden="true">
-    <svg class="forest__layer forest__layer--far" data-depth="6" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#e3eedb" d="M0 160V92c40-6 60-40 96-40s52 30 88 30 56-48 100-48 60 44 100 44 54-30 92-30 60 36 104 36 52-52 98-52 64 46 104 46 54-26 92-26 56 34 100 34 58-44 102-44 54 30 92 30 58-38 104-38 60 40 100 40 38-10 68-14L1440 78V160z"/></svg>
-    <svg class="forest__layer forest__layer--mid" data-depth="12" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#d3e6ca" d="M0 160v-48c34 0 52-34 84-34s46 26 78 26 40-40 78-40 52 46 92 46 40-22 74-22 50 30 86 30 48-44 90-44 50 40 88 40 42-20 76-20 52 28 90 28 46-36 86-36 48 34 86 34 42-24 78-24 50 30 92 30 46-16 82-20L1440 104V160z"/></svg>
-    <svg class="forest__layer forest__layer--near" data-depth="20" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#c2dbb9" d="M0 160v-30c46 0 70-22 120-22s70 18 116 18 74-26 124-26 72 24 120 24 70-16 116-16 76 22 124 22 70-28 118-28 74 24 122 24 68-14 114-14 76 20 124 20 72-24 120-24 66 18 112 22L1440 130V160z"/></svg>
+    <div class="forest__rays"></div>
+    <div class="forest__glow"></div>
+    <svg class="forest__layer forest__mountains" data-depth="4" viewBox="0 0 1440 260" preserveAspectRatio="none" focusable="false"><path fill="#a9c4e2" d="M0 260V150l120-70 90 50 140-110 120 90 80-40 150 100 130-120 160 120 110-60 130 80 110-70 100 60v150z"/><path fill="#fff" opacity=".85" d="M350 20l-34 26 22-4 12 12 14-14 26 6zM900 30l-30 26 20-2 12 10 16-12 22 4z"/><path fill="#86aacf" d="M0 260V190l160-60 120 50 160-80 140 70 170-90 150 80 160-50 140 60 120-40 120 50v80z"/></svg>
+    <svg class="forest__layer forest__pines forest__pines--back" data-depth="8" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false"><path fill="#4f9a6a" d="M0 200V130L18 43L37 130L54 57L71 130L94 40L116 130L132 42L148 130L163 50L178 130L197 45L216 130L234 68L253 130L276 46L298 130L320 55L343 130L360 66L377 130L394 47L411 130L432 33L453 130L468 38L483 130L499 70L515 130L530 61L546 130L561 63L576 130L598 42L621 130L642 35L663 130L684 55L706 130L728 72L750 130L770 74L791 130L806 72L822 130L844 67L867 130L886 37L905 130L926 31L948 130L968 54L987 130L1010 56L1033 130L1054 46L1074 130L1096 43L1117 130L1136 59L1154 130L1169 63L1184 130L1202 36L1219 130L1239 46L1259 130L1276 35L1292 130L1310 40L1328 130L1347 62L1366 130L1382 76L1399 130L1422 40L1444 130V200z"/></svg>
+    <svg class="forest__layer forest__pines forest__pines--front" data-depth="12" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false"><path fill="#2f7a4c" d="M0 200V150L25 71L50 150L76 84L102 150L123 22L144 150L166 44L187 150L216 83L245 150L273 63L301 150L322 79L342 150L368 37L395 150L416 60L437 150L458 20L479 150L506 83L532 150L561 75L590 150L614 83L637 150L666 40L695 150L716 62L736 150L756 73L777 150L802 37L826 150L848 21L870 150L892 51L913 150L942 67L970 150L992 66L1013 150L1038 78L1064 150L1092 82L1121 150L1150 83L1179 150L1208 64L1238 150L1266 22L1293 150L1320 50L1346 150L1373 32L1400 150L1426 52L1451 150V200z"/></svg>
+    <div class="forest__dust"></div>
+    <svg class="forest__layer forest__grass" data-depth="16" viewBox="0 0 1440 140" preserveAspectRatio="none" focusable="false"><path fill="#4f9e4a" d="M0 140V70c60-30 120-20 180 0s130 24 200-6 150-30 220 4 140 20 220-10 160-24 240 6 140 26 220-4 120-20 160 0V140z"/><path fill="#6bbf58" d="M0 140V96c80-20 160-10 240 6s160 6 240-14 180-12 260 8 170 14 250-8 180-10 260 10 110 10 150 2V140z"/><g stroke="#3f8a3c" stroke-width="5" stroke-linecap="round" fill="none"><path d="M60 140c-4-30 4-52 18-70M84 140c2-24 12-40 28-52M300 140c-2-28 8-50 24-62M960 140c-4-30 6-52 20-66M1180 140c0-26 10-46 26-58M1380 140c-2-30 6-54 22-68"/></g><g fill="#fff"><circle cx="150" cy="104" r="6"/><circle cx="420" cy="112" r="5"/><circle cx="1060" cy="108" r="6"/><circle cx="1300" cy="114" r="5"/></g><g fill="#ffd34d"><circle cx="150" cy="104" r="2.4"/><circle cx="420" cy="112" r="2"/><circle cx="1060" cy="108" r="2.4"/><circle cx="1300" cy="114" r="2"/></g></svg>
   </div>
 
   <footer class="footer">

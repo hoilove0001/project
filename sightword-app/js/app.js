@@ -53,10 +53,11 @@
   };
 
   var ACTIVITIES = [
-    { key: 'flash', name: '플래시카드', desc: '단어와 문장 보기' },
-    { key: 'listen', name: '듣고 고르기', desc: '듣고 단어 찾기' },
-    { key: 'match', name: '짝 맞추기', desc: '소리와 단어 짝 찾기' },
-    { key: 'context', name: '문맥 학습', desc: '문장 빈칸 채우기' }
+    // en·gem: 홈(home.html) 두 번째 장의 보석 버튼과 같은 영어 이름·보석 색
+    { key: 'flash', name: '플래시카드', desc: '단어와 문장 보기', en: 'flash cards', gem: 'orange' },
+    { key: 'listen', name: '듣고 고르기', desc: '듣고 단어 찾기', en: 'listen & pick', gem: 'yellow' },
+    { key: 'match', name: '짝 맞추기', desc: '소리와 단어 짝 찾기', en: 'match up', gem: 'mint' },
+    { key: 'context', name: '문맥 학습', desc: '문장 빈칸 채우기', en: 'fill the gap', gem: 'pink' }
   ];
   var LEVELS = [
     { n: 1, name: '레벨 1', meta: '1~2글자 단어' },
@@ -624,11 +625,11 @@
       var items = LEVELS.map(function (L) {
         var words = (S.dataset.byLevel[L.n] || []).map(function (e) { return e.word; });
         var empty = words.length === 0;
-        var el = h('button', { type: 'button', class: 'stop__card stop__card--level', disabled: empty },
+        var el = h('button', { type: 'button', class: 'stop__card stop__card--level gem gem--' + (L.n === 1 ? 'mint' : 'yellow'), disabled: empty },
           h('span', { class: 'stop__title', text: L.name }),
           h('span', { class: 'stop__meta', text: L.meta }),
           empty ? h('span', { class: 'chip chip--soon', text: '준비 중' })
-            : h('span', { class: 'stop__words' }, en(words.slice(0, 6).join('  '))));
+            : h('span', { class: 'stop__words' }, words.slice(0, 6).map(function (w) { return en(w, 'word-pill'); })));
         return { key: L.n, el: el };
       });
       var m = forestMap('levels', 'levels', items, S.level, function (n) {
@@ -659,9 +660,10 @@
           for (var k = 1; k <= 3; k++) { var s = starSvg(); if (k <= b) s.classList.add('is-on'); row.append(s); }
           record = row;
         }
-        var el = h('button', { type: 'button', class: 'stop__card stop__card--act mg-' + id, disabled: !ok },
+        var el = h('button', { type: 'button', class: 'stop__card stop__card--act gem gem--' + A.gem + ' mg-' + id, disabled: !ok },
           h('span', { class: 'stop__thumb' }, UI.friendImg(id, 'default', { alt: '', cls: 'stop__img' })),
           h('span', { class: 'stop__text' },
+            en(A.en, 'stop__en'),
             h('span', { class: 'stop__title', text: A.name }),
             h('span', { class: 'stop__meta', text: A.desc + ' · ' + C.get(id).name }),
             record));
