@@ -275,50 +275,46 @@ button { font: inherit; }
 .activities {
   position: relative; overflow: hidden; isolation: isolate;
   padding: 104px 24px 200px;
-  background: linear-gradient(180deg, #3f5a9e 0%, #5b86c4 34%, #7cb6d2 66%, #a99ce0 100%);
+  background: linear-gradient(180deg, #6fbbe8 0%, #a8daf3 26%, #d9f0e4 44%, #9fd68f 66%, #63ad5c 100%);
 }
 .cave__chest {
   left: 50%; bottom: 0; width: 230px; height: 182px; transform: translateX(-50%);
   filter: drop-shadow(0 10px 14px rgba(40, 30, 80, .35));
 }
-/* 보석 동굴의 밤 */
+/* 햇살 비치는 숲 (배경 레이어: 하늘 → 산 → 침엽수 → 폭포 → 햇살·꽃가루 → 큰 나무·가지 → 풀숲) */
 .cave { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .cave > * { position: absolute; }
-.cave__aurora {
-  inset: 0; filter: blur(14px);
-  background:
-    radial-gradient(ellipse 38% 22% at 18% 30%, rgba(167, 120, 255, .38), transparent 70%),
-    radial-gradient(ellipse 32% 18% at 80% 24%, rgba(70, 225, 215, .32), transparent 70%),
-    radial-gradient(ellipse 26% 16% at 55% 62%, rgba(255, 130, 205, .16), transparent 70%);
-}
 .cave__rays {
-  left: 50%; top: -12%; width: min(1100px, 120%); height: 125%; transform: translateX(-50%);
-  background: conic-gradient(from 155deg at 50% 0%,
-    transparent 0deg, rgba(255, 255, 235, .3) 5deg, transparent 10deg, transparent 16deg,
-    rgba(255, 255, 235, .24) 21deg, transparent 27deg, rgba(255, 245, 200, .28) 33deg, transparent 38deg,
-    transparent 44deg, rgba(255, 255, 235, .2) 49deg, transparent 55deg, transparent 360deg);
-  filter: blur(5px);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 92%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 45%, transparent 92%);
+  right: -10%; top: -20%; width: 90%; height: 130%;
+  background: conic-gradient(from 200deg at 100% 0%,
+    transparent 0deg, rgba(255, 250, 215, .55) 6deg, transparent 13deg, transparent 19deg,
+    rgba(255, 250, 215, .4) 25deg, transparent 32deg, rgba(255, 245, 200, .5) 38deg, transparent 45deg,
+    transparent 360deg);
+  filter: blur(6px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 90%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 50%, transparent 90%);
 }
+.forest__mountains { left: 0; top: 18%; width: 100%; height: 200px; }
+.forest__pines { left: 0; width: 100%; }
+.forest__pines--back { top: calc(18% + 120px); height: 150px; opacity: .9; }
+.forest__pines--front { top: calc(18% + 170px); height: 170px; }
+.forest__fall { right: 12%; bottom: 70px; width: 120px; height: 170px; }
+.forest__pines--front ~ .forest__fall { z-index: 0; }
 .cave__dust {
   inset: 0;
   background:
-    radial-gradient(circle, rgba(255, 236, 170, .95) 1px, transparent 1.7px) 0 0 / 97px 83px,
-    radial-gradient(circle, rgba(255, 255, 255, .8) 1px, transparent 1.6px) 41px 23px / 131px 109px,
-    radial-gradient(circle, rgba(170, 240, 255, .85) 1.2px, transparent 2px) 73px 57px / 173px 151px,
-    radial-gradient(circle, rgba(255, 200, 240, .7) 1px, transparent 1.7px) 19px 91px / 211px 137px;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 6%, #000 22%, #000 100%);
-  mask-image: linear-gradient(to bottom, transparent 6%, #000 22%, #000 100%);
+    radial-gradient(circle, rgba(255, 246, 190, .95) 1.2px, transparent 2px) 0 0 / 113px 97px,
+    radial-gradient(circle, rgba(255, 255, 255, .85) 1px, transparent 1.8px) 41px 23px / 157px 131px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 45%, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 20%, #000 45%, #000 100%);
 }
 .cave__glow {
-  left: 50%; bottom: -60px; width: 90%; height: 180px; transform: translateX(-50%);
-  background: radial-gradient(ellipse at center, rgba(255, 196, 92, .32), rgba(255, 140, 180, .1) 45%, transparent 70%);
+  right: -120px; top: -160px; width: 520px; height: 420px;
+  background: radial-gradient(circle at center, rgba(255, 252, 220, .95), rgba(255, 240, 170, .35) 40%, transparent 70%);
 }
-.cave__rock { left: 0; top: 0; width: 100%; height: 92px; }
-.cave__crystal { bottom: -6px; width: 220px; height: 170px; filter: drop-shadow(0 0 14px rgba(170, 200, 255, .45)); }
-.cave__crystal--l { left: -14px; }
-.cave__crystal--r { right: -24px; transform: scaleX(-1); width: 180px; height: 140px; }
+.forest__tree { left: 0; top: 0; width: 210px; height: 100%; }
+.forest__branch { right: 0; top: 0; width: 280px; height: 150px; }
+.forest__grass { left: 0; bottom: 0; width: 100%; height: 130px; }
 .cave__spark { color: #fff6c9; filter: drop-shadow(0 0 6px rgba(255, 230, 140, .9)); }
 .cave__spark--1 { left: 8%; top: 32%; width: 22px; height: 22px; }
 .cave__spark--2 { left: 31%; top: 18%; width: 14px; height: 14px; color: #c9f4ff; }
@@ -615,6 +611,12 @@ button { font: inherit; }
   .arch--left { width: 160px; height: 130px; }
   .blobs { grid-template-columns: 1fr; max-width: 300px; gap: 48px; }
   .route .blobs { max-width: 300px; gap: 92px; }
+  .forest__tree { width: 84px; height: 320px; }
+  .forest__branch { width: 160px; height: 86px; }
+  .forest__mountains { top: 60px; height: 120px; }
+  .forest__pines--back { top: 120px; height: 90px; }
+  .forest__pines--front { top: 150px; height: 100px; }
+  .forest__fall { right: 4%; width: 80px; height: 114px; }
   .route__bubble { white-space: normal; width: 88%; text-align: center; }
   .collage { min-height: 340px; }
   .polaroid--big { width: 66%; left: 6%; }

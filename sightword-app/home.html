@@ -145,34 +145,50 @@
     <!-- 2. 활동 4가지 (블롭 버튼) -->
     <section class="activities" id="activities" aria-labelledby="act-title">
       <h2 class="sr-only" id="act-title">활동 4가지</h2>
-      <!-- 배경: 보석 동굴의 밤 (빛줄기·오로라·반짝이 가루·종유석·무지개 수정) -->
+      <!-- 배경: 햇살 비치는 숲 속 보석 길 -->
       <div class="cave" aria-hidden="true">
-        <div class="cave__aurora"></div>
+        <!-- 배경: 햇살 비치는 숲 (산·침엽수·햇살·폭포·큰 나무·풀숲) -->
         <div class="cave__rays"></div>
+        <svg class="forest__mountains" viewBox="0 0 1440 260" preserveAspectRatio="none" focusable="false">
+          <path fill="#a9c4e2" d="M0 260V150l120-70 90 50 140-110 120 90 80-40 150 100 130-120 160 120 110-60 130 80 110-70 100 60v150z"/>
+          <path fill="#fff" opacity=".85" d="M350 20l-34 26 22-4 12 12 14-14 26 6zM900 30l-30 26 20-2 12 10 16-12 22 4z"/>
+          <path fill="#86aacf" d="M0 260V190l160-60 120 50 160-80 140 70 170-90 150 80 160-50 140 60 120-40 120 50v80z"/>
+        </svg>
+        <svg class="forest__pines forest__pines--back" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false">
+          <path fill="#4f9a6a" d="M0 200V130L18 43L37 130L54 57L71 130L94 40L116 130L132 42L148 130L163 50L178 130L197 45L216 130L234 68L253 130L276 46L298 130L320 55L343 130L360 66L377 130L394 47L411 130L432 33L453 130L468 38L483 130L499 70L515 130L530 61L546 130L561 63L576 130L598 42L621 130L642 35L663 130L684 55L706 130L728 72L750 130L770 74L791 130L806 72L822 130L844 67L867 130L886 37L905 130L926 31L948 130L968 54L987 130L1010 56L1033 130L1054 46L1074 130L1096 43L1117 130L1136 59L1154 130L1169 63L1184 130L1202 36L1219 130L1239 46L1259 130L1276 35L1292 130L1310 40L1328 130L1347 62L1366 130L1382 76L1399 130L1422 40L1444 130V200z"/>
+        </svg>
+        <svg class="forest__pines forest__pines--front" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false">
+          <path fill="#2f7a4c" d="M0 200V150L25 71L50 150L76 84L102 150L123 22L144 150L166 44L187 150L216 83L245 150L273 63L301 150L322 79L342 150L368 37L395 150L416 60L437 150L458 20L479 150L506 83L532 150L561 75L590 150L614 83L637 150L666 40L695 150L716 62L736 150L756 73L777 150L802 37L826 150L848 21L870 150L892 51L913 150L942 67L970 150L992 66L1013 150L1038 78L1064 150L1092 82L1121 150L1150 83L1179 150L1208 64L1238 150L1266 22L1293 150L1320 50L1346 150L1373 32L1400 150L1426 52L1451 150V200z"/>
+        </svg>
+        <svg class="forest__fall" viewBox="0 0 160 220" focusable="false">
+          <defs><linearGradient id="fall-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9fbff"/><stop offset="1" stop-color="#8fd7f0"/></linearGradient></defs>
+          <path d="M40 0h70l6 170H34z" fill="url(#fall-g)"/>
+          <path d="M58 0v160M76 0v170M94 0v160" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+          <ellipse cx="76" cy="178" rx="74" ry="22" fill="#bfeaf7"/>
+          <path d="M0 220c10-40 30-56 52-50 6-30 40-40 54-14 20-16 48-4 54 30v34z" fill="#7d8a8f"/>
+          <path d="M12 220c8-26 22-34 38-30M110 196c14-10 30-6 38 10" stroke="#a5b1b5" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </svg>
         <div class="cave__dust"></div>
         <div class="cave__glow"></div>
-        <svg class="cave__rock" viewBox="0 0 1440 110" preserveAspectRatio="none" focusable="false">
-          <path fill="#2c3f78" d="M0 0h1440v38l-28 14-22-10-30 44-26-40-34 18-20-24-36 30-18 46-24-52-40 12-30-26-34 22-22 40-26-46-38 16-26-20-30 28-16 30-22-34-44 10-28-24-36 26-20 50-24-56-34 14-30-22-26 18-20 36-28-40-40 12-24-18-34 30-14 40-22-44-36 8-30-24-32 22-22 46-26-48-38 14-28-20-30 24-18 34-24-38-42 10-26-22-32 28-20 48-26-50-36 16-28-24L0 52z"/>
-          <path fill="#364d8c" opacity=".9" d="M0 0h1440v20l-40 10-30-8-46 22-34-14-50 12-30-10-44 26-38-18-50 8-36-12-46 18-30-8-52 16-36-14-44 20-40-12-48 10-34-16-50 22-30-10-46 12-40-14-48 18-36-10-50 14-34-12-44 20-38-14L0 26z"/>
+        <svg class="forest__tree" viewBox="0 0 260 640" preserveAspectRatio="xMinYMin meet" focusable="false">
+          <defs><linearGradient id="trunk-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5e3a1d"/><stop offset=".6" stop-color="#8a5a32"/><stop offset="1" stop-color="#6b4424"/></linearGradient></defs>
+          <path d="M0 0h96c-6 120 2 260 14 400 8 90 28 170 60 240H0z" fill="url(#trunk-g)"/>
+          <path d="M30 60c6 80 4 160 14 240M64 120c4 70 8 150 20 230M20 360c8 70 10 140 26 220" stroke="#4a2c14" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+          <g fill="#3f9a4d"><circle cx="40" cy="20" r="80"/><circle cx="150" cy="10" r="64"/><circle cx="210" cy="40" r="42"/></g>
+          <g fill="#5cb85a"><circle cx="70" cy="40" r="56"/><circle cx="160" cy="44" r="40"/></g>
+          <g fill="#8fd46e" opacity=".85"><circle cx="90" cy="22" r="22"/><circle cx="176" cy="30" r="16"/></g>
         </svg>
-        <svg class="cave__crystal cave__crystal--l" viewBox="0 0 220 170" focusable="false">
-          <defs>
-            <linearGradient id="crys-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6fbff"/><stop offset=".45" stop-color="#b9a8ff"/><stop offset="1" stop-color="#ff9fd8"/></linearGradient>
-            <linearGradient id="crys-b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6fff6"/><stop offset=".5" stop-color="#7fe3ff"/><stop offset="1" stop-color="#a98cff"/></linearGradient>
-          </defs>
-          <path d="M38 170 52 64 74 28 90 70 84 170z" fill="url(#crys-b)" opacity=".85"/>
-          <path d="M74 28 90 70 84 170H66z" fill="#fff" opacity=".22"/>
-          <path d="M84 170 100 40 124 0 146 46 136 170z" fill="url(#crys-a)" opacity=".9"/>
-          <path d="M124 0 146 46 136 170h-14z" fill="#fff" opacity=".25"/>
-          <path d="M132 170 156 92 176 66 190 102 172 170z" fill="url(#crys-b)" opacity=".85"/>
-          <path d="M4 170 18 118 34 100 44 128 36 170z" fill="url(#crys-a)" opacity=".75"/>
+        <svg class="forest__branch" viewBox="0 0 300 160" focusable="false">
+          <path d="M300 18C240 22 190 40 140 70" stroke="#6b4424" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <g fill="#4ea85a"><ellipse cx="150" cy="78" rx="34" ry="16" transform="rotate(-24 150 78)"/><ellipse cx="190" cy="54" rx="30" ry="14" transform="rotate(20 190 54)"/><ellipse cx="226" cy="40" rx="32" ry="14" transform="rotate(-18 226 40)"/><ellipse cx="262" cy="30" rx="30" ry="13" transform="rotate(16 262 30)"/></g>
+          <g fill="#7ccf6a"><ellipse cx="172" cy="92" rx="26" ry="12" transform="rotate(30 172 92)"/><ellipse cx="208" cy="76" rx="26" ry="12" transform="rotate(-30 208 76)"/><ellipse cx="246" cy="62" rx="24" ry="11" transform="rotate(26 246 62)"/></g>
         </svg>
-        <svg class="cave__crystal cave__crystal--r" viewBox="0 0 220 170" focusable="false">
-          <path d="M38 170 52 64 74 28 90 70 84 170z" fill="url(#crys-a)" opacity=".85"/>
-          <path d="M74 28 90 70 84 170H66z" fill="#fff" opacity=".22"/>
-          <path d="M84 170 100 40 124 0 146 46 136 170z" fill="url(#crys-b)" opacity=".9"/>
-          <path d="M124 0 146 46 136 170h-14z" fill="#fff" opacity=".25"/>
-          <path d="M132 170 156 92 176 66 190 102 172 170z" fill="url(#crys-a)" opacity=".85"/>
+        <svg class="forest__grass" viewBox="0 0 1440 140" preserveAspectRatio="none" focusable="false">
+          <path fill="#4f9e4a" d="M0 140V70c60-30 120-20 180 0s130 24 200-6 150-30 220 4 140 20 220-10 160-24 240 6 140 26 220-4 120-20 160 0V140z"/>
+          <path fill="#6bbf58" d="M0 140V96c80-20 160-10 240 6s160 6 240-14 180-12 260 8 170 14 250-8 180-10 260 10 110 10 150 2V140z"/>
+          <g stroke="#3f8a3c" stroke-width="5" stroke-linecap="round" fill="none"><path d="M60 140c-4-30 4-52 18-70M84 140c2-24 12-40 28-52M300 140c-2-28 8-50 24-62M960 140c-4-30 6-52 20-66M1180 140c0-26 10-46 26-58M1380 140c-2-30 6-54 22-68"/></g>
+          <g fill="#fff"><circle cx="150" cy="104" r="6"/><circle cx="420" cy="112" r="5"/><circle cx="1060" cy="108" r="6"/><circle cx="1300" cy="114" r="5"/></g>
+          <g fill="#ffd34d"><circle cx="150" cy="104" r="2.4"/><circle cx="420" cy="112" r="2"/><circle cx="1060" cy="108" r="2.4"/><circle cx="1300" cy="114" r="2"/></g>
         </svg>
         <svg class="cave__chest" viewBox="0 0 240 190" focusable="false">
           <defs>
