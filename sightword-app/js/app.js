@@ -86,6 +86,12 @@
     url.searchParams.delete('check');
     history.replaceState(null, '', url.href);
   }
+  // [처음으로]는 홈 화면(home.html) 맨 첫 장으로 간다. 읽던 소리는 먼저 멈춘다(페이지를 떠나도 계속 읽는 브라우저가 있음).
+  var HOME_URL = 'home.html';
+  function goHomePage() {
+    T.stop();
+    location.href = HOME_URL;
+  }
   function activityName(key) {
     for (var i = 0; i < ACTIVITIES.length; i++) if (ACTIVITIES[i].key === key) return ACTIVITIES[i].name;
     return '';
@@ -1351,7 +1357,7 @@
             h('div', { class: 'btn-row result__actions' },
               h('button', { type: 'button', class: 'btn btn--primary', onclick: function () { startActivity(r.key); } }, icon('again'), h('span', { text: '다시 하기' })),
               h('button', { type: 'button', class: 'btn btn--sun', onclick: renderActivities }, icon('map'), h('span', { text: '다른 활동' })),
-              h('button', { type: 'button', class: 'btn btn--ghost', onclick: renderStart }, icon('home'), h('span', { text: '처음으로' }))),
+              h('button', { type: 'button', class: 'btn btn--ghost', onclick: goHomePage }, icon('home'), h('span', { text: '처음으로' }))),
             reviewSec,
             social,
             dexSec))),
@@ -1850,9 +1856,13 @@
 
   /* ── 시작 ─────────────────────────────────────────────────────────── */
   homeBtn.addEventListener('click', function () {
-    closeDex(true);
-    if (IS_CHECK) leaveCheck();
-    renderStart();
+    if (IS_CHECK) {   // 교사 점검 화면은 예전처럼 앱 첫 화면(소리 확인)으로
+      closeDex(true);
+      leaveCheck();
+      renderStart();
+      return;
+    }
+    goHomePage();
   });
   // 안내 문장 자동 낭독은 사용자가 한 번이라도 누른 뒤에만(브라우저 자동 재생 제한)
   function markActed() { S.userActed = true; }

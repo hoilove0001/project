@@ -47,6 +47,8 @@ app = replaceOnce(app,
   "    if (typeof window.__SW_CSV === 'string') return readCSV('words.csv (이 HTML에 넣어 둔 사본)', Promise.resolve(window.__SW_CSV), function () {});\n" +
   "    if (location.protocol === 'file:') {\n",
   'app.js 파일 열기 분기');
+// [처음으로]가 여는 홈 화면도 앱 폴더 아래를 가리키게
+app = replaceOnce(app, "var HOME_URL = 'home.html';", `var HOME_URL = '${DIR}/home.html';`, 'app.js 홈 주소');
 const stamp = new Date().toISOString().slice(0, 16).replace('T', ' ');
 html = replaceOnce(html, '<script src="js/app.js"></script>',
   `<script>\n// words.csv 사본 (${stamp} 생성). words.csv를 고쳤으면 sightword-app에서 node tools/build-html.js 를 다시 실행하세요.\n` +

@@ -1,14 +1,28 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <!-- 자동 생성: sightword-app/tools/build-html.js (2026-12-13 11:30). 직접 고치지 말고 다시 생성하세요. sightword-app 폴더와 같은 곳에 두어야 열립니다. -->
+  <!-- 자동 생성: sightword-app/tools/build-html.js (2026-12-17 11:34). 직접 고치지 말고 다시 생성하세요. sightword-app 폴더와 같은 곳에 두어야 열립니다. -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <meta name="description" content="몽글 숲 친구들과 영어 sight word를 듣고, 고르고, 짝 지어 보는 초등 3학년 단어 연습">
-  <meta name="theme-color" content="#faf7f0">
+  <meta name="theme-color" content="#6fbbe8">
   <title>몽글 단어숲 · Sight Words</title>
   <link rel="icon" href="sightword-app/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="sightword-app/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="sightword-app/assets/brand/apple-touch-icon.png">
+  <!-- 오픈그래프(링크 공유 미리보기). 주소는 Vercel 배포 주소(sightword-app.vercel.app). 주소가 바뀌면 og:url·og:image도 함께 바꾼다 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="몽글 단어숲 Sight Words">
+  <meta property="og:title" content="몽글 단어숲 · Sight Words">
+  <meta property="og:description" content="몽글 숲 친구들과 영어 사이트 워드를 듣고, 고르고, 짝 지어 보는 초등 3학년 단어 연습">
+  <meta property="og:url" content="https://sightword-app.vercel.app/index.html">
+  <meta property="og:image" content="https://sightword-app.vercel.app/assets/brand/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="I can read! 몽글 단어숲 사이트 워드 — 웃는 레서판다 솔바미와 the, and, you, is 단어 카드">
+  <meta name="twitter:card" content="summary_large_image">
   <script>
     // 글꼴 미리 불러오기는 웹 주소(http)에서만. 파일로 직접 열면 교차 출처 오류가 콘솔에 남는다.
     if (location.protocol !== 'file:') {
@@ -54,11 +68,16 @@
     </noscript>
   </main>
 
-  <!-- 숲 배경: 장식. 마우스로 움직이면 층마다 조금씩 따라 움직인다(I10). -->
+  <!-- 숲 배경: 장식. 홈(home.html) 두 번째 장과 같은 햇살 비치는 숲(하늘 → 햇살 → 산 → 침엽수 → 풀숲).
+       마우스로 움직이면 층마다 조금씩 따라 움직인다(I10, data-depth). -->
   <div class="forest" aria-hidden="true">
-    <svg class="forest__layer forest__layer--far" data-depth="6" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#e3eedb" d="M0 160V92c40-6 60-40 96-40s52 30 88 30 56-48 100-48 60 44 100 44 54-30 92-30 60 36 104 36 52-52 98-52 64 46 104 46 54-26 92-26 56 34 100 34 58-44 102-44 54 30 92 30 58-38 104-38 60 40 100 40 38-10 68-14L1440 78V160z"/></svg>
-    <svg class="forest__layer forest__layer--mid" data-depth="12" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#d3e6ca" d="M0 160v-48c34 0 52-34 84-34s46 26 78 26 40-40 78-40 52 46 92 46 40-22 74-22 50 30 86 30 48-44 90-44 50 40 88 40 42-20 76-20 52 28 90 28 46-36 86-36 48 34 86 34 42-24 78-24 50 30 92 30 46-16 82-20L1440 104V160z"/></svg>
-    <svg class="forest__layer forest__layer--near" data-depth="20" viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false"><path fill="#c2dbb9" d="M0 160v-30c46 0 70-22 120-22s70 18 116 18 74-26 124-26 72 24 120 24 70-16 116-16 76 22 124 22 70-28 118-28 74 24 122 24 68-14 114-14 76 20 124 20 72-24 120-24 66 18 112 22L1440 130V160z"/></svg>
+    <div class="forest__rays"></div>
+    <div class="forest__glow"></div>
+    <svg class="forest__layer forest__mountains" data-depth="4" viewBox="0 0 1440 260" preserveAspectRatio="none" focusable="false"><path fill="#a9c4e2" d="M0 260V150l120-70 90 50 140-110 120 90 80-40 150 100 130-120 160 120 110-60 130 80 110-70 100 60v150z"/><path fill="#fff" opacity=".85" d="M350 20l-34 26 22-4 12 12 14-14 26 6zM900 30l-30 26 20-2 12 10 16-12 22 4z"/><path fill="#86aacf" d="M0 260V190l160-60 120 50 160-80 140 70 170-90 150 80 160-50 140 60 120-40 120 50v80z"/></svg>
+    <svg class="forest__layer forest__pines forest__pines--back" data-depth="8" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false"><path fill="#4f9a6a" d="M0 200V130L18 43L37 130L54 57L71 130L94 40L116 130L132 42L148 130L163 50L178 130L197 45L216 130L234 68L253 130L276 46L298 130L320 55L343 130L360 66L377 130L394 47L411 130L432 33L453 130L468 38L483 130L499 70L515 130L530 61L546 130L561 63L576 130L598 42L621 130L642 35L663 130L684 55L706 130L728 72L750 130L770 74L791 130L806 72L822 130L844 67L867 130L886 37L905 130L926 31L948 130L968 54L987 130L1010 56L1033 130L1054 46L1074 130L1096 43L1117 130L1136 59L1154 130L1169 63L1184 130L1202 36L1219 130L1239 46L1259 130L1276 35L1292 130L1310 40L1328 130L1347 62L1366 130L1382 76L1399 130L1422 40L1444 130V200z"/></svg>
+    <svg class="forest__layer forest__pines forest__pines--front" data-depth="12" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false"><path fill="#2f7a4c" d="M0 200V150L25 71L50 150L76 84L102 150L123 22L144 150L166 44L187 150L216 83L245 150L273 63L301 150L322 79L342 150L368 37L395 150L416 60L437 150L458 20L479 150L506 83L532 150L561 75L590 150L614 83L637 150L666 40L695 150L716 62L736 150L756 73L777 150L802 37L826 150L848 21L870 150L892 51L913 150L942 67L970 150L992 66L1013 150L1038 78L1064 150L1092 82L1121 150L1150 83L1179 150L1208 64L1238 150L1266 22L1293 150L1320 50L1346 150L1373 32L1400 150L1426 52L1451 150V200z"/></svg>
+    <div class="forest__dust"></div>
+    <svg class="forest__layer forest__grass" data-depth="16" viewBox="0 0 1440 140" preserveAspectRatio="none" focusable="false"><path fill="#4f9e4a" d="M0 140V70c60-30 120-20 180 0s130 24 200-6 150-30 220 4 140 20 220-10 160-24 240 6 140 26 220-4 120-20 160 0V140z"/><path fill="#6bbf58" d="M0 140V96c80-20 160-10 240 6s160 6 240-14 180-12 260 8 170 14 250-8 180-10 260 10 110 10 150 2V140z"/><g stroke="#3f8a3c" stroke-width="5" stroke-linecap="round" fill="none"><path d="M60 140c-4-30 4-52 18-70M84 140c2-24 12-40 28-52M300 140c-2-28 8-50 24-62M960 140c-4-30 6-52 20-66M1180 140c0-26 10-46 26-58M1380 140c-2-30 6-54 22-68"/></g><g fill="#fff"><circle cx="150" cy="104" r="6"/><circle cx="420" cy="112" r="5"/><circle cx="1060" cy="108" r="6"/><circle cx="1300" cy="114" r="5"/></g><g fill="#ffd34d"><circle cx="150" cy="104" r="2.4"/><circle cx="420" cy="112" r="2"/><circle cx="1060" cy="108" r="2.4"/><circle cx="1300" cy="114" r="2"/></g></svg>
   </div>
 
   <footer class="footer">
@@ -491,7 +510,7 @@
   <script src="sightword-app/js/progress.js"></script>
   <script src="sightword-app/js/ui.js"></script>
   <script>
-// words.csv 사본 (2026-12-13 11:30 생성). words.csv를 고쳤으면 sightword-app에서 node tools/build-html.js 를 다시 실행하세요.
+// words.csv 사본 (2026-12-17 11:34 생성). words.csv를 고쳤으면 sightword-app에서 node tools/build-html.js 를 다시 실행하세요.
 window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,active,note\nthe,The dog is big.,그 개는 커요.,did,set,1,Y,\nof,I see a cup of milk.,나는 우유 한 컵을 봐요.,if,up,2,Y,\nand,I like Mom and Dad.,나는 엄마와 아빠를 좋아해요.,day,oil,3,Y,혼동 쌍(end) - 같은 문제·판에 내지 않음\na,I have a cat.,나는 고양이가 한 마리 있어요.,we,up,4,Y,\nto,We go to school.,우리는 학교에 가요.,he,is,5,Y,\nin,The cat is in the box.,고양이가 상자 안에 있어요.,us,go,6,Y,\nis,My dog is big.,내 개는 커요.,on,at,7,Y,\nyou,I like you.,나는 너를 좋아해요.,and,off,8,Y,\nthat,,,,,9,N,레벨 3(4글자 이상) - 이후 버전용\nit,I can see it.,나는 그것을 볼 수 있어요.,or,as,10,Y,\nhe,He has a ball.,그는 공을 가지고 있어요.,do,as,11,Y,\nwas,It was a big day.,특별한 날이었어요.,all,her,12,Y,\nfor,This is for you.,이것은 너를 위한 거예요.,see,out,13,Y,\non,The cat is on the bed.,고양이가 침대 위에 있어요.,we,no,14,Y,\nare,You are my friend.,너는 내 친구예요.,she,who,15,Y,혼동 쌍(our) - 같은 문제·판에 내지 않음\nas,Use it as a hat.,그것을 모자로 써요.,be,an,16,Y,as의 뜻(~로서)이 초3에게 어려울 수 있음\nwith,,,,,17,N,레벨 3(4글자 이상) - 이후 버전용\nhis,This is his cat.,이것은 그의 고양이예요.,men,how,18,Y,\nthey,,,,,19,N,레벨 3(4글자 이상) - 이후 버전용\nI,I like my dog.,나는 내 개를 좋아해요.,an,a,20,Y,\nat,Look at the dog.,개를 봐요.,I,he,21,Y,\nbe,I will be good.,나는 착하게 지낼게요.,is,no,22,Y,\nthis,,,,,23,N,레벨 3(4글자 이상) - 이후 버전용\nhave,,,,,24,N,레벨 3(4글자 이상) - 이후 버전용\nfrom,,,,,25,N,레벨 3(4글자 이상) - 이후 버전용\nor,A cat or a dog?,\"고양이요, 아니면 개요?\",my,it,26,Y,\none,I have one dog.,나는 개가 한 마리 있어요.,use,can,27,Y,\nhad,She had a cat.,그녀에게는 고양이가 있었어요.,you,him,28,Y,\nby,The cat is by the bed.,고양이가 침대 옆에 있어요.,be,my,29,Y,\nwords,,,,,30,N,레벨 3(4글자 이상) - 이후 버전용\nbut,I like cats but not dogs.,나는 고양이는 좋아하지만 개는 좋아하지 않아요.,big,man,31,Y,\nnot,It is not a cat.,그것은 고양이가 아니에요.,you,day,32,Y,\nwhat,,,,,33,N,레벨 3(4글자 이상) - 이후 버전용\nall,We all like the dog.,우리는 모두 그 개를 좋아해요.,one,man,34,Y,\nwere,,,,,35,N,레벨 3(4글자 이상) - 이후 버전용\nwe,We like to play.,우리는 노는 것을 좋아해요.,by,in,36,Y,\nwhen,,,,,37,N,레벨 3(4글자 이상) - 이후 버전용\nyour,,,,,38,N,레벨 3(4글자 이상) - 이후 버전용\ncan,I can play.,나는 놀 수 있어요.,its,how,39,Y,\nsaid,,,,,40,N,레벨 3(4글자 이상) - 이후 버전용\nthere,,,,,41,N,레벨 3(4글자 이상) - 이후 버전용\nuse,Use the big cup.,큰 컵을 써요.,she,old,42,Y,\nan,I have an egg.,나는 달걀이 한 개 있어요.,me,do,43,Y,\neach,,,,,44,N,레벨 3(4글자 이상) - 이후 버전용\nwhich,,,,,45,N,레벨 3(4글자 이상) - 이후 버전용\nshe,She is my mom.,그녀는 우리 엄마예요.,are,off,46,Y,\ndo,I do my work.,나는 내 할 일을 해요.,so,it,47,Y,\nhow,How are you?,어떻게 지내요?,way,one,48,Y,\ntheir,,,,,49,N,레벨 3(4글자 이상) - 이후 버전용\nif,Come if you can.,올 수 있으면 와요.,I,of,50,Y,if 조건 문장이 초3에게 어려울 수 있음\nwill,,,,,51,N,레벨 3(4글자 이상) - 이후 버전용\nup,Look up at the sky.,하늘을 올려다봐요.,us,go,52,Y,\nother,,,,,53,N,레벨 3(4글자 이상) - 이후 버전용\nabout,,,,,54,N,레벨 3(4글자 이상) - 이후 버전용\nout,Get out of the box.,상자에서 나와요.,had,big,55,Y,\nmany,,,,,56,N,레벨 3(4글자 이상) - 이후 버전용\nthen,,,,,57,N,레벨 3(4글자 이상) - 이후 버전용\nthem,,,,,58,N,레벨 3(4글자 이상) - 이후 버전용\nthese,,,,,59,N,레벨 3(4글자 이상) - 이후 버전용\nso,It is so big.,그것은 정말 커요.,me,of,60,Y,\nsome,,,,,61,N,레벨 3(4글자 이상) - 이후 버전용\nher,I like her hat.,나는 그녀의 모자가 좋아요.,too,men,62,Y,\nwould,,,,,63,N,레벨 3(4글자 이상) - 이후 버전용\nmake,,,,,64,N,레벨 3(4글자 이상) - 이후 버전용\nlike,,,,,65,N,레벨 3(4글자 이상) - 이후 버전용\nhim,I can see him.,나는 그를 볼 수 있어요.,had,get,66,Y,\ninto,,,,,67,N,레벨 3(4글자 이상) - 이후 버전용\ntime,,,,,68,N,레벨 3(4글자 이상) - 이후 버전용\nhas,He has a dog.,그에게는 개가 있어요.,his,boy,69,Y,\nlook,,,,,70,N,레벨 3(4글자 이상) - 이후 버전용\ntwo,I have two cats.,나는 고양이가 두 마리 있어요.,may,did,71,Y,혼동 쌍(too) - 같은 문제·판에 내지 않음\nmore,,,,,72,N,레벨 3(4글자 이상) - 이후 버전용\nwrite,,,,,73,N,레벨 3(4글자 이상) - 이후 버전용\ngo,We go home.,우리는 집에 가요.,a,on,74,Y,\nsee,I see a big dog.,나는 큰 개를 봐요.,new,him,75,Y,\nnumber,,,,,76,N,레벨 3(4글자 이상) - 이후 버전용\nno,I have no cat.,나는 고양이가 없어요.,so,in,77,Y,\nway,This is the way home.,이쪽이 집에 가는 길이에요.,his,try,78,Y,\ncould,,,,,79,N,레벨 3(4글자 이상) - 이후 버전용\npeople,,,,,80,N,레벨 3(4글자 이상) - 이후 버전용\nmy,This is my dog.,이것은 내 개예요.,at,to,81,Y,\nthan,,,,,82,N,레벨 3(4글자 이상) - 이후 버전용\nfirst,,,,,83,N,레벨 3(4글자 이상) - 이후 버전용\nwater,,,,,84,N,레벨 3(4글자 이상) - 이후 버전용\nbeen,,,,,85,N,레벨 3(4글자 이상) - 이후 버전용\ncalled,,,,,86,N,레벨 3(4글자 이상) - 이후 버전용\nwho,Who is she?,그녀는 누구예요?,for,air,87,Y,\noil,Put oil in the pan.,프라이팬에 기름을 넣어요.,why,and,88,Y,oil이 초3에게 생소할 수 있음\nits,The dog likes its ball.,그 개는 자기 공을 좋아해요.,can,was,89,Y,it's와 혼동 주의\nnow,Come here now.,지금 이리 와요.,its,use,90,Y,\nfind,,,,,91,N,레벨 3(4글자 이상) - 이후 버전용\nlong,,,,,92,N,레벨 3(4글자 이상) - 이후 버전용\ndown,,,,,93,N,레벨 3(4글자 이상) - 이후 버전용\nday,It is a good day.,좋은 날이에요.,the,all,94,Y,\ndid,Did you see it?,그것을 봤어요?,oil,get,95,Y,\nget,Get the ball.,공을 가져와요.,old,two,96,Y,\ncome,,,,,97,N,레벨 3(4글자 이상) - 이후 버전용\nmade,,,,,98,N,레벨 3(4글자 이상) - 이후 버전용\nmay,May I play?,놀아도 돼요?,new,our,99,Y,\npart,,,,,100,N,레벨 3(4글자 이상) - 이후 버전용\nover,,,,,101,N,레벨 3(4글자 이상) - 이후 버전용\nnew,I have a new hat.,나는 새 모자가 있어요.,see,now,102,Y,\nsound,,,,,103,N,레벨 3(4글자 이상) - 이후 버전용\ntake,,,,,104,N,레벨 3(4글자 이상) - 이후 버전용\nonly,,,,,105,N,레벨 3(4글자 이상) - 이후 버전용\nlittle,,,,,106,N,레벨 3(4글자 이상) - 이후 버전용\nwork,,,,,107,N,레벨 3(4글자 이상) - 이후 버전용\nknow,,,,,108,N,레벨 3(4글자 이상) - 이후 버전용\nplace,,,,,109,N,레벨 3(4글자 이상) - 이후 버전용\nyears,,,,,110,N,레벨 3(4글자 이상) - 이후 버전용\nlive,,,,,111,N,레벨 3(4글자 이상) - 이후 버전용\nme,\"Help me, Mom.\",\"엄마, 저 좀 도와주세요.\",or,by,112,Y,\nback,,,,,113,N,레벨 3(4글자 이상) - 이후 버전용\ngive,,,,,114,N,레벨 3(4글자 이상) - 이후 버전용\nmost,,,,,115,N,레벨 3(4글자 이상) - 이후 버전용\nvery,,,,,116,N,레벨 3(4글자 이상) - 이후 버전용\nafter,,,,,117,N,레벨 3(4글자 이상) - 이후 버전용\nthings,,,,,118,N,레벨 3(4글자 이상) - 이후 버전용\nour,This is our house.,여기는 우리 집이에요.,may,why,119,Y,혼동 쌍(are) - 같은 문제·판에 내지 않음\njust,,,,,120,N,레벨 3(4글자 이상) - 이후 버전용\nname,,,,,121,N,레벨 3(4글자 이상) - 이후 버전용\ngood,,,,,122,N,레벨 3(4글자 이상) - 이후 버전용\nsentence,,,,,123,N,레벨 3(4글자 이상) - 이후 버전용\nman,The man is big.,그 남자는 덩치가 커요.,say,not,124,Y,혼동 쌍(men) - 같은 문제·판에 내지 않음\nthink,,,,,125,N,레벨 3(4글자 이상) - 이후 버전용\nsay,Say hello to Mom.,엄마에게 인사해요.,was,are,126,Y,\ngreat,,,,,127,N,레벨 3(4글자 이상) - 이후 버전용\nwhere,,,,,128,N,레벨 3(4글자 이상) - 이후 버전용\nhelp,,,,,129,N,레벨 3(4글자 이상) - 이후 버전용\nthrough,,,,,130,N,레벨 3(4글자 이상) - 이후 버전용\nmuch,,,,,131,N,레벨 3(4글자 이상) - 이후 버전용\nbefore,,,,,132,N,레벨 3(4글자 이상) - 이후 버전용\nline,,,,,133,N,레벨 3(4글자 이상) - 이후 버전용\nright,,,,,134,N,레벨 3(4글자 이상) - 이후 버전용\ntoo,I want one too.,나도 하나 갖고 싶어요.,her,not,135,Y,혼동 쌍(two) - 같은 문제·판에 내지 않음\nmeans,,,,,136,N,레벨 3(4글자 이상) - 이후 버전용\nold,My dog is old.,내 개는 나이가 많아요.,try,but,137,Y,\nany,Do you have any cats?,혹시 고양이가 있어요?,who,end,138,Y,\nsame,,,,,139,N,레벨 3(4글자 이상) - 이후 버전용\ntell,,,,,140,N,레벨 3(4글자 이상) - 이후 버전용\nboy,The boy has a dog.,그 남자아이에게는 개가 있어요.,any,now,141,Y,\nfollow,,,,,142,N,레벨 3(4글자 이상) - 이후 버전용\ncame,,,,,143,N,레벨 3(4글자 이상) - 이후 버전용\nwant,,,,,144,N,레벨 3(4글자 이상) - 이후 버전용\nshow,,,,,145,N,레벨 3(4글자 이상) - 이후 버전용\nalso,,,,,146,N,레벨 3(4글자 이상) - 이후 버전용\naround,,,,,147,N,레벨 3(4글자 이상) - 이후 버전용\nform,,,,,148,N,레벨 3(4글자 이상) - 이후 버전용\nthree,,,,,149,N,레벨 3(4글자 이상) - 이후 버전용\nsmall,,,,,150,N,레벨 3(4글자 이상) - 이후 버전용\nset,Set the cup down.,컵을 내려놓아요.,way,end,151,Y,\nput,Put it in the box.,그것을 상자 안에 넣어요.,our,two,152,Y,\nend,This is the end.,이게 끝이에요.,put,too,153,Y,혼동 쌍(and) - 같은 문제·판에 내지 않음\ndoes,,,,,154,N,레벨 3(4글자 이상) - 이후 버전용\nanother,,,,,155,N,레벨 3(4글자 이상) - 이후 버전용\nwell,,,,,156,N,레벨 3(4글자 이상) - 이후 버전용\nlarge,,,,,157,N,레벨 3(4글자 이상) - 이후 버전용\nmust,,,,,158,N,레벨 3(4글자 이상) - 이후 버전용\nbig,It is a big box.,그것은 큰 상자예요.,any,out,159,Y,\neven,,,,,160,N,레벨 3(4글자 이상) - 이후 버전용\nsuch,,,,,161,N,레벨 3(4글자 이상) - 이후 버전용\nbecause,,,,,162,N,레벨 3(4글자 이상) - 이후 버전용\nturn,,,,,163,N,레벨 3(4글자 이상) - 이후 버전용\nhere,,,,,164,N,레벨 3(4글자 이상) - 이후 버전용\nwhy,Why is it here?,그게 왜 여기 있어요?,has,set,165,Y,\nasked,,,,,166,N,레벨 3(4글자 이상) - 이후 버전용\nwent,,,,,167,N,레벨 3(4글자 이상) - 이후 버전용\nmen,The men are here.,그 남자들이 여기 있어요.,say,has,168,Y,혼동 쌍(man) - 같은 문제·판에 내지 않음\nread,,,,,169,N,레벨 3(4글자 이상) - 이후 버전용\nneed,,,,,170,N,레벨 3(4글자 이상) - 이후 버전용\nland,,,,,171,N,레벨 3(4글자 이상) - 이후 버전용\ndifferent,,,,,172,N,레벨 3(4글자 이상) - 이후 버전용\nhome,,,,,173,N,레벨 3(4글자 이상) - 이후 버전용\nus,Come with us.,우리와 같이 가요.,if,to,174,Y,\nmove,,,,,175,N,레벨 3(4글자 이상) - 이후 버전용\ntry,I will try it.,나는 한번 해 볼게요.,the,boy,176,Y,\nkind,,,,,177,N,레벨 3(4글자 이상) - 이후 버전용\nhand,,,,,178,N,레벨 3(4글자 이상) - 이후 버전용\npicture,,,,,179,N,레벨 3(4글자 이상) - 이후 버전용\nagain,,,,,180,N,레벨 3(4글자 이상) - 이후 버전용\nchange,,,,,181,N,레벨 3(4글자 이상) - 이후 버전용\noff,Turn it off.,그것을 꺼요.,put,air,182,Y,\nplay,,,,,183,N,레벨 3(4글자 이상) - 이후 버전용\nspell,,,,,184,N,레벨 3(4글자 이상) - 이후 버전용\nair,A bird is in the air.,새가 공중에 있어요.,but,for,185,Y,\naway,,,,,186,N,레벨 3(4글자 이상) - 이후 버전용\nanimal,,,,,187,N,레벨 3(4글자 이상) - 이후 버전용\nhouse,,,,,188,N,레벨 3(4글자 이상) - 이후 버전용\npoint,,,,,189,N,레벨 3(4글자 이상) - 이후 버전용\npage,,,,,190,N,레벨 3(4글자 이상) - 이후 버전용\nletter,,,,,191,N,레벨 3(4글자 이상) - 이후 버전용\nmother,,,,,192,N,레벨 3(4글자 이상) - 이후 버전용\nanswer,,,,,193,N,레벨 3(4글자 이상) - 이후 버전용\nfound,,,,,194,N,레벨 3(4글자 이상) - 이후 버전용\nstudy,,,,,195,N,레벨 3(4글자 이상) - 이후 버전용\nstill,,,,,196,N,레벨 3(4글자 이상) - 이후 버전용\nlearn,,,,,197,N,레벨 3(4글자 이상) - 이후 버전용\nshould,,,,,198,N,레벨 3(4글자 이상) - 이후 버전용\nAmerica,,,,,199,N,레벨 3(4글자 이상) - 이후 버전용\nworld,,,,,200,N,레벨 3(4글자 이상) - 이후 버전용\n";
 </script>
   <script>
@@ -550,10 +569,11 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
   };
 
   var ACTIVITIES = [
-    { key: 'flash', name: '플래시카드', desc: '단어와 문장 보기' },
-    { key: 'listen', name: '듣고 고르기', desc: '듣고 단어 찾기' },
-    { key: 'match', name: '짝 맞추기', desc: '소리와 단어 짝 찾기' },
-    { key: 'context', name: '문맥 학습', desc: '문장 빈칸 채우기' }
+    // en·gem: 홈(home.html) 두 번째 장의 보석 버튼과 같은 영어 이름·보석 색
+    { key: 'flash', name: '플래시카드', desc: '단어와 문장 보기', en: 'flash cards', gem: 'orange' },
+    { key: 'listen', name: '듣고 고르기', desc: '듣고 단어 찾기', en: 'listen & pick', gem: 'yellow' },
+    { key: 'match', name: '짝 맞추기', desc: '소리와 단어 짝 찾기', en: 'match up', gem: 'mint' },
+    { key: 'context', name: '문맥 학습', desc: '문장 빈칸 채우기', en: 'fill the gap', gem: 'pink' }
   ];
   var LEVELS = [
     { n: 1, name: '레벨 1', meta: '1~2글자 단어' },
@@ -581,6 +601,12 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
     var url = new URL(location.href);
     url.searchParams.delete('check');
     history.replaceState(null, '', url.href);
+  }
+  // [처음으로]는 홈 화면(home.html) 맨 첫 장으로 간다. 읽던 소리는 먼저 멈춘다(페이지를 떠나도 계속 읽는 브라우저가 있음).
+  var HOME_URL = 'sightword-app/home.html';
+  function goHomePage() {
+    T.stop();
+    location.href = HOME_URL;
   }
   function activityName(key) {
     for (var i = 0; i < ACTIVITIES.length; i++) if (ACTIVITIES[i].key === key) return ACTIVITIES[i].name;
@@ -1122,11 +1148,11 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
       var items = LEVELS.map(function (L) {
         var words = (S.dataset.byLevel[L.n] || []).map(function (e) { return e.word; });
         var empty = words.length === 0;
-        var el = h('button', { type: 'button', class: 'stop__card stop__card--level', disabled: empty },
+        var el = h('button', { type: 'button', class: 'stop__card stop__card--level gem gem--' + (L.n === 1 ? 'mint' : 'yellow'), disabled: empty },
           h('span', { class: 'stop__title', text: L.name }),
           h('span', { class: 'stop__meta', text: L.meta }),
           empty ? h('span', { class: 'chip chip--soon', text: '준비 중' })
-            : h('span', { class: 'stop__words' }, en(words.slice(0, 6).join('  '))));
+            : h('span', { class: 'stop__words' }, words.slice(0, 6).map(function (w) { return en(w, 'word-pill'); })));
         return { key: L.n, el: el };
       });
       var m = forestMap('levels', 'levels', items, S.level, function (n) {
@@ -1157,9 +1183,10 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
           for (var k = 1; k <= 3; k++) { var s = starSvg(); if (k <= b) s.classList.add('is-on'); row.append(s); }
           record = row;
         }
-        var el = h('button', { type: 'button', class: 'stop__card stop__card--act mg-' + id, disabled: !ok },
+        var el = h('button', { type: 'button', class: 'stop__card stop__card--act gem gem--' + A.gem + ' mg-' + id, disabled: !ok },
           h('span', { class: 'stop__thumb' }, UI.friendImg(id, 'default', { alt: '', cls: 'stop__img' })),
           h('span', { class: 'stop__text' },
+            en(A.en, 'stop__en'),
             h('span', { class: 'stop__title', text: A.name }),
             h('span', { class: 'stop__meta', text: A.desc + ' · ' + C.get(id).name }),
             record));
@@ -1847,7 +1874,7 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
             h('div', { class: 'btn-row result__actions' },
               h('button', { type: 'button', class: 'btn btn--primary', onclick: function () { startActivity(r.key); } }, icon('again'), h('span', { text: '다시 하기' })),
               h('button', { type: 'button', class: 'btn btn--sun', onclick: renderActivities }, icon('map'), h('span', { text: '다른 활동' })),
-              h('button', { type: 'button', class: 'btn btn--ghost', onclick: renderStart }, icon('home'), h('span', { text: '처음으로' }))),
+              h('button', { type: 'button', class: 'btn btn--ghost', onclick: goHomePage }, icon('home'), h('span', { text: '처음으로' }))),
             reviewSec,
             social,
             dexSec))),
@@ -2346,9 +2373,13 @@ window.__SW_CSV = "word,sentence,sentence_ko,distractor1,distractor2,fry_rank,ac
 
   /* ── 시작 ─────────────────────────────────────────────────────────── */
   homeBtn.addEventListener('click', function () {
-    closeDex(true);
-    if (IS_CHECK) leaveCheck();
-    renderStart();
+    if (IS_CHECK) {   // 교사 점검 화면은 예전처럼 앱 첫 화면(소리 확인)으로
+      closeDex(true);
+      leaveCheck();
+      renderStart();
+      return;
+    }
+    goHomePage();
   });
   // 안내 문장 자동 낭독은 사용자가 한 번이라도 누른 뒤에만(브라우저 자동 재생 제한)
   function markActed() { S.userActed = true; }
