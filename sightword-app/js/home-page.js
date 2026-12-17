@@ -180,7 +180,8 @@
     });
   }
 
-  // 5) words.csv 읽기 — 웹 주소면 fetch(8초 감시), 파일로 열었으면 교사가 직접 고른다.
+  // 5) words.csv 읽기 — 웹 주소면 fetch(8초 감시). 파일로 열었거나 읽기에 실패하면
+  //    js/words-embed.js의 사본(window.SW_WORDS_CSV)을 쓰고, 사본도 없으면 교사가 직접 고른다.
   function useText(text) {
     const dataset = Data.loadWords(String(text).replace(/^﻿/, ''));
     state.entries = dataset.entries;
@@ -203,8 +204,15 @@
       : '선생님: words.csv가 home.html과 같은 폴더에 있는지 확인해 주세요. 아래에서 직접 고를 수도 있어요.');
   }
 
+  function embeddedCsv() {
+    return typeof window.SW_WORDS_CSV === 'string' && window.SW_WORDS_CSV.trim() ? window.SW_WORDS_CSV : '';
+  }
+
   function loadWords() {
-    if (location.protocol === 'file:' || typeof fetch !== 'function') { showNotice(true); return; }
+    if (location.protocol === 'file:' || typeof fetch !== 'function') {
+      if (embeddedCsv()) useText(embeddedCsv()); else showNotice(true);
+      return;
+    }
     const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
     let timer;
     const timeout = new Promise((resolve, reject) => {
@@ -213,7 +221,7 @@
     const request = fetch('words.csv?t=' + Date.now(), { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
       .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); });
     Promise.race([request, timeout])
-      .then(useText, () => showNotice(false))
+      .then(useText, () => { if (embeddedCsv()) useText(embeddedCsv()); else showNotice(false); })
       .then(() => clearTimeout(timer));
   }
 

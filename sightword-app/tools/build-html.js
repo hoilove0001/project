@@ -56,4 +56,6 @@ html = replaceOnce(html, '<script src="js/app.js"></script>',
 html = replaceOnce(html, '<head>\n', `<head>\n  <!-- 자동 생성: ${DIR}/tools/build-html.js (${stamp}). 직접 고치지 말고 다시 생성하세요. ${DIR} 폴더와 같은 곳에 두어야 열립니다. -->\n`, 'head 표시');
 
 fs.writeFileSync(OUT, html);
+// 홈 화면(home.html)을 파일로 열 때 쓰는 단어 사본도 함께 새로 만든다.
+require('./embed-words.js').write();
 console.log(`만듦: ${OUT} (${(Buffer.byteLength(html) / 1024).toFixed(0)} KB, 단어 ${csv.trim().split(/\r?\n/).length - 1}줄)`);
